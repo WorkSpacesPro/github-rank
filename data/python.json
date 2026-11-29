@@ -3,8 +3,8 @@
     "full_name": "public-apis/public-apis",
     "html_url": "https://github.com/public-apis/public-apis",
     "description": "A collective list of free APIs",
-    "stars": 501868,
-    "forks": 56505,
+    "stars": 502003,
+    "forks": 56544,
     "language": "Python",
     "topics": [
       "api",
@@ -22,15 +22,15 @@
       "software"
     ],
     "created_at": "2016-03-20T23:49:42Z",
-    "pushed_at": "2026-11-27T19:07:13Z",
-    "growth": 141
+    "pushed_at": "2026-11-29T05:16:42Z",
+    "growth": 135
   },
   {
     "full_name": "EbookFoundation/free-programming-books",
     "html_url": "https://github.com/EbookFoundation/free-programming-books",
     "description": ":books: Freely available programming books",
-    "stars": 402393,
-    "forks": 67273,
+    "stars": 402440,
+    "forks": 67286,
     "language": "Python",
     "topics": [
       "books",
@@ -41,14 +41,14 @@
     ],
     "created_at": "2013-10-11T06:50:37Z",
     "pushed_at": "2026-11-27T01:01:33Z",
-    "growth": 37
+    "growth": 47
   },
   {
     "full_name": "donnemartin/system-design-primer",
     "html_url": "https://github.com/donnemartin/system-design-primer",
     "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
-    "stars": 379548,
-    "forks": 59404,
+    "stars": 379670,
+    "forks": 59424,
     "language": "Python",
     "topics": [
       "design",
@@ -67,14 +67,14 @@
     ],
     "created_at": "2017-02-26T16:15:28Z",
     "pushed_at": "2026-09-15T01:10:09Z",
-    "growth": 130
+    "growth": 122
   },
   {
     "full_name": "vinta/awesome-python",
     "html_url": "https://github.com/vinta/awesome-python",
     "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-    "stars": 337632,
-    "forks": 29152,
+    "stars": 337832,
+    "forks": 29160,
     "language": "Python",
     "topics": [
       "awesome",
@@ -85,15 +85,15 @@
       "python-tools"
     ],
     "created_at": "2014-06-27T21:00:06Z",
-    "pushed_at": "2026-11-28T07:17:42Z",
+    "pushed_at": "2026-11-28T23:04:26Z",
     "growth": 200
   },
   {
     "full_name": "practical-tutorials/project-based-learning",
     "html_url": "https://github.com/practical-tutorials/project-based-learning",
     "description": "Curated list of project-based tutorials",
-    "stars": 290628,
-    "forks": 36887,
+    "stars": 290662,
+    "forks": 36888,
     "language": "Python",
     "topics": [
       "beginner-project",
@@ -107,14 +107,14 @@
     ],
     "created_at": "2017-04-12T05:07:46Z",
     "pushed_at": "2026-11-23T06:41:02Z",
-    "growth": 56
+    "growth": 34
   },
   {
     "full_name": "NousResearch/hermes-agent",
     "html_url": "https://github.com/NousResearch/hermes-agent",
     "description": "The agent that grows with you",
-    "stars": 266652,
-    "forks": 60537,
+    "stars": 266861,
+    "forks": 60629,
     "language": "Python",
     "topics": [
       "ai",
@@ -132,15 +132,15 @@
       "openai"
     ],
     "created_at": "2025-07-22T22:22:28Z",
-    "pushed_at": "2026-11-28T09:33:01Z",
-    "growth": 134
+    "pushed_at": "2026-11-29T09:24:24Z",
+    "growth": 209
   },
   {
     "full_name": "TheAlgorithms/Python",
     "html_url": "https://github.com/TheAlgorithms/Python",
     "description": "All Algorithms implemented in Python",
-    "stars": 226518,
-    "forks": 51357,
+    "stars": 226533,
+    "forks": 51362,
     "language": "Python",
     "topics": [
       "algorithm",
@@ -160,14 +160,14 @@
     ],
     "created_at": "2016-07-16T09:44:01Z",
     "pushed_at": "2026-11-13T04:28:36Z",
-    "growth": 20
+    "growth": 15
   },
   {
     "full_name": "yt-dlp/yt-dlp",
     "html_url": "https://github.com/yt-dlp/yt-dlp",
     "description": "A feature-rich command-line audio/video downloader",
-    "stars": 211275,
-    "forks": 18723,
+    "stars": 211488,
+    "forks": 18753,
     "language": "Python",
     "topics": [
       "cli",
@@ -180,28 +180,28 @@
     ],
     "created_at": "2020-10-26T04:22:55Z",
     "pushed_at": "2026-11-24T18:07:09Z",
-    "growth": 173
+    "growth": 213
   },
   {
     "full_name": "anthropics/skills",
     "html_url": "https://github.com/anthropics/skills",
     "description": "Public repository for Agent Skills",
-    "stars": 201680,
-    "forks": 23600,
+    "stars": 202078,
+    "forks": 23645,
     "language": "Python",
     "topics": [
       "agent-skills"
     ],
     "created_at": "2025-09-22T15:53:31Z",
     "pushed_at": "2026-11-16T14:22:50Z",
-    "growth": 429
+    "growth": 398
   },
   {
     "full_name": "microsoft/markitdown",
     "html_url": "https://github.com/microsoft/markitdown",
     "description": "Python tool for converting files and office documents to Markdown.",
-    "stars": 198804,
-    "forks": 15109,
+    "stars": 198918,
+    "forks": 15123,
     "language": "Python",
     "topics": [
       "autogen",
@@ -214,14 +214,14 @@
     ],
     "created_at": "2024-11-13T19:56:40Z",
     "pushed_at": "2026-11-07T00:14:01Z",
-    "growth": 127
+    "growth": 114
   },
   {
     "full_name": "521xueweihan/HelloGitHub",
     "html_url": "https://github.com/521xueweihan/HelloGitHub",
     "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-    "stars": 191715,
-    "forks": 13415,
+    "stars": 191875,
+    "forks": 13416,
     "language": "Python",
     "topics": [
       "awesome",
@@ -231,14 +231,14 @@
     ],
     "created_at": "2016-05-04T06:24:11Z",
     "pushed_at": "2026-11-27T12:50:49Z",
-    "growth": 165
+    "growth": 160
   },
   {
     "full_name": "Significant-Gravitas/AutoGPT",
     "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
     "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",
-    "stars": 188218,
-    "forks": 45825,
+    "stars": 188214,
+    "forks": 45819,
     "language": "Python",
     "topics": [
       "agentic-ai",
@@ -254,15 +254,15 @@
       "python"
     ],
     "created_at": "2023-03-16T09:21:07Z",
-    "pushed_at": "2026-11-28T08:50:17Z",
-    "growth": 15
+    "pushed_at": "2026-11-29T09:33:29Z",
+    "growth": -4
   },
   {
     "full_name": "huggingface/transformers",
     "html_url": "https://github.com/huggingface/transformers",
     "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
-    "stars": 169324,
-    "forks": 35331,
+    "stars": 169347,
+    "forks": 35333,
     "language": "Python",
     "topics": [
       "audio",
@@ -286,15 +286,15 @@
       "vlm"
     ],
     "created_at": "2018-10-29T13:56:00Z",
-    "pushed_at": "2026-11-28T06:00:15Z",
-    "growth": -72
+    "pushed_at": "2026-11-29T08:25:11Z",
+    "growth": 23
   },
   {
     "full_name": "AUTOMATIC1111/stable-diffusion-webui",
     "html_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
     "description": "Stable Diffusion web UI",
-    "stars": 165400,
-    "forks": 30983,
+    "stars": 165408,
+    "forks": 30974,
     "language": "Python",
     "topics": [
       "ai",
@@ -316,14 +316,14 @@
     ],
     "created_at": "2022-08-22T14:05:26Z",
     "pushed_at": "2026-03-02T07:00:53Z",
-    "growth": 9
+    "growth": 8
   },
   {
     "full_name": "langgenius/dify",
     "html_url": "https://github.com/langgenius/dify",
     "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-    "stars": 162038,
-    "forks": 25572,
+    "stars": 162087,
+    "forks": 25581,
     "language": "Python",
     "topics": [
       "agent",
@@ -347,15 +347,15 @@
       "workflow"
     ],
     "created_at": "2023-04-12T07:40:24Z",
-    "pushed_at": "2026-11-28T06:15:49Z",
-    "growth": 43
+    "pushed_at": "2026-11-29T08:45:43Z",
+    "growth": 49
   },
   {
     "full_name": "langflow-ai/langflow",
     "html_url": "https://github.com/langflow-ai/langflow",
     "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-    "stars": 156994,
-    "forks": 10464,
+    "stars": 157013,
+    "forks": 10467,
     "language": "Python",
     "topics": [
       "agents",
@@ -366,15 +366,15 @@
       "react-flow"
     ],
     "created_at": "2023-02-08T22:28:03Z",
-    "pushed_at": "2026-11-28T02:12:50Z",
-    "growth": 7
+    "pushed_at": "2026-11-29T04:57:11Z",
+    "growth": 19
   },
   {
     "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
     "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "stars": 155342,
-    "forks": 16377,
+    "stars": 155711,
+    "forks": 16420,
     "language": "Python",
     "topics": [
       "ai-skills",
@@ -398,15 +398,15 @@
       "windsurf-ai"
     ],
     "created_at": "2025-11-30T11:36:31Z",
-    "pushed_at": "2026-11-27T07:07:41Z",
-    "growth": 517
+    "pushed_at": "2026-11-28T22:04:38Z",
+    "growth": 369
   },
   {
     "full_name": "Graphify-Labs/graphify",
     "html_url": "https://github.com/Graphify-Labs/graphify",
     "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-    "stars": 154383,
-    "forks": 14853,
+    "stars": 154743,
+    "forks": 14890,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -431,15 +431,15 @@
       "tree-sitter"
     ],
     "created_at": "2026-04-03T15:49:07Z",
-    "pushed_at": "2026-11-28T04:04:49Z",
-    "growth": 352
+    "pushed_at": "2026-11-28T20:36:44Z",
+    "growth": 360
   },
   {
     "full_name": "github/spec-kit",
     "html_url": "https://github.com/github/spec-kit",
     "description": "💫 Toolkit to help you get started with SDD or any other process!",
-    "stars": 152458,
-    "forks": 13689,
+    "stars": 152795,
+    "forks": 13720,
     "language": "Python",
     "topics": [
       "ai",
@@ -452,14 +452,14 @@
     ],
     "created_at": "2025-08-21T22:54:31Z",
     "pushed_at": "2026-11-26T21:54:22Z",
-    "growth": 556
+    "growth": 337
   },
   {
     "full_name": "langchain-ai/langchain",
     "html_url": "https://github.com/langchain-ai/langchain",
     "description": "The agent engineering platform.",
-    "stars": 150099,
-    "forks": 25186,
+    "stars": 150131,
+    "forks": 25201,
     "language": "Python",
     "topics": [
       "agents",
@@ -484,15 +484,15 @@
       "typescript"
     ],
     "created_at": "2022-10-17T02:58:36Z",
-    "pushed_at": "2026-11-28T08:17:36Z",
-    "growth": 33
+    "pushed_at": "2026-11-29T08:16:46Z",
+    "growth": 32
   },
   {
     "full_name": "Comfy-Org/ComfyUI",
     "html_url": "https://github.com/Comfy-Org/ComfyUI",
     "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-    "stars": 148977,
-    "forks": 17760,
+    "stars": 149132,
+    "forks": 17795,
     "language": "Python",
     "topics": [
       "ai",
@@ -503,15 +503,15 @@
       "stable-diffusion"
     ],
     "created_at": "2023-01-17T03:15:56Z",
-    "pushed_at": "2026-11-28T09:31:57Z",
-    "growth": 133
+    "pushed_at": "2026-11-29T01:45:13Z",
+    "growth": 155
   },
   {
     "full_name": "harry0703/MoneyPrinterTurbo",
     "html_url": "https://github.com/harry0703/MoneyPrinterTurbo",
     "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-    "stars": 146072,
-    "forks": 23554,
+    "stars": 146357,
+    "forks": 23605,
     "language": "Python",
     "topics": [
       "ai-video-generator",
@@ -530,15 +530,15 @@
       "youtube-shorts"
     ],
     "created_at": "2024-03-11T02:57:34Z",
-    "pushed_at": "2026-11-28T00:04:34Z",
-    "growth": 140
+    "pushed_at": "2026-11-29T00:04:00Z",
+    "growth": 285
   },
   {
     "full_name": "Shubhamsaboo/awesome-llm-apps",
     "html_url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
     "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-    "stars": 145995,
-    "forks": 21504,
+    "stars": 146089,
+    "forks": 21524,
     "language": "Python",
     "topics": [
       "agents",
@@ -547,27 +547,27 @@
       "rag"
     ],
     "created_at": "2024-04-29T05:30:25Z",
-    "pushed_at": "2026-11-28T09:26:47Z",
-    "growth": 101
+    "pushed_at": "2026-11-29T04:09:28Z",
+    "growth": 94
   },
   {
     "full_name": "ytdl-org/youtube-dl",
     "html_url": "https://github.com/ytdl-org/youtube-dl",
     "description": "Command-line program to download videos from YouTube.com and other video sites",
-    "stars": 141676,
-    "forks": 10678,
+    "stars": 141687,
+    "forks": 10675,
     "language": "Python",
     "topics": [],
     "created_at": "2010-10-31T14:35:07Z",
-    "pushed_at": "2026-11-06T02:12:14Z",
-    "growth": 8
+    "pushed_at": "2026-11-28T17:21:40Z",
+    "growth": 11
   },
   {
     "full_name": "krahets/hello-algo",
     "html_url": "https://github.com/krahets/hello-algo",
     "description": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
-    "stars": 132795,
-    "forks": 15624,
+    "stars": 132819,
+    "forks": 15625,
     "language": "Python",
     "topics": [
       "algo",
@@ -584,14 +584,14 @@
     ],
     "created_at": "2022-11-04T11:08:34Z",
     "pushed_at": "2026-11-27T04:43:32Z",
-    "growth": 18
+    "growth": 24
   },
   {
     "full_name": "browser-use/browser-use",
     "html_url": "https://github.com/browser-use/browser-use",
     "description": "Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.",
-    "stars": 122263,
-    "forks": 13683,
+    "stars": 122316,
+    "forks": 13692,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -614,14 +614,14 @@
     ],
     "created_at": "2024-10-31T16:00:56Z",
     "pushed_at": "2026-11-28T04:47:43Z",
-    "growth": 73
+    "growth": 53
   },
   {
     "full_name": "debpalash/VoiceStudio",
     "html_url": "https://github.com/debpalash/VoiceStudio",
     "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-    "stars": 119543,
-    "forks": 13347,
+    "stars": 120018,
+    "forks": 13397,
     "language": "Python",
     "topics": [
       "ai",
@@ -645,15 +645,15 @@
       "workflow"
     ],
     "created_at": "2026-04-09T21:40:26Z",
-    "pushed_at": "2026-11-28T02:00:06Z",
-    "growth": 434
+    "pushed_at": "2026-11-29T06:30:22Z",
+    "growth": 475
   },
   {
     "full_name": "sherlock-project/sherlock",
     "html_url": "https://github.com/sherlock-project/sherlock",
     "description": "Hunt down social media accounts by username across social networks",
-    "stars": 118697,
-    "forks": 13537,
+    "stars": 119057,
+    "forks": 13579,
     "language": "Python",
     "topics": [
       "cli",
@@ -674,15 +674,15 @@
       "tools"
     ],
     "created_at": "2018-12-24T14:30:48Z",
-    "pushed_at": "2026-11-28T05:13:13Z",
-    "growth": 370
+    "pushed_at": "2026-11-29T05:13:32Z",
+    "growth": 360
   },
   {
     "full_name": "Panniantong/Agent-Reach",
     "html_url": "https://github.com/Panniantong/Agent-Reach",
     "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-    "stars": 115472,
-    "forks": 10393,
+    "stars": 115750,
+    "forks": 10419,
     "language": "Python",
     "topics": [
       "agent-infrastructure",
@@ -705,18 +705,18 @@
     ],
     "created_at": "2026-02-24T02:10:24Z",
     "pushed_at": "2026-11-24T12:25:18Z",
-    "growth": 269
+    "growth": 278
   },
   {
     "full_name": "openai/whisper",
     "html_url": "https://github.com/openai/whisper",
     "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
-    "stars": 113623,
-    "forks": 13763,
+    "stars": 113704,
+    "forks": 13777,
     "language": "Python",
     "topics": [],
     "created_at": "2022-09-16T20:02:54Z",
     "pushed_at": "2026-08-31T17:19:19Z",
-    "growth": -5
+    "growth": 81
   }
 ]

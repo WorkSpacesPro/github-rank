@@ -3,8 +3,8 @@
     "full_name": "sindresorhus/awesome",
     "html_url": "https://github.com/sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
-    "stars": 544116,
-    "forks": 38719,
+    "stars": 544646,
+    "forks": 38752,
     "language": "-",
     "topics": [
       "awesome",
@@ -15,14 +15,14 @@
     ],
     "created_at": "2014-07-11T13:42:37Z",
     "pushed_at": "2026-09-02T02:10:47Z",
-    "growth": 447
+    "growth": 530
   },
   {
     "full_name": "awesome-selfhosted/awesome-selfhosted",
     "html_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
     "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
-    "stars": 341228,
-    "forks": 15970,
+    "stars": 341529,
+    "forks": 15983,
     "language": "-",
     "topics": [
       "awesome",
@@ -35,15 +35,15 @@
       "selfhosted"
     ],
     "created_at": "2015-06-01T02:33:17Z",
-    "pushed_at": "2026-11-25T21:13:27Z",
+    "pushed_at": "2026-11-28T14:55:37Z",
     "growth": 301
   },
   {
     "full_name": "vinta/awesome-python",
     "html_url": "https://github.com/vinta/awesome-python",
     "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-    "stars": 337632,
-    "forks": 29152,
+    "stars": 337832,
+    "forks": 29160,
     "language": "Python",
     "topics": [
       "awesome",
@@ -54,15 +54,15 @@
       "python-tools"
     ],
     "created_at": "2014-06-27T21:00:06Z",
-    "pushed_at": "2026-11-28T07:17:42Z",
+    "pushed_at": "2026-11-28T23:04:26Z",
     "growth": 200
   },
   {
     "full_name": "trimstray/the-book-of-secret-knowledge",
     "html_url": "https://github.com/trimstray/the-book-of-secret-knowledge",
     "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
-    "stars": 261992,
-    "forks": 15004,
+    "stars": 262229,
+    "forks": 15011,
     "language": "-",
     "topics": [
       "awesome",
@@ -87,14 +87,14 @@
     ],
     "created_at": "2018-06-23T10:43:14Z",
     "pushed_at": "2024-11-19T14:00:38Z",
-    "growth": 249
+    "growth": 237
   },
   {
     "full_name": "avelino/awesome-go",
     "html_url": "https://github.com/avelino/awesome-go",
     "description": "A curated list of awesome Go frameworks, libraries and software",
-    "stars": 196433,
-    "forks": 13777,
+    "stars": 196607,
+    "forks": 13783,
     "language": "Go",
     "topics": [
       "awesome",
@@ -105,15 +105,15 @@
       "hacktoberfest"
     ],
     "created_at": "2014-07-06T13:42:15Z",
-    "pushed_at": "2026-11-27T23:19:08Z",
-    "growth": 189
+    "pushed_at": "2026-11-28T11:51:08Z",
+    "growth": 174
   },
   {
     "full_name": "521xueweihan/HelloGitHub",
     "html_url": "https://github.com/521xueweihan/HelloGitHub",
     "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
-    "stars": 191715,
-    "forks": 13415,
+    "stars": 191875,
+    "forks": 13416,
     "language": "Python",
     "topics": [
       "awesome",
@@ -123,14 +123,14 @@
     ],
     "created_at": "2016-05-04T06:24:11Z",
     "pushed_at": "2026-11-27T12:50:49Z",
-    "growth": 165
+    "growth": 160
   },
   {
     "full_name": "Hack-with-Github/Awesome-Hacking",
     "html_url": "https://github.com/Hack-with-Github/Awesome-Hacking",
     "description": "A collection of various awesome lists for hackers, pentesters and security researchers",
-    "stars": 126794,
-    "forks": 11077,
+    "stars": 126875,
+    "forks": 11081,
     "language": "-",
     "topics": [
       "android",
@@ -145,14 +145,14 @@
     ],
     "created_at": "2016-03-30T15:47:10Z",
     "pushed_at": "2026-10-27T01:45:58Z",
-    "growth": 84
+    "growth": 81
   },
   {
     "full_name": "jaywcjlove/awesome-mac",
     "html_url": "https://github.com/jaywcjlove/awesome-mac",
     "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
-    "stars": 119719,
-    "forks": 10711,
+    "stars": 119806,
+    "forks": 10756,
     "language": "Swift",
     "topics": [
       "app",
@@ -177,15 +177,15 @@
       "swiftui"
     ],
     "created_at": "2016-07-17T15:33:47Z",
-    "pushed_at": "2026-11-28T06:53:53Z",
-    "growth": 92
+    "pushed_at": "2026-11-29T09:34:37Z",
+    "growth": 87
   },
   {
     "full_name": "papers-we-love/papers-we-love",
     "html_url": "https://github.com/papers-we-love/papers-we-love",
     "description": "Papers from the computer science community to read and discuss.",
-    "stars": 111935,
-    "forks": 6477,
+    "stars": 111957,
+    "forks": 6479,
     "language": "Shell",
     "topics": [
       "awesome",
@@ -198,14 +198,14 @@
     ],
     "created_at": "2013-12-15T14:31:41Z",
     "pushed_at": "2026-10-28T23:10:37Z",
-    "growth": 27
+    "growth": 22
   },
   {
     "full_name": "MunGell/awesome-for-beginners",
     "html_url": "https://github.com/MunGell/awesome-for-beginners",
     "description": "A list of awesome beginners-friendly projects.",
-    "stars": 91858,
-    "forks": 8079,
+    "stars": 91898,
+    "forks": 8080,
     "language": "-",
     "topics": [
       "awesome",
@@ -216,13 +216,13 @@
     ],
     "created_at": "2015-10-24T19:53:36Z",
     "pushed_at": "2026-11-24T10:14:02Z",
-    "growth": 25
+    "growth": 40
   },
   {
     "full_name": "DopplerHQ/awesome-interview-questions",
     "html_url": "https://github.com/DopplerHQ/awesome-interview-questions",
     "description": ":octocat: A curated awesome list of lists of interview questions. Feel free to contribute! :mortar_board:",
-    "stars": 85796,
+    "stars": 85813,
     "forks": 9615,
     "language": "-",
     "topics": [
@@ -243,13 +243,13 @@
     ],
     "created_at": "2015-11-28T09:48:17Z",
     "pushed_at": "2024-07-29T14:21:23Z",
-    "growth": 8
+    "growth": 17
   },
   {
     "full_name": "binhnguyennus/awesome-scalability",
     "html_url": "https://github.com/binhnguyennus/awesome-scalability",
     "description": "The Patterns of Scalable, Reliable, and Performant Large-Scale Systems",
-    "stars": 76091,
+    "stars": 76110,
     "forks": 7248,
     "language": "-",
     "topics": [
@@ -276,14 +276,14 @@
     ],
     "created_at": "2017-12-27T03:46:40Z",
     "pushed_at": "2026-01-04T03:51:47Z",
-    "growth": 20
+    "growth": 19
   },
   {
     "full_name": "enaqx/awesome-react",
     "html_url": "https://github.com/enaqx/awesome-react",
     "description": "A collection of awesome things regarding React ecosystem",
-    "stars": 75429,
-    "forks": 7690,
+    "stars": 75437,
+    "forks": 7691,
     "language": "-",
     "topics": [
       "awesome",
@@ -305,8 +305,8 @@
     "full_name": "fffaraz/awesome-cpp",
     "html_url": "https://github.com/fffaraz/awesome-cpp",
     "description": "A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.",
-    "stars": 74666,
-    "forks": 8365,
+    "stars": 74681,
+    "forks": 8366,
     "language": "-",
     "topics": [
       "awesome",
@@ -324,14 +324,14 @@
     ],
     "created_at": "2014-07-17T08:51:11Z",
     "pushed_at": "2026-11-20T04:55:36Z",
-    "growth": 17
+    "growth": 15
   },
   {
     "full_name": "prakhar1989/awesome-courses",
     "html_url": "https://github.com/prakhar1989/awesome-courses",
     "description": ":books: List of awesome university courses for learning Computer Science!",
-    "stars": 73223,
-    "forks": 8477,
+    "stars": 73248,
+    "forks": 8476,
     "language": "-",
     "topics": [
       "awesome",
@@ -341,13 +341,13 @@
     ],
     "created_at": "2014-11-15T18:36:49Z",
     "pushed_at": "2023-05-04T12:49:34Z",
-    "growth": 26
+    "growth": 25
   },
   {
     "full_name": "sindresorhus/awesome-nodejs",
     "html_url": "https://github.com/sindresorhus/awesome-nodejs",
     "description": ":zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY]",
-    "stars": 67664,
+    "stars": 67669,
     "forks": 6239,
     "language": "-",
     "topics": [
@@ -360,14 +360,14 @@
     ],
     "created_at": "2014-07-11T13:35:34Z",
     "pushed_at": "2026-09-02T02:11:34Z",
-    "growth": 13
+    "growth": 5
   },
   {
     "full_name": "Solido/awesome-flutter",
     "html_url": "https://github.com/Solido/awesome-flutter",
     "description": "An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more.",
-    "stars": 62063,
-    "forks": 6948,
+    "stars": 62067,
+    "forks": 6949,
     "language": "Dart",
     "topics": [
       "android",
@@ -391,28 +391,28 @@
     ],
     "created_at": "2017-05-07T11:45:27Z",
     "pushed_at": "2026-09-03T04:34:54Z",
-    "growth": 19
+    "growth": 4
   },
   {
     "full_name": "rust-unofficial/awesome-rust",
     "html_url": "https://github.com/rust-unofficial/awesome-rust",
     "description": "A curated list of Rust code and resources.",
-    "stars": 60886,
-    "forks": 3855,
+    "stars": 60908,
+    "forks": 3859,
     "language": "Rust",
     "topics": [
       "awesome",
       "rust"
     ],
     "created_at": "2014-07-17T10:45:10Z",
-    "pushed_at": "2026-11-28T08:55:42Z",
-    "growth": 32
+    "pushed_at": "2026-11-29T09:32:02Z",
+    "growth": 22
   },
   {
     "full_name": "tiimgreen/github-cheat-sheet",
     "html_url": "https://github.com/tiimgreen/github-cheat-sheet",
     "description": "A list of cool features of Git and GitHub.",
-    "stars": 60653,
+    "stars": 60669,
     "forks": 5491,
     "language": "-",
     "topics": [
@@ -424,14 +424,14 @@
     ],
     "created_at": "2014-04-12T16:38:42Z",
     "pushed_at": "2024-04-15T20:15:56Z",
-    "growth": 14
+    "growth": 16
   },
   {
     "full_name": "hesreallyhim/awesome-claude-code",
     "html_url": "https://github.com/hesreallyhim/awesome-claude-code",
     "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
-    "stars": 58961,
-    "forks": 5024,
+    "stars": 59031,
+    "forks": 5034,
     "language": "Python",
     "topics": [
       "agent-skills",
@@ -455,15 +455,15 @@
       "llm"
     ],
     "created_at": "2025-04-19T20:55:59Z",
-    "pushed_at": "2026-11-28T09:06:47Z",
-    "growth": 58
+    "pushed_at": "2026-11-29T09:06:58Z",
+    "growth": 70
   },
   {
     "full_name": "wasabeef/awesome-android-ui",
     "html_url": "https://github.com/wasabeef/awesome-android-ui",
     "description": "A curated list of awesome Android UI/UX libraries",
-    "stars": 58704,
-    "forks": 10236,
+    "stars": 58723,
+    "forks": 10235,
     "language": "-",
     "topics": [
       "android",
@@ -472,14 +472,14 @@
     ],
     "created_at": "2014-12-24T01:45:03Z",
     "pushed_at": "2026-06-05T05:39:52Z",
-    "growth": 14
+    "growth": 19
   },
   {
     "full_name": "vsouza/awesome-ios",
     "html_url": "https://github.com/vsouza/awesome-ios",
     "description": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects",
-    "stars": 54134,
-    "forks": 7024,
+    "stars": 54148,
+    "forks": 7025,
     "language": "Swift",
     "topics": [
       "apple-swift",
@@ -498,14 +498,14 @@
     ],
     "created_at": "2014-07-10T16:03:45Z",
     "pushed_at": "2026-08-27T19:34:29Z",
-    "growth": 12
+    "growth": 14
   },
   {
     "full_name": "VoltAgent/awesome-openclaw-skills",
     "html_url": "https://github.com/VoltAgent/awesome-openclaw-skills",
     "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
-    "stars": 54025,
-    "forks": 5080,
+    "stars": 54041,
+    "forks": 5079,
     "language": "-",
     "topics": [
       "agent-skills",
@@ -523,14 +523,14 @@
     ],
     "created_at": "2026-01-25T09:22:32Z",
     "pushed_at": "2026-11-18T14:56:54Z",
-    "growth": 15
+    "growth": 16
   },
   {
     "full_name": "dkhamsing/open-source-ios-apps",
     "html_url": "https://github.com/dkhamsing/open-source-ios-apps",
     "description": ":iphone: Collaborative List of Open-Source iOS Apps",
-    "stars": 53521,
-    "forks": 6199,
+    "stars": 53534,
+    "forks": 6200,
     "language": "-",
     "topics": [
       "app",
@@ -555,15 +555,15 @@
       "watchos"
     ],
     "created_at": "2015-01-26T23:32:34Z",
-    "pushed_at": "2026-11-27T16:30:45Z",
-    "growth": 17
+    "pushed_at": "2026-11-28T18:56:57Z",
+    "growth": 13
   },
   {
     "full_name": "serhii-londar/open-source-mac-os-apps",
     "html_url": "https://github.com/serhii-londar/open-source-mac-os-apps",
     "description": "🚀 Awesome list of open source applications for macOS. https://t.me/s/opensourcemacosapps",
-    "stars": 51589,
-    "forks": 3513,
+    "stars": 51602,
+    "forks": 3522,
     "language": "-",
     "topics": [
       "applications",
@@ -587,14 +587,14 @@
     ],
     "created_at": "2017-11-03T02:35:33Z",
     "pushed_at": "2026-11-27T11:58:55Z",
-    "growth": 18
+    "growth": 13
   },
   {
     "full_name": "lukasz-madon/awesome-remote-job",
     "html_url": "https://github.com/lukasz-madon/awesome-remote-job",
     "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
-    "stars": 51310,
-    "forks": 5021,
+    "stars": 51324,
+    "forks": 5022,
     "language": "-",
     "topics": [
       "awesome",
@@ -603,14 +603,14 @@
     ],
     "created_at": "2015-01-02T00:31:34Z",
     "pushed_at": "2026-09-21T15:00:51Z",
-    "growth": 32
+    "growth": 14
   },
   {
     "full_name": "DovAmir/awesome-design-patterns",
     "html_url": "https://github.com/DovAmir/awesome-design-patterns",
     "description": "A curated list of software and architecture related design patterns.",
-    "stars": 49930,
-    "forks": 3312,
+    "stars": 49937,
+    "forks": 3310,
     "language": "-",
     "topics": [
       "architecture",
@@ -625,13 +625,13 @@
     ],
     "created_at": "2018-06-04T17:47:48Z",
     "pushed_at": "2024-10-25T19:57:00Z",
-    "growth": 12
+    "growth": 7
   },
   {
     "full_name": "akullpp/awesome-java",
     "html_url": "https://github.com/akullpp/awesome-java",
     "description": "A curated list of awesome frameworks, libraries and software for the Java programming language.",
-    "stars": 49661,
+    "stars": 49672,
     "forks": 7757,
     "language": "-",
     "topics": [
@@ -640,13 +640,13 @@
     ],
     "created_at": "2014-07-09T10:12:43Z",
     "pushed_at": "2026-09-23T10:50:49Z",
-    "growth": 7
+    "growth": 11
   },
   {
     "full_name": "brillout/awesome-react-components",
     "html_url": "https://github.com/brillout/awesome-react-components",
     "description": "Curated List of React Components & Libraries.",
-    "stars": 48985,
+    "stars": 48990,
     "forks": 3887,
     "language": "-",
     "topics": [
@@ -658,14 +658,14 @@
     ],
     "created_at": "2016-06-24T15:19:33Z",
     "pushed_at": "2026-01-26T16:36:45Z",
-    "growth": 9
+    "growth": 5
   },
   {
     "full_name": "dypsilon/frontend-dev-bookmarks",
     "html_url": "https://github.com/dypsilon/frontend-dev-bookmarks",
     "description": "Manually curated collection of resources for frontend web developers.",
-    "stars": 47927,
-    "forks": 5143,
+    "stars": 47936,
+    "forks": 5144,
     "language": "-",
     "topics": [
       "awesome",
@@ -675,6 +675,6 @@
     ],
     "created_at": "2013-06-22T13:23:55Z",
     "pushed_at": "2024-05-21T10:56:58Z",
-    "growth": 12
+    "growth": 9
   }
 ]
