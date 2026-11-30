@@ -3,8 +3,8 @@
     "full_name": "miantiao-me/Sink",
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-    "stars": 7301,
-    "forks": 5433,
+    "stars": 7302,
+    "forks": 5434,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -19,7 +19,7 @@
     ],
     "created_at": "2024-05-05T13:53:54Z",
     "pushed_at": "2026-10-27T06:01:00Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "benvinegar/counterscale",
@@ -37,13 +37,13 @@
     ],
     "created_at": "2023-12-22T01:25:05Z",
     "pushed_at": "2026-10-04T20:18:02Z",
-    "growth": -1
+    "growth": 0
   },
   {
     "full_name": "RavelloH/InsightFlare",
     "html_url": "https://github.com/RavelloH/InsightFlare",
     "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
-    "stars": 767,
+    "stars": 771,
     "forks": 19,
     "language": "TypeScript",
     "topics": [
@@ -62,15 +62,15 @@
       "web-analytics"
     ],
     "created_at": "2026-02-28T17:21:17Z",
-    "pushed_at": "2026-11-29T09:39:59Z",
-    "growth": 9
+    "pushed_at": "2026-11-30T09:24:16Z",
+    "growth": 4
   },
   {
     "full_name": "TangSY/edge-next-starter",
     "html_url": "https://github.com/TangSY/edge-next-starter",
     "description": "An out‑of‑the‑box Next.js + Cloudflare full‑stack starter integrating Edge Runtime, D1 database, R2 storage, KV cache, Analytics Engine hooks, and a complete CI/CD pipeline.一个开箱即用的 Next.js + Cloudflare 全栈项目模板，集成 Edge Runtime、D1 数据库、R2 存储和完整的 CI/CD 流程。",
     "stars": 475,
-    "forks": 102,
+    "forks": 101,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2025-10-26T03:09:36Z",
@@ -81,7 +81,7 @@
     "full_name": "shivamanupadi/traks",
     "html_url": "https://github.com/shivamanupadi/traks",
     "description": "Self-hosted, privacy-friendly web analytics that deploys into your own Cloudflare account in two minutes. Free forever, MIT.",
-    "stars": 350,
+    "stars": 351,
     "forks": 30,
     "language": "TypeScript",
     "topics": [
@@ -97,7 +97,7 @@
     ],
     "created_at": "2026-02-18T16:04:30Z",
     "pushed_at": "2026-11-18T04:37:37Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "uxiaohan/HanAnalytics",
@@ -109,7 +109,7 @@
     "topics": [],
     "created_at": "2024-09-22T08:12:50Z",
     "pushed_at": "2025-03-19T09:34:34Z",
-    "growth": -1
+    "growth": 0
   },
   {
     "full_name": "SukkaW/cloudflare-workers-async-google-analytics",
@@ -172,13 +172,13 @@
     "full_name": "qiayue/pvuv.ai",
     "html_url": "https://github.com/qiayue/pvuv.ai",
     "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
-    "stars": 114,
-    "forks": 53,
+    "stars": 123,
+    "forks": 54,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2026-07-07T09:45:28Z",
     "pushed_at": "2026-11-03T06:05:16Z",
-    "growth": 2
+    "growth": 9
   },
   {
     "full_name": "rohanprasadofficial/cloudflare-analytics-explorer",
@@ -214,7 +214,7 @@
       "x-harness"
     ],
     "created_at": "2026-04-02T11:13:47Z",
-    "pushed_at": "2026-11-29T09:21:42Z",
+    "pushed_at": "2026-11-30T03:35:38Z",
     "growth": 0
   },
   {
