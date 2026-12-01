@@ -3,7 +3,7 @@
     "full_name": "wasp-lang/open-saas",
     "html_url": "https://github.com/wasp-lang/open-saas",
     "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
-    "stars": 16514,
+    "stars": 16521,
     "forks": 1994,
     "language": "MDX",
     "topics": [
@@ -30,14 +30,14 @@
     ],
     "created_at": "2023-12-01T13:54:36Z",
     "pushed_at": "2026-11-25T16:33:36Z",
-    "growth": 12
+    "growth": 7
   },
   {
     "full_name": "ixartz/SaaS-Boilerplate",
     "html_url": "https://github.com/ixartz/SaaS-Boilerplate",
     "description": "🚀🎉📚 SaaS Boilerplate built with Next.js + Tailwind CSS + Shadcn UI + TypeScript. ⚡️ Full-stack React application with Auth, Multi-tenancy, Roles & Permissions, i18n, Landing Page, DB, Logging, Testing",
-    "stars": 7498,
-    "forks": 1339,
+    "stars": 7500,
+    "forks": 1338,
     "language": "TypeScript",
     "topics": [
       "authentication",
@@ -62,8 +62,8 @@
       "typescript"
     ],
     "created_at": "2024-03-29T19:25:52Z",
-    "pushed_at": "2026-11-27T21:17:39Z",
-    "growth": 1
+    "pushed_at": "2026-12-01T14:10:16Z",
+    "growth": 2
   },
   {
     "full_name": "thedevdojo/wave",
@@ -92,8 +92,8 @@
     "full_name": "boxyhq/saas-starter-kit",
     "html_url": "https://github.com/boxyhq/saas-starter-kit",
     "description": "🔥 Enterprise SaaS Starter Kit - Kickstart your enterprise app development with the Next.js SaaS boilerplate 🚀",
-    "stars": 4973,
-    "forks": 1247,
+    "stars": 4972,
+    "forks": 1248,
     "language": "TypeScript",
     "topics": [
       "boilerplate",
@@ -116,14 +116,14 @@
     ],
     "created_at": "2022-07-13T12:41:52Z",
     "pushed_at": "2026-07-20T08:15:05Z",
-    "growth": 0
+    "growth": -1
   },
   {
     "full_name": "async-labs/saas",
     "html_url": "https://github.com/async-labs/saas",
     "description": "Build your own SaaS business with SaaS boilerplate. Productive stack: React, Material-UI, Next, MobX, WebSockets, Express, Node, Mongoose, MongoDB. Written with TypeScript.",
-    "stars": 4536,
-    "forks": 742,
+    "stars": 4535,
+    "forks": 743,
     "language": "TypeScript",
     "topics": [
       "aws-s3",
@@ -153,8 +153,8 @@
     "full_name": "nextify-limited/saasfly",
     "html_url": "https://github.com/nextify-limited/saasfly",
     "description": "Your Next SaaS Template or Boilerplate ! A magic trip start with `bun create saasfly` . The more stars, the more surprises",
-    "stars": 2964,
-    "forks": 430,
+    "stars": 2963,
+    "forks": 431,
     "language": "TypeScript",
     "topics": [
       "bun",
@@ -212,5 +212,32 @@
     "created_at": "2023-08-22T02:10:38Z",
     "pushed_at": "2026-03-21T20:53:07Z",
     "growth": 0
+  },
+  {
+    "full_name": "EinGuterWaran/awesome-opensource-boilerplates",
+    "html_url": "https://github.com/EinGuterWaran/awesome-opensource-boilerplates",
+    "description": "A curated list of production-ready and free SaaS boilerplates and starter templates. Build your next software-as-a-service project with battle-tested open source foundations.",
+    "stars": 2017,
+    "forks": 169,
+    "language": "-",
+    "topics": [
+      "awesome",
+      "awesome-list",
+      "boilerplate",
+      "boilerplates",
+      "open-source",
+      "open-source-saas",
+      "open-source-saas-boilerplate",
+      "saas",
+      "saas-boilerplate",
+      "starter-kit",
+      "starter-template",
+      "starters",
+      "template",
+      "templates"
+    ],
+    "created_at": "2024-11-10T09:09:06Z",
+    "pushed_at": "2026-11-30T15:12:46Z",
+    "growth": null
   }
 ]
