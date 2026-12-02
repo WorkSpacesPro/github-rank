@@ -20,14 +20,14 @@
     ],
     "created_at": "2020-12-05T12:36:06Z",
     "pushed_at": "2026-11-19T22:20:29Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "x-dr/short",
     "html_url": "https://github.com/x-dr/short",
     "description": "一个使用 Cloudflare Pages 创建的 URL 缩短器。A URL Shortener created using Cloudflare Pages",
     "stars": 442,
-    "forks": 796,
+    "forks": 795,
     "language": "HTML",
     "topics": [
       "short",
@@ -98,7 +98,7 @@
       "urlshortener"
     ],
     "created_at": "2023-11-23T11:43:01Z",
-    "pushed_at": "2026-12-01T06:01:04Z",
+    "pushed_at": "2026-12-02T14:55:01Z",
     "growth": 0
   },
   {
