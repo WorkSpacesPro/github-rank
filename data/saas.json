@@ -3,7 +3,7 @@
     "full_name": "wasp-lang/open-saas",
     "html_url": "https://github.com/wasp-lang/open-saas",
     "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
-    "stars": 16529,
+    "stars": 16536,
     "forks": 1995,
     "language": "MDX",
     "topics": [
@@ -29,15 +29,15 @@
       "typescript"
     ],
     "created_at": "2023-12-01T13:54:36Z",
-    "pushed_at": "2026-11-25T16:33:36Z",
-    "growth": 8
+    "pushed_at": "2026-12-03T12:15:23Z",
+    "growth": 7
   },
   {
     "full_name": "ixartz/SaaS-Boilerplate",
     "html_url": "https://github.com/ixartz/SaaS-Boilerplate",
     "description": "🚀🎉📚 SaaS Boilerplate built with Next.js + Tailwind CSS + Shadcn UI + TypeScript. ⚡️ Full-stack React application with Auth, Multi-tenancy, Roles & Permissions, i18n, Landing Page, DB, Logging, Testing",
-    "stars": 7499,
-    "forks": 1337,
+    "stars": 7501,
+    "forks": 1335,
     "language": "TypeScript",
     "topics": [
       "authentication",
@@ -63,14 +63,14 @@
     ],
     "created_at": "2024-03-29T19:25:52Z",
     "pushed_at": "2026-12-01T14:10:16Z",
-    "growth": -1
+    "growth": 2
   },
   {
     "full_name": "thedevdojo/wave",
     "html_url": "https://github.com/thedevdojo/wave",
     "description": "Wave - The Software as a Service Starter Kit, designed to help you build the SAAS of your dreams 🚀 💰",
     "stars": 6546,
-    "forks": 907,
+    "forks": 908,
     "language": "PHP",
     "topics": [
       "devdojo",
@@ -86,7 +86,7 @@
     ],
     "created_at": "2021-03-25T03:34:48Z",
     "pushed_at": "2026-12-02T16:02:57Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "boxyhq/saas-starter-kit",
@@ -116,7 +116,7 @@
     ],
     "created_at": "2022-07-13T12:41:52Z",
     "pushed_at": "2026-07-20T08:15:05Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "async-labs/saas",
@@ -179,14 +179,14 @@
     ],
     "created_at": "2024-02-06T04:56:17Z",
     "pushed_at": "2025-08-04T15:02:01Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "scosman/CMSaasStarter",
     "html_url": "https://github.com/scosman/CMSaasStarter",
     "description": "A modern SaaS template/boilerplate built with SvelteKit, Tailwind, and Supabase. Includes marketing page, blog, subscriptions, auth, user dashboard, user settings, pricing page, and more.",
     "stars": 2374,
-    "forks": 469,
+    "forks": 468,
     "language": "Svelte",
     "topics": [
       "boilerplate",
@@ -238,6 +238,6 @@
     ],
     "created_at": "2024-11-10T09:09:06Z",
     "pushed_at": "2026-11-30T15:12:46Z",
-    "growth": 3
+    "growth": 0
   }
 ]
