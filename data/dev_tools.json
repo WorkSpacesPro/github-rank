@@ -3,8 +3,8 @@
     "full_name": "HKUDS/DeepTutor",
     "html_url": "https://github.com/HKUDS/DeepTutor",
     "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
-    "stars": 65449,
-    "forks": 7872,
+    "stars": 65685,
+    "forks": 7898,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -18,8 +18,8 @@
       "rag"
     ],
     "created_at": "2025-12-28T15:35:54Z",
-    "pushed_at": "2026-12-04T02:37:18Z",
-    "growth": 284
+    "pushed_at": "2026-12-04T20:15:50Z",
+    "growth": 236
   },
   {
     "full_name": "darknessomi/musicbox",
@@ -43,7 +43,7 @@
     "full_name": "voidcosmos/npkill",
     "html_url": "https://github.com/voidcosmos/npkill",
     "description": "Easily find and remove old and heavy node_modules 📦, artifacts, caches and dev leftovers 🧹",
-    "stars": 9785,
+    "stars": 9791,
     "forks": 271,
     "language": "TypeScript",
     "topics": [
@@ -64,14 +64,14 @@
     ],
     "created_at": "2019-06-30T12:26:26Z",
     "pushed_at": "2026-11-16T10:01:52Z",
-    "growth": 10
+    "growth": 6
   },
   {
     "full_name": "FlorianBruniaux/claude-code-ultimate-guide",
     "html_url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
     "description": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
-    "stars": 7609,
-    "forks": 944,
+    "stars": 7619,
+    "forks": 946,
     "language": "Python",
     "topics": [
       "agentic-coding",
@@ -97,13 +97,13 @@
     ],
     "created_at": "2026-01-09T13:42:10Z",
     "pushed_at": "2026-12-02T14:26:33Z",
-    "growth": 16
+    "growth": 10
   },
   {
     "full_name": "mixn/carbon-now-cli",
     "html_url": "https://github.com/mixn/carbon-now-cli",
     "description": "🎨 Beautiful images of your code — from right inside your terminal.",
-    "stars": 6034,
+    "stars": 6035,
     "forks": 125,
     "language": "TypeScript",
     "topics": [
@@ -120,7 +120,7 @@
     ],
     "created_at": "2018-07-02T13:33:05Z",
     "pushed_at": "2025-11-14T13:08:50Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "unhappychoice/gitlogue",
@@ -153,6 +153,6 @@
     ],
     "created_at": "2025-11-08T21:22:33Z",
     "pushed_at": "2026-11-30T04:40:28Z",
-    "growth": 5
+    "growth": 0
   }
 ]
