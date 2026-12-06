@@ -3,8 +3,8 @@
     "full_name": "miantiao-me/Sink",
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-    "stars": 7316,
-    "forks": 5453,
+    "stars": 7318,
+    "forks": 5456,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -18,8 +18,8 @@
       "web-analytics"
     ],
     "created_at": "2024-05-05T13:53:54Z",
-    "pushed_at": "2026-12-05T09:23:05Z",
-    "growth": 7
+    "pushed_at": "2026-12-05T14:04:19Z",
+    "growth": 2
   },
   {
     "full_name": "benvinegar/counterscale",
@@ -37,13 +37,13 @@
     ],
     "created_at": "2023-12-22T01:25:05Z",
     "pushed_at": "2026-10-04T20:18:02Z",
-    "growth": 2
+    "growth": 0
   },
   {
     "full_name": "RavelloH/InsightFlare",
     "html_url": "https://github.com/RavelloH/InsightFlare",
     "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
-    "stars": 777,
+    "stars": 780,
     "forks": 20,
     "language": "TypeScript",
     "topics": [
@@ -62,8 +62,8 @@
       "web-analytics"
     ],
     "created_at": "2026-02-28T17:21:17Z",
-    "pushed_at": "2026-12-05T05:30:04Z",
-    "growth": -1
+    "pushed_at": "2026-12-05T13:16:18Z",
+    "growth": 3
   },
   {
     "full_name": "TangSY/edge-next-starter",
@@ -75,7 +75,7 @@
     "topics": [],
     "created_at": "2025-10-26T03:09:36Z",
     "pushed_at": "2026-02-27T05:58:32Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "shivamanupadi/traks",
@@ -97,7 +97,7 @@
     ],
     "created_at": "2026-02-18T16:04:30Z",
     "pushed_at": "2026-11-18T04:37:37Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "uxiaohan/HanAnalytics",
@@ -109,7 +109,7 @@
     "topics": [],
     "created_at": "2024-09-22T08:12:50Z",
     "pushed_at": "2026-12-05T06:51:47Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "SukkaW/cloudflare-workers-async-google-analytics",
@@ -161,7 +161,7 @@
     "topics": [],
     "created_at": "2026-07-07T09:45:28Z",
     "pushed_at": "2026-11-03T06:05:16Z",
-    "growth": 2
+    "growth": 0
   },
   {
     "full_name": "yestool/analytics_with_cloudflare",
@@ -234,7 +234,7 @@
     "html_url": "https://github.com/YuriCrystal/relay",
     "description": "Self-hosted link shortener with privacy-first click analytics & cookieless conversion tracking, on Cloudflare Workers + D1. A/B split, device & geo routing, /suffix source tracking, FB/GA4/GTM retargeting, unique visitors, CSV export, QR. Zero-build single-file admin. MIT.",
     "stars": 72,
-    "forks": 26,
+    "forks": 28,
     "language": "HTML",
     "topics": [
       "ab-testing",
