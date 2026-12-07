@@ -4,7 +4,7 @@
     "html_url": "https://github.com/xyTom/Url-Shorten-Worker",
     "description": "A URL Shortener created using Cloudflare worker",
     "stars": 1791,
-    "forks": 1295,
+    "forks": 1294,
     "language": "JavaScript",
     "topics": [
       "api",

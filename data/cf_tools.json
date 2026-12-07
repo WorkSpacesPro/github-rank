@@ -3,8 +3,8 @@
     "full_name": "miantiao-me/Sink",
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-    "stars": 7318,
-    "forks": 5456,
+    "stars": 7321,
+    "forks": 5463,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -18,14 +18,14 @@
       "web-analytics"
     ],
     "created_at": "2024-05-05T13:53:54Z",
-    "pushed_at": "2026-12-05T14:04:19Z",
-    "growth": 2
+    "pushed_at": "2026-12-06T11:09:05Z",
+    "growth": 3
   },
   {
     "full_name": "benvinegar/counterscale",
     "html_url": "https://github.com/benvinegar/counterscale",
     "description": "Scalable web analytics you run yourself on Cloudflare",
-    "stars": 2219,
+    "stars": 2221,
     "forks": 150,
     "language": "TypeScript",
     "topics": [
@@ -37,13 +37,13 @@
     ],
     "created_at": "2023-12-22T01:25:05Z",
     "pushed_at": "2026-10-04T20:18:02Z",
-    "growth": 0
+    "growth": 2
   },
   {
     "full_name": "RavelloH/InsightFlare",
     "html_url": "https://github.com/RavelloH/InsightFlare",
     "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
-    "stars": 780,
+    "stars": 781,
     "forks": 20,
     "language": "TypeScript",
     "topics": [
@@ -62,15 +62,15 @@
       "web-analytics"
     ],
     "created_at": "2026-02-28T17:21:17Z",
-    "pushed_at": "2026-12-05T13:16:18Z",
-    "growth": 3
+    "pushed_at": "2026-12-07T02:46:03Z",
+    "growth": 1
   },
   {
     "full_name": "TangSY/edge-next-starter",
     "html_url": "https://github.com/TangSY/edge-next-starter",
     "description": "An out‑of‑the‑box Next.js + Cloudflare full‑stack starter integrating Edge Runtime, D1 database, R2 storage, KV cache, Analytics Engine hooks, and a complete CI/CD pipeline.一个开箱即用的 Next.js + Cloudflare 全栈项目模板，集成 Edge Runtime、D1 数据库、R2 存储和完整的 CI/CD 流程。",
     "stars": 476,
-    "forks": 101,
+    "forks": 102,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2025-10-26T03:09:36Z",
@@ -104,7 +104,7 @@
     "html_url": "https://github.com/uxiaohan/HanAnalytics",
     "description": "一个简单的网络分析跟踪器和仪表板，在 Cloudflare Pages 上即可快速部署的网站分析仪表板,无成本稳定运行",
     "stars": 280,
-    "forks": 169,
+    "forks": 170,
     "language": "Less",
     "topics": [],
     "created_at": "2024-09-22T08:12:50Z",
@@ -155,13 +155,13 @@
     "full_name": "qiayue/pvuv.ai",
     "html_url": "https://github.com/qiayue/pvuv.ai",
     "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
-    "stars": 150,
-    "forks": 69,
+    "stars": 152,
+    "forks": 71,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2026-07-07T09:45:28Z",
     "pushed_at": "2026-11-03T06:05:16Z",
-    "growth": 0
+    "growth": 2
   },
   {
     "full_name": "yestool/analytics_with_cloudflare",
@@ -214,7 +214,7 @@
       "x-harness"
     ],
     "created_at": "2026-04-02T11:13:47Z",
-    "pushed_at": "2026-12-03T05:08:39Z",
+    "pushed_at": "2026-12-06T21:07:41Z",
     "growth": 0
   },
   {
