@@ -3,8 +3,8 @@
     "full_name": "Molunerfinn/PicGo",
     "html_url": "https://github.com/Molunerfinn/PicGo",
     "description": ":rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done.",
-    "stars": 27552,
-    "forks": 2338,
+    "stars": 27558,
+    "forks": 2339,
     "language": "TypeScript",
     "topics": [
       "aliyun-oss",
@@ -27,15 +27,15 @@
       "weibo"
     ],
     "created_at": "2017-12-12T08:39:44Z",
-    "pushed_at": "2026-12-05T03:25:54Z",
+    "pushed_at": "2026-12-09T07:49:53Z",
     "growth": 6
   },
   {
     "full_name": "MarSeventh/CloudFlare-ImgBed",
     "html_url": "https://github.com/MarSeventh/CloudFlare-ImgBed",
     "description": "🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.",
-    "stars": 7027,
-    "forks": 8993,
+    "stars": 7041,
+    "forks": 9012,
     "language": "JavaScript",
     "topics": [
       "asset-management",
@@ -55,14 +55,14 @@
     ],
     "created_at": "2024-07-19T15:24:19Z",
     "pushed_at": "2026-11-29T07:44:31Z",
-    "growth": 4
+    "growth": 14
   },
   {
     "full_name": "cf-pages/Telegraph-Image",
     "html_url": "https://github.com/cf-pages/Telegraph-Image",
     "description": "Image Hosting solution, Flickr/imgur alternative, make it easy for users to share their images. Using Cloudflare Pages and Telegraph.",
-    "stars": 4711,
-    "forks": 8826,
+    "stars": 4713,
+    "forks": 8828,
     "language": "HTML",
     "topics": [
       "cloudflare",
@@ -79,13 +79,13 @@
     ],
     "created_at": "2022-10-31T18:33:24Z",
     "pushed_at": "2026-07-27T03:57:46Z",
-    "growth": 1
+    "growth": 2
   },
   {
     "full_name": "elliothux/open-compute",
     "html_url": "https://github.com/elliothux/open-compute",
     "description": "Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Service Bindings、Dynamic Workers、LogTail、Gateway in one Rust binary.",
-    "stars": 4669,
+    "stars": 4668,
     "forks": 338,
     "language": "Rust",
     "topics": [
@@ -112,7 +112,7 @@
     ],
     "created_at": "2026-08-23T04:34:25Z",
     "pushed_at": "2026-12-06T05:47:58Z",
-    "growth": -4
+    "growth": -1
   },
   {
     "full_name": "oznu/docker-cloudflare-ddns",
@@ -142,7 +142,7 @@
     "full_name": "0-RTT/telegraph",
     "html_url": "https://github.com/0-RTT/telegraph",
     "description": "基于 Cloudflare Worker 和 Pages 的图床/视频床/文件床，轻松实现无服务器部署！",
-    "stars": 1083,
+    "stars": 1084,
     "forks": 366,
     "language": "JavaScript",
     "topics": [
@@ -155,7 +155,7 @@
     ],
     "created_at": "2024-03-24T02:21:07Z",
     "pushed_at": "2026-09-12T23:28:25Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "vikiboss/r2-web",
@@ -181,19 +181,19 @@
     ],
     "created_at": "2026-02-11T10:19:07Z",
     "pushed_at": "2026-11-11T05:11:28Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "RoseKhlifa/Image-Studio",
     "html_url": "https://github.com/RoseKhlifa/Image-Studio",
     "description": "开源image2调用图像生成/编辑桌面客户端 · SSE 流式保活,兼容 Cloudflare 524/504 超时截断 · Wails (Go + React/TS) ·   数据 100% 本地",
-    "stars": 500,
+    "stars": 502,
     "forks": 54,
     "language": "Go",
     "topics": [],
     "created_at": "2026-05-19T05:06:52Z",
     "pushed_at": "2026-12-08T05:19:23Z",
-    "growth": 1
+    "growth": 2
   },
   {
     "full_name": "WisdomSky/Cloudflared-web",
@@ -225,20 +225,20 @@
     "full_name": "yusukebe/r2-image-worker",
     "html_url": "https://github.com/yusukebe/r2-image-worker",
     "description": "Store and Deliver images with R2 backend Cloudflare Workers.",
-    "stars": 396,
+    "stars": 397,
     "forks": 37,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2022-05-12T02:30:17Z",
     "pushed_at": "2025-10-23T05:46:08Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "miantiao-me/cloudflare-worker-image",
     "html_url": "https://github.com/miantiao-me/cloudflare-worker-image",
     "description": "使用 Cloudflare Worker + Container 处理图片, 依赖 Photon，支持缩放、剪裁、水印、滤镜等功能。",
     "stars": 381,
-    "forks": 72,
+    "forks": 71,
     "language": "Rust",
     "topics": [
       "cloudflare",
@@ -307,7 +307,7 @@
     "html_url": "https://github.com/saurav-z/free-image-generation-api",
     "description": "Free AI Image Generation API using Cloudflare Workers",
     "stars": 329,
-    "forks": 134,
+    "forks": 136,
     "language": "HTML",
     "topics": [
       "ai",
@@ -362,7 +362,7 @@
     "full_name": "kritihq/kriti-images",
     "html_url": "https://github.com/kritihq/kriti-images",
     "description": "Transform & Optimise images (Cloudflare Images alternative)",
-    "stars": 270,
+    "stars": 271,
     "forks": 14,
     "language": "Go",
     "topics": [
@@ -372,14 +372,14 @@
     ],
     "created_at": "2025-09-28T15:37:10Z",
     "pushed_at": "2026-03-14T15:48:30Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "KJGX66F/unikraft-xray-node",
     "html_url": "https://github.com/KJGX66F/unikraft-xray-node",
     "description": "Unikraft Cloud xray VLESS node: WS primary + XHTTP backup, direct + Cloudflare dual links. GitHub Actions builds the image to GHCR; fork and build your own.",
-    "stars": 250,
-    "forks": 468,
+    "stars": 251,
+    "forks": 469,
     "language": "Shell",
     "topics": [],
     "created_at": "2026-11-19T05:03:25Z",
@@ -390,8 +390,8 @@
     "full_name": "WuMingDao/zenith-image-generator",
     "html_url": "https://github.com/WuMingDao/zenith-image-generator",
     "description": "Modern AI image generator with multi-provider support (Gitee AI, HuggingFace, ModelScope), OpenAI-compatible API, token rotation, and one-click deployment to Cloudflare Pages.",
-    "stars": 224,
-    "forks": 122,
+    "stars": 225,
+    "forks": 123,
     "language": "TypeScript",
     "topics": [
       "biome",
@@ -416,7 +416,7 @@
     ],
     "created_at": "2025-12-05T06:19:18Z",
     "pushed_at": "2026-12-04T13:21:59Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "Defiabell/shotsync",
@@ -436,7 +436,7 @@
     ],
     "created_at": "2026-06-28T15:00:39Z",
     "pushed_at": "2026-12-01T02:26:55Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "standardagents/sip",
@@ -502,7 +502,7 @@
       "reverse-proxy"
     ],
     "created_at": "2021-01-02T15:05:44Z",
-    "pushed_at": "2026-12-02T06:43:18Z",
+    "pushed_at": "2026-12-08T22:30:50Z",
     "growth": 0
   },
   {
@@ -542,7 +542,7 @@
     "html_url": "https://github.com/iiop123/workers-image-hosting",
     "description": "cloudflare worker简易图床",
     "stars": 159,
-    "forks": 64,
+    "forks": 63,
     "language": "Vue",
     "topics": [
       "cloudflare",
