@@ -3,8 +3,8 @@
     "full_name": "HKUDS/DeepTutor",
     "html_url": "https://github.com/HKUDS/DeepTutor",
     "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
-    "stars": 66587,
-    "forks": 8014,
+    "stars": 66764,
+    "forks": 8043,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -18,8 +18,8 @@
       "rag"
     ],
     "created_at": "2025-12-28T15:35:54Z",
-    "pushed_at": "2026-12-08T12:48:12Z",
-    "growth": 187
+    "pushed_at": "2026-12-10T13:23:43Z",
+    "growth": 177
   },
   {
     "full_name": "darknessomi/musicbox",
@@ -43,7 +43,7 @@
     "full_name": "voidcosmos/npkill",
     "html_url": "https://github.com/voidcosmos/npkill",
     "description": "Easily find and remove old and heavy node_modules 📦, artifacts, caches and dev leftovers 🧹",
-    "stars": 9816,
+    "stars": 9821,
     "forks": 276,
     "language": "TypeScript",
     "topics": [
@@ -64,14 +64,14 @@
     ],
     "created_at": "2019-06-30T12:26:26Z",
     "pushed_at": "2026-12-05T18:22:28Z",
-    "growth": 3
+    "growth": 5
   },
   {
     "full_name": "FlorianBruniaux/claude-code-ultimate-guide",
     "html_url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
     "description": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
-    "stars": 7657,
-    "forks": 955,
+    "stars": 7665,
+    "forks": 957,
     "language": "Python",
     "topics": [
       "agentic-coding",
@@ -96,7 +96,7 @@
       "vibe-coding"
     ],
     "created_at": "2026-01-09T13:42:10Z",
-    "pushed_at": "2026-12-08T16:40:50Z",
+    "pushed_at": "2026-12-10T15:12:27Z",
     "growth": 8
   },
   {
@@ -120,13 +120,13 @@
     ],
     "created_at": "2018-07-02T13:33:05Z",
     "pushed_at": "2025-11-14T13:08:50Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "unhappychoice/gitlogue",
     "html_url": "https://github.com/unhappychoice/gitlogue",
     "description": "A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animated story.",
-    "stars": 5305,
+    "stars": 5304,
     "forks": 125,
     "language": "Rust",
     "topics": [
@@ -153,6 +153,6 @@
     ],
     "created_at": "2025-11-08T21:22:33Z",
     "pushed_at": "2026-12-08T02:22:56Z",
-    "growth": 1
+    "growth": -1
   }
 ]
