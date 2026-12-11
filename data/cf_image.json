@@ -3,8 +3,8 @@
     "full_name": "Molunerfinn/PicGo",
     "html_url": "https://github.com/Molunerfinn/PicGo",
     "description": ":rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done.",
-    "stars": 27562,
-    "forks": 2339,
+    "stars": 27566,
+    "forks": 2338,
     "language": "TypeScript",
     "topics": [
       "aliyun-oss",
@@ -34,8 +34,8 @@
     "full_name": "MarSeventh/CloudFlare-ImgBed",
     "html_url": "https://github.com/MarSeventh/CloudFlare-ImgBed",
     "description": "🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.",
-    "stars": 7051,
-    "forks": 9028,
+    "stars": 7053,
+    "forks": 9031,
     "language": "JavaScript",
     "topics": [
       "asset-management",
@@ -54,15 +54,15 @@
       "uploader"
     ],
     "created_at": "2024-07-19T15:24:19Z",
-    "pushed_at": "2026-11-29T07:44:31Z",
-    "growth": 10
+    "pushed_at": "2026-12-11T09:35:25Z",
+    "growth": 2
   },
   {
     "full_name": "cf-pages/Telegraph-Image",
     "html_url": "https://github.com/cf-pages/Telegraph-Image",
     "description": "Image Hosting solution, Flickr/imgur alternative, make it easy for users to share their images. Using Cloudflare Pages and Telegraph.",
-    "stars": 4712,
-    "forks": 8829,
+    "stars": 4711,
+    "forks": 8827,
     "language": "HTML",
     "topics": [
       "cloudflare",
@@ -85,8 +85,8 @@
     "full_name": "elliothux/open-compute",
     "html_url": "https://github.com/elliothux/open-compute",
     "description": "Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Service Bindings、Dynamic Workers、LogTail、Gateway in one Rust binary.",
-    "stars": 4667,
-    "forks": 338,
+    "stars": 4664,
+    "forks": 339,
     "language": "Rust",
     "topics": [
       "cloud",
@@ -112,7 +112,7 @@
     ],
     "created_at": "2026-08-23T04:34:25Z",
     "pushed_at": "2026-12-06T05:47:58Z",
-    "growth": -1
+    "growth": -3
   },
   {
     "full_name": "oznu/docker-cloudflare-ddns",
@@ -155,13 +155,13 @@
     ],
     "created_at": "2024-03-24T02:21:07Z",
     "pushed_at": "2026-09-12T23:28:25Z",
-    "growth": -1
+    "growth": 0
   },
   {
     "full_name": "vikiboss/r2-web",
     "html_url": "https://github.com/vikiboss/r2-web",
     "description": "📁 轻盈优雅的 Web 原生 Cloudflare R2 桶文件管理器，一切皆在浏览器中完成。 \\| 📁 A lightweight, elegant, pure-browser Cloudflare R2 file manager. Everything happens right in your browser.",
-    "stars": 509,
+    "stars": 508,
     "forks": 109,
     "language": "JavaScript",
     "topics": [
@@ -181,7 +181,7 @@
     ],
     "created_at": "2026-02-11T10:19:07Z",
     "pushed_at": "2026-11-11T05:11:28Z",
-    "growth": 0
+    "growth": -1
   },
   {
     "full_name": "RoseKhlifa/Image-Studio",
@@ -193,13 +193,13 @@
     "topics": [],
     "created_at": "2026-05-19T05:06:52Z",
     "pushed_at": "2026-12-08T05:19:23Z",
-    "growth": 2
+    "growth": 0
   },
   {
     "full_name": "WisdomSky/Cloudflared-web",
     "html_url": "https://github.com/WisdomSky/Cloudflared-web",
     "description": "Cloudflared-web is a docker image that packages both cloudflared cli and a simple Web UI to easily start or stop remotely-managed Cloudflare tunnel.",
-    "stars": 484,
+    "stars": 485,
     "forks": 53,
     "language": "Vue",
     "topics": [
@@ -219,7 +219,7 @@
     ],
     "created_at": "2023-05-27T20:35:45Z",
     "pushed_at": "2026-12-04T09:28:42Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "yusukebe/r2-image-worker",
@@ -238,7 +238,7 @@
     "html_url": "https://github.com/miantiao-me/cloudflare-worker-image",
     "description": "使用 Cloudflare Worker + Container 处理图片, 依赖 Photon，支持缩放、剪裁、水印、滤镜等功能。",
     "stars": 381,
-    "forks": 71,
+    "forks": 70,
     "language": "Rust",
     "topics": [
       "cloudflare",
@@ -263,7 +263,7 @@
     "topics": [],
     "created_at": "2020-06-23T17:51:35Z",
     "pushed_at": "2023-10-05T22:52:42Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "kvnang/workers-og",
@@ -306,7 +306,7 @@
     "full_name": "saurav-z/free-image-generation-api",
     "html_url": "https://github.com/saurav-z/free-image-generation-api",
     "description": "Free AI Image Generation API using Cloudflare Workers",
-    "stars": 329,
+    "stars": 330,
     "forks": 136,
     "language": "HTML",
     "topics": [
@@ -318,7 +318,7 @@
     ],
     "created_at": "2025-07-02T08:08:01Z",
     "pushed_at": "2026-03-13T11:37:19Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "crazy-max/docker-cloudflared",
@@ -344,8 +344,8 @@
     "full_name": "roimdev/roim-picx",
     "html_url": "https://github.com/roimdev/roim-picx",
     "description": "A free image hosting application based on Cloudflare's Worker, R2, Pages, and D1 architectures.一款基于 Cloudflare 的 Worker、R2、Pages、D1 实现的免费图床应用",
-    "stars": 301,
-    "forks": 315,
+    "stars": 300,
+    "forks": 314,
     "language": "Vue",
     "topics": [
       "cloudflare",
@@ -356,7 +356,7 @@
     ],
     "created_at": "2023-02-03T07:30:43Z",
     "pushed_at": "2026-03-16T01:25:16Z",
-    "growth": 0
+    "growth": -1
   },
   {
     "full_name": "kritihq/kriti-images",
@@ -378,13 +378,13 @@
     "full_name": "KJGX66F/unikraft-xray-node",
     "html_url": "https://github.com/KJGX66F/unikraft-xray-node",
     "description": "Unikraft Cloud xray VLESS node: WS primary + XHTTP backup, direct + Cloudflare dual links. GitHub Actions builds the image to GHCR; fork and build your own.",
-    "stars": 251,
-    "forks": 469,
+    "stars": 252,
+    "forks": 475,
     "language": "Shell",
     "topics": [],
     "created_at": "2026-11-19T05:03:25Z",
     "pushed_at": "2026-11-19T09:17:57Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "WuMingDao/zenith-image-generator",
@@ -436,7 +436,7 @@
     ],
     "created_at": "2026-06-28T15:00:39Z",
     "pushed_at": "2026-12-01T02:26:55Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "standardagents/sip",

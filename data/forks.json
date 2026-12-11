@@ -3,8 +3,8 @@
     "full_name": "codecrafters-io/build-your-own-x",
     "html_url": "https://github.com/codecrafters-io/build-your-own-x",
     "description": "Master programming by recreating your favorite technologies from scratch.",
-    "stars": 568511,
-    "forks": 53084,
+    "stars": 568697,
+    "forks": 53092,
     "language": "Markdown",
     "topics": [
       "awesome-list",
@@ -16,14 +16,14 @@
     ],
     "created_at": "2018-05-09T12:03:18Z",
     "pushed_at": "2026-11-19T05:32:02Z",
-    "growth": 249
+    "growth": 186
   },
   {
     "full_name": "sindresorhus/awesome",
     "html_url": "https://github.com/sindresorhus/awesome",
     "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
-    "stars": 550499,
-    "forks": 38980,
+    "stars": 551052,
+    "forks": 39011,
     "language": "-",
     "topics": [
       "awesome",
@@ -34,14 +34,14 @@
     ],
     "created_at": "2014-07-11T13:42:37Z",
     "pushed_at": "2026-09-02T02:10:47Z",
-    "growth": 578
+    "growth": 553
   },
   {
     "full_name": "public-apis/public-apis",
     "html_url": "https://github.com/public-apis/public-apis",
     "description": "A collective list of free APIs",
-    "stars": 504122,
-    "forks": 57125,
+    "stars": 504310,
+    "forks": 57170,
     "language": "Python",
     "topics": [
       "api",
@@ -59,15 +59,15 @@
       "software"
     ],
     "created_at": "2016-03-20T23:49:42Z",
-    "pushed_at": "2026-12-05T18:29:59Z",
-    "growth": 222
+    "pushed_at": "2026-12-10T19:30:31Z",
+    "growth": 188
   },
   {
     "full_name": "morluto/rea",
     "html_url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-    "stars": 495465,
-    "forks": 119251,
+    "stars": 496481,
+    "forks": 119417,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -92,15 +92,15 @@
       "typescript"
     ],
     "created_at": "2026-04-14T00:51:32Z",
-    "pushed_at": "2026-12-10T16:09:33Z",
-    "growth": 1130
+    "pushed_at": "2026-12-11T17:27:09Z",
+    "growth": 1015
   },
   {
     "full_name": "freeCodeCamp/freeCodeCamp",
     "html_url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-    "stars": 460142,
-    "forks": 47407,
+    "stars": 460184,
+    "forks": 47418,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -120,15 +120,15 @@
       "teachers"
     ],
     "created_at": "2014-12-24T17:49:19Z",
-    "pushed_at": "2026-12-10T15:35:07Z",
-    "growth": 26
+    "pushed_at": "2026-12-11T16:58:27Z",
+    "growth": 42
   },
   {
     "full_name": "EbookFoundation/free-programming-books",
     "html_url": "https://github.com/EbookFoundation/free-programming-books",
     "description": ":books: Freely available programming books",
-    "stars": 403584,
-    "forks": 67342,
+    "stars": 403634,
+    "forks": 67349,
     "language": "Python",
     "topics": [
       "books",
@@ -139,14 +139,14 @@
     ],
     "created_at": "2013-10-11T06:50:37Z",
     "pushed_at": "2026-12-10T03:17:26Z",
-    "growth": 44
+    "growth": 50
   },
   {
     "full_name": "openclaw/openclaw",
     "html_url": "https://github.com/openclaw/openclaw",
     "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
-    "stars": 395966,
-    "forks": 83139,
+    "stars": 396010,
+    "forks": 83149,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -158,15 +158,15 @@
       "personal"
     ],
     "created_at": "2025-11-24T10:16:47Z",
-    "pushed_at": "2026-12-10T16:13:37Z",
-    "growth": 58
+    "pushed_at": "2026-12-11T17:26:53Z",
+    "growth": 44
   },
   {
     "full_name": "donnemartin/system-design-primer",
     "html_url": "https://github.com/donnemartin/system-design-primer",
     "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
-    "stars": 379941,
-    "forks": 59499,
+    "stars": 380043,
+    "forks": 59508,
     "language": "Python",
     "topics": [
       "design",
@@ -185,14 +185,14 @@
     ],
     "created_at": "2017-02-26T16:15:28Z",
     "pushed_at": "2026-09-15T01:10:09Z",
-    "growth": 98
+    "growth": 102
   },
   {
     "full_name": "nilbuild/developer-roadmap",
     "html_url": "https://github.com/nilbuild/developer-roadmap",
     "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-    "stars": 373627,
-    "forks": 45506,
+    "stars": 373698,
+    "forks": 45504,
     "language": "TypeScript",
     "topics": [
       "angular-roadmap",
@@ -215,15 +215,15 @@
       "vue-roadmap"
     ],
     "created_at": "2017-03-15T13:45:52Z",
-    "pushed_at": "2026-12-10T11:38:39Z",
-    "growth": 31
+    "pushed_at": "2026-12-10T16:21:03Z",
+    "growth": 71
   },
   {
     "full_name": "jwasham/coding-interview-university",
     "html_url": "https://github.com/jwasham/coding-interview-university",
     "description": "A complete computer science study plan to become a software engineer.",
-    "stars": 365606,
-    "forks": 85240,
+    "stars": 365645,
+    "forks": 85232,
     "language": "-",
     "topics": [
       "algorithm",
@@ -241,14 +241,14 @@
     ],
     "created_at": "2016-06-06T02:34:12Z",
     "pushed_at": "2026-11-07T16:03:02Z",
-    "growth": 18
+    "growth": 39
   },
   {
     "full_name": "awesome-selfhosted/awesome-selfhosted",
     "html_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
     "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
-    "stars": 344944,
-    "forks": 16101,
+    "stars": 345262,
+    "forks": 16114,
     "language": "-",
     "topics": [
       "awesome",
@@ -261,27 +261,27 @@
       "selfhosted"
     ],
     "created_at": "2015-06-01T02:33:17Z",
-    "pushed_at": "2026-12-08T17:40:18Z",
-    "growth": 332
+    "pushed_at": "2026-12-11T14:08:06Z",
+    "growth": 318
   },
   {
     "full_name": "mattpocock/skills",
     "html_url": "https://github.com/mattpocock/skills",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "stars": 344222,
-    "forks": 29252,
+    "stars": 344928,
+    "forks": 29312,
     "language": "Shell",
     "topics": [],
     "created_at": "2026-02-03T11:15:53Z",
-    "pushed_at": "2026-12-10T09:16:14Z",
-    "growth": 810
+    "pushed_at": "2026-12-11T13:50:02Z",
+    "growth": 706
   },
   {
     "full_name": "vinta/awesome-python",
     "html_url": "https://github.com/vinta/awesome-python",
     "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-    "stars": 339187,
-    "forks": 29204,
+    "stars": 339406,
+    "forks": 29210,
     "language": "Python",
     "topics": [
       "awesome",
@@ -292,15 +292,15 @@
       "python-tools"
     ],
     "created_at": "2014-06-27T21:00:06Z",
-    "pushed_at": "2026-12-08T20:09:01Z",
-    "growth": 199
+    "pushed_at": "2026-12-10T19:51:30Z",
+    "growth": 219
   },
   {
     "full_name": "obra/superpowers",
     "html_url": "https://github.com/obra/superpowers",
     "description": "An agentic skills framework & software development methodology that works.",
-    "stars": 335859,
-    "forks": 29995,
+    "stars": 336354,
+    "forks": 30039,
     "language": "Shell",
     "topics": [
       "ai",
@@ -313,15 +313,15 @@
       "superpowers"
     ],
     "created_at": "2025-10-09T19:45:18Z",
-    "pushed_at": "2026-12-10T08:17:53Z",
-    "growth": 562
+    "pushed_at": "2026-12-11T00:51:00Z",
+    "growth": 495
   },
   {
     "full_name": "affaan-m/ECC",
     "html_url": "https://github.com/affaan-m/ECC",
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-    "stars": 320701,
-    "forks": 46971,
+    "stars": 321232,
+    "forks": 47039,
     "language": "JavaScript",
     "topics": [
       "ai-agents",
@@ -335,14 +335,14 @@
     ],
     "created_at": "2026-01-18T00:51:51Z",
     "pushed_at": "2026-12-10T04:25:46Z",
-    "growth": 784
+    "growth": 531
   },
   {
     "full_name": "deepseek-ai/deepseek-harness",
     "html_url": "https://github.com/deepseek-ai/deepseek-harness",
     "description": "DeepSeek Harness: Everything is a Plugin.",
-    "stars": 293029,
-    "forks": 36842,
+    "stars": 293517,
+    "forks": 36916,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -351,15 +351,15 @@
       "dsh-plugin"
     ],
     "created_at": "2026-08-13T11:56:32Z",
-    "pushed_at": "2026-12-05T14:05:59Z",
-    "growth": 391
+    "pushed_at": "2026-12-11T13:38:09Z",
+    "growth": 488
   },
   {
     "full_name": "practical-tutorials/project-based-learning",
     "html_url": "https://github.com/practical-tutorials/project-based-learning",
     "description": "Curated list of project-based tutorials",
-    "stars": 291331,
-    "forks": 36913,
+    "stars": 291374,
+    "forks": 36907,
     "language": "Python",
     "topics": [
       "beginner-project",
@@ -373,7 +373,7 @@
     ],
     "created_at": "2017-04-12T05:07:46Z",
     "pushed_at": "2026-12-07T06:42:19Z",
-    "growth": 66
+    "growth": 43
   },
   {
     "full_name": "996icu/996.ICU",
@@ -385,14 +385,14 @@
     "topics": [],
     "created_at": "2019-03-26T07:31:14Z",
     "pushed_at": "2025-08-22T06:01:29Z",
-    "growth": -4
+    "growth": 0
   },
   {
     "full_name": "NousResearch/hermes-agent",
     "html_url": "https://github.com/NousResearch/hermes-agent",
     "description": "The agent that grows with you",
-    "stars": 270022,
-    "forks": 61648,
+    "stars": 270633,
+    "forks": 61831,
     "language": "Python",
     "topics": [
       "ai",
@@ -410,15 +410,15 @@
       "openai"
     ],
     "created_at": "2025-07-22T22:22:28Z",
-    "pushed_at": "2026-12-10T16:13:39Z",
-    "growth": 471
+    "pushed_at": "2026-12-11T17:09:13Z",
+    "growth": 611
   },
   {
     "full_name": "trimstray/the-book-of-secret-knowledge",
     "html_url": "https://github.com/trimstray/the-book-of-secret-knowledge",
     "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
-    "stars": 264982,
-    "forks": 15081,
+    "stars": 265239,
+    "forks": 15086,
     "language": "-",
     "topics": [
       "awesome",
@@ -443,26 +443,26 @@
     ],
     "created_at": "2018-06-23T10:43:14Z",
     "pushed_at": "2024-11-19T14:00:38Z",
-    "growth": 247
+    "growth": 257
   },
   {
     "full_name": "torvalds/linux",
     "html_url": "https://github.com/torvalds/linux",
     "description": "Linux kernel source tree",
-    "stars": 257685,
-    "forks": 66984,
+    "stars": 257790,
+    "forks": 67005,
     "language": "C",
     "topics": [],
     "created_at": "2011-09-04T22:48:12Z",
-    "pushed_at": "2026-12-10T16:01:14Z",
-    "growth": 11
+    "pushed_at": "2026-12-11T16:56:01Z",
+    "growth": 105
   },
   {
     "full_name": "react/react",
     "html_url": "https://github.com/react/react",
     "description": "The library for web and native user interfaces.",
-    "stars": 252508,
-    "forks": 51890,
+    "stars": 252535,
+    "forks": 51911,
     "language": "JavaScript",
     "topics": [
       "declarative",
@@ -473,38 +473,38 @@
       "ui"
     ],
     "created_at": "2013-05-24T16:15:54Z",
-    "pushed_at": "2026-12-10T14:25:27Z",
-    "growth": -37
+    "pushed_at": "2026-12-11T16:35:43Z",
+    "growth": 27
   },
   {
     "full_name": "multica-ai/andrej-karpathy-skills",
     "html_url": "https://github.com/multica-ai/andrej-karpathy-skills",
     "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-    "stars": 239874,
-    "forks": 23821,
+    "stars": 240053,
+    "forks": 23840,
     "language": "-",
     "topics": [],
     "created_at": "2026-01-27T03:53:13Z",
     "pushed_at": "2026-04-20T10:05:04Z",
-    "growth": 256
+    "growth": 179
   },
   {
     "full_name": "anomalyco/opencode",
     "html_url": "https://github.com/anomalyco/opencode",
     "description": "The open source coding agent.",
-    "stars": 232249,
-    "forks": 31823,
+    "stars": 232477,
+    "forks": 31861,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2025-04-30T20:08:00Z",
-    "pushed_at": "2026-12-10T16:09:24Z",
-    "growth": 263
+    "pushed_at": "2026-12-11T17:27:25Z",
+    "growth": 227
   },
   {
     "full_name": "TheAlgorithms/Python",
     "html_url": "https://github.com/TheAlgorithms/Python",
     "description": "All Algorithms implemented in Python",
-    "stars": 226744,
+    "stars": 226758,
     "forks": 51372,
     "language": "Python",
     "topics": [
@@ -525,14 +525,14 @@
     ],
     "created_at": "2016-07-16T09:44:01Z",
     "pushed_at": "2026-12-08T10:48:34Z",
-    "growth": 23
+    "growth": 14
   },
   {
     "full_name": "firecrawl/firecrawl",
     "html_url": "https://github.com/firecrawl/firecrawl",
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "stars": 218890,
-    "forks": 11544,
+    "stars": 219372,
+    "forks": 11562,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -556,15 +556,15 @@
       "webscraping"
     ],
     "created_at": "2024-04-15T21:02:29Z",
-    "pushed_at": "2026-12-10T15:33:00Z",
-    "growth": 328
+    "pushed_at": "2026-12-11T14:53:22Z",
+    "growth": 482
   },
   {
     "full_name": "yt-dlp/yt-dlp",
     "html_url": "https://github.com/yt-dlp/yt-dlp",
     "description": "A feature-rich command-line audio/video downloader",
-    "stars": 214434,
-    "forks": 19091,
+    "stars": 214684,
+    "forks": 19113,
     "language": "Python",
     "topics": [
       "cli",
@@ -576,15 +576,15 @@
       "yt-dlp"
     ],
     "created_at": "2020-10-26T04:22:55Z",
-    "pushed_at": "2026-12-09T16:44:04Z",
-    "growth": 282
+    "pushed_at": "2026-12-10T23:26:05Z",
+    "growth": 250
   },
   {
     "full_name": "n8n-io/n8n",
     "html_url": "https://github.com/n8n-io/n8n",
     "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-    "stars": 213698,
-    "forks": 61800,
+    "stars": 213860,
+    "forks": 61815,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -609,15 +609,15 @@
       "workflow-automation"
     ],
     "created_at": "2019-06-22T09:24:21Z",
-    "pushed_at": "2026-12-10T16:13:08Z",
-    "growth": 80
+    "pushed_at": "2026-12-11T17:25:56Z",
+    "growth": 162
   },
   {
     "full_name": "ossu/computer-science",
     "html_url": "https://github.com/ossu/computer-science",
     "description": "🎓 Path to a free self-taught education in Computer Science!",
-    "stars": 212449,
-    "forks": 26361,
+    "stars": 212570,
+    "forks": 26385,
     "language": "HTML",
     "topics": [
       "awesome-list",
@@ -627,14 +627,14 @@
     ],
     "created_at": "2014-05-04T00:18:39Z",
     "pushed_at": "2026-12-09T03:50:07Z",
-    "growth": 26
+    "growth": 121
   },
   {
     "full_name": "vuejs/vue",
     "html_url": "https://github.com/vuejs/vue",
     "description": "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core",
-    "stars": 211924,
-    "forks": 33630,
+    "stars": 211919,
+    "forks": 33627,
     "language": "TypeScript",
     "topics": [
       "framework",
@@ -644,6 +644,6 @@
     ],
     "created_at": "2013-07-29T03:24:51Z",
     "pushed_at": "2024-10-10T07:24:15Z",
-    "growth": -2
+    "growth": -5
   }
 ]
