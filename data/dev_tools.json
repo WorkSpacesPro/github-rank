@@ -3,8 +3,8 @@
     "full_name": "HKUDS/DeepTutor",
     "html_url": "https://github.com/HKUDS/DeepTutor",
     "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
-    "stars": 66933,
-    "forks": 8057,
+    "stars": 67041,
+    "forks": 8074,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -18,15 +18,15 @@
       "rag"
     ],
     "created_at": "2025-12-28T15:35:54Z",
-    "pushed_at": "2026-12-11T17:14:38Z",
-    "growth": 169
+    "pushed_at": "2026-12-12T13:59:33Z",
+    "growth": 108
   },
   {
     "full_name": "darknessomi/musicbox",
     "html_url": "https://github.com/darknessomi/musicbox",
     "description": "网易云音乐命令行版本",
-    "stars": 9874,
-    "forks": 1564,
+    "stars": 9876,
+    "forks": 1563,
     "language": "Python",
     "topics": [
       "cli-tool",
@@ -37,13 +37,13 @@
     ],
     "created_at": "2014-08-05T03:28:24Z",
     "pushed_at": "2026-12-09T08:37:01Z",
-    "growth": 1
+    "growth": 2
   },
   {
     "full_name": "voidcosmos/npkill",
     "html_url": "https://github.com/voidcosmos/npkill",
     "description": "Easily find and remove old and heavy node_modules 📦, artifacts, caches and dev leftovers 🧹",
-    "stars": 9822,
+    "stars": 9828,
     "forks": 276,
     "language": "TypeScript",
     "topics": [
@@ -64,14 +64,14 @@
     ],
     "created_at": "2019-06-30T12:26:26Z",
     "pushed_at": "2026-12-05T18:22:28Z",
-    "growth": 1
+    "growth": 6
   },
   {
     "full_name": "FlorianBruniaux/claude-code-ultimate-guide",
     "html_url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
     "description": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
-    "stars": 7678,
-    "forks": 959,
+    "stars": 7684,
+    "forks": 960,
     "language": "Python",
     "topics": [
       "agentic-coding",
@@ -96,8 +96,8 @@
       "vibe-coding"
     ],
     "created_at": "2026-01-09T13:42:10Z",
-    "pushed_at": "2026-12-11T17:10:48Z",
-    "growth": 13
+    "pushed_at": "2026-12-12T16:12:53Z",
+    "growth": 6
   },
   {
     "full_name": "mixn/carbon-now-cli",
@@ -120,7 +120,7 @@
     ],
     "created_at": "2018-07-02T13:33:05Z",
     "pushed_at": "2025-11-14T13:08:50Z",
-    "growth": -1
+    "growth": 0
   },
   {
     "full_name": "unhappychoice/gitlogue",

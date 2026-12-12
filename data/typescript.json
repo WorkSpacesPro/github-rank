@@ -3,8 +3,8 @@
     "full_name": "morluto/rea",
     "html_url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-    "stars": 496482,
-    "forks": 119417,
+    "stars": 497210,
+    "forks": 119551,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -29,15 +29,15 @@
       "typescript"
     ],
     "created_at": "2026-04-14T00:51:32Z",
-    "pushed_at": "2026-12-11T17:27:09Z",
-    "growth": 1016
+    "pushed_at": "2026-12-12T14:15:19Z",
+    "growth": 728
   },
   {
     "full_name": "freeCodeCamp/freeCodeCamp",
     "html_url": "https://github.com/freeCodeCamp/freeCodeCamp",
     "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-    "stars": 460184,
-    "forks": 47418,
+    "stars": 460196,
+    "forks": 47285,
     "language": "TypeScript",
     "topics": [
       "careers",
@@ -57,15 +57,15 @@
       "teachers"
     ],
     "created_at": "2014-12-24T17:49:19Z",
-    "pushed_at": "2026-12-11T16:58:27Z",
-    "growth": 42
+    "pushed_at": "2026-12-12T13:53:00Z",
+    "growth": 12
   },
   {
     "full_name": "openclaw/openclaw",
     "html_url": "https://github.com/openclaw/openclaw",
     "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
-    "stars": 396010,
-    "forks": 83149,
+    "stars": 396051,
+    "forks": 83159,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -77,15 +77,15 @@
       "personal"
     ],
     "created_at": "2025-11-24T10:16:47Z",
-    "pushed_at": "2026-12-11T17:26:53Z",
-    "growth": 44
+    "pushed_at": "2026-12-12T16:18:58Z",
+    "growth": 41
   },
   {
     "full_name": "nilbuild/developer-roadmap",
     "html_url": "https://github.com/nilbuild/developer-roadmap",
     "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-    "stars": 373698,
-    "forks": 45504,
+    "stars": 373736,
+    "forks": 45502,
     "language": "TypeScript",
     "topics": [
       "angular-roadmap",
@@ -108,15 +108,15 @@
       "vue-roadmap"
     ],
     "created_at": "2017-03-15T13:45:52Z",
-    "pushed_at": "2026-12-10T16:21:03Z",
-    "growth": 71
+    "pushed_at": "2026-12-11T23:38:25Z",
+    "growth": 38
   },
   {
     "full_name": "deepseek-ai/deepseek-harness",
     "html_url": "https://github.com/deepseek-ai/deepseek-harness",
     "description": "DeepSeek Harness: Everything is a Plugin.",
-    "stars": 293517,
-    "forks": 36916,
+    "stars": 293896,
+    "forks": 36969,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -125,27 +125,27 @@
       "dsh-plugin"
     ],
     "created_at": "2026-08-13T11:56:32Z",
-    "pushed_at": "2026-12-11T13:38:09Z",
-    "growth": 488
+    "pushed_at": "2026-12-12T11:33:26Z",
+    "growth": 379
   },
   {
     "full_name": "anomalyco/opencode",
     "html_url": "https://github.com/anomalyco/opencode",
     "description": "The open source coding agent.",
-    "stars": 232477,
-    "forks": 31861,
+    "stars": 232617,
+    "forks": 31891,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2025-04-30T20:08:00Z",
-    "pushed_at": "2026-12-11T17:27:25Z",
-    "growth": 227
+    "pushed_at": "2026-12-12T15:13:37Z",
+    "growth": 140
   },
   {
     "full_name": "firecrawl/firecrawl",
     "html_url": "https://github.com/firecrawl/firecrawl",
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "stars": 219372,
-    "forks": 11562,
+    "stars": 219684,
+    "forks": 11581,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -169,15 +169,15 @@
       "webscraping"
     ],
     "created_at": "2024-04-15T21:02:29Z",
-    "pushed_at": "2026-12-11T14:53:22Z",
-    "growth": 482
+    "pushed_at": "2026-12-12T05:20:36Z",
+    "growth": 312
   },
   {
     "full_name": "n8n-io/n8n",
     "html_url": "https://github.com/n8n-io/n8n",
     "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-    "stars": 213860,
-    "forks": 61815,
+    "stars": 213934,
+    "forks": 61827,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -202,15 +202,15 @@
       "workflow-automation"
     ],
     "created_at": "2019-06-22T09:24:21Z",
-    "pushed_at": "2026-12-11T17:25:56Z",
-    "growth": 162
+    "pushed_at": "2026-12-12T15:42:33Z",
+    "growth": 74
   },
   {
     "full_name": "vuejs/vue",
     "html_url": "https://github.com/vuejs/vue",
     "description": "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core",
-    "stars": 211919,
-    "forks": 33627,
+    "stars": 211887,
+    "forks": 33606,
     "language": "TypeScript",
     "topics": [
       "framework",
@@ -220,14 +220,14 @@
     ],
     "created_at": "2013-07-29T03:24:51Z",
     "pushed_at": "2024-10-10T07:24:15Z",
-    "growth": -5
+    "growth": -32
   },
   {
     "full_name": "microsoft/vscode",
     "html_url": "https://github.com/microsoft/vscode",
     "description": "Visual Studio Code",
-    "stars": 195615,
-    "forks": 44307,
+    "stars": 195522,
+    "forks": 44957,
     "language": "TypeScript",
     "topics": [
       "editor",
@@ -237,15 +237,15 @@
       "visual-studio-code"
     ],
     "created_at": "2015-09-03T20:23:38Z",
-    "pushed_at": "2026-12-11T17:16:39Z",
-    "growth": 40
+    "pushed_at": "2026-12-12T16:18:32Z",
+    "growth": -93
   },
   {
     "full_name": "stablyai/orca",
     "html_url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "stars": 175389,
-    "forks": 11297,
+    "stars": 177292,
+    "forks": 11430,
     "language": "TypeScript",
     "topics": [
       "agent-ide",
@@ -270,15 +270,15 @@
       "yc-backed"
     ],
     "created_at": "2026-03-17T03:28:57Z",
-    "pushed_at": "2026-12-11T17:26:08Z",
-    "growth": 3291
+    "pushed_at": "2026-12-12T16:14:15Z",
+    "growth": 1903
   },
   {
     "full_name": "clash-verge-rev/clash-verge-rev",
     "html_url": "https://github.com/clash-verge-rev/clash-verge-rev",
     "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-    "stars": 163803,
-    "forks": 11762,
+    "stars": 163955,
+    "forks": 11772,
     "language": "TypeScript",
     "topics": [
       "clash",
@@ -291,27 +291,27 @@
       "windows"
     ],
     "created_at": "2023-11-21T18:24:03Z",
-    "pushed_at": "2026-12-11T17:17:40Z",
-    "growth": 202
+    "pushed_at": "2026-12-12T12:50:54Z",
+    "growth": 152
   },
   {
     "full_name": "anthropics/claude-code",
     "html_url": "https://github.com/anthropics/claude-code",
     "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-    "stars": 158989,
-    "forks": 25294,
+    "stars": 159056,
+    "forks": 25134,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2025-02-22T17:41:21Z",
-    "pushed_at": "2026-12-11T16:05:22Z",
-    "growth": 180
+    "pushed_at": "2026-12-12T01:35:26Z",
+    "growth": 67
   },
   {
     "full_name": "iptv-org/iptv",
     "html_url": "https://github.com/iptv-org/iptv",
     "description": "Collection of publicly available IPTV channels from all over the world",
-    "stars": 146442,
-    "forks": 8768,
+    "stars": 146551,
+    "forks": 8747,
     "language": "TypeScript",
     "topics": [
       "iptv",
@@ -321,15 +321,15 @@
       "tv"
     ],
     "created_at": "2018-11-14T22:00:57Z",
-    "pushed_at": "2026-12-11T00:13:53Z",
-    "growth": 74
+    "pushed_at": "2026-12-12T00:12:39Z",
+    "growth": 109
   },
   {
     "full_name": "yangshun/tech-interview-handbook",
     "html_url": "https://github.com/yangshun/tech-interview-handbook",
     "description": "Curated coding interview preparation materials for busy software engineers",
-    "stars": 143931,
-    "forks": 16918,
+    "stars": 143944,
+    "forks": 16919,
     "language": "TypeScript",
     "topics": [
       "algorithm",
@@ -345,14 +345,14 @@
     ],
     "created_at": "2016-07-05T05:00:48Z",
     "pushed_at": "2026-08-07T12:06:42Z",
-    "growth": 3
+    "growth": 13
   },
   {
     "full_name": "garrytan/gstack",
     "html_url": "https://github.com/garrytan/gstack",
     "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-    "stars": 143568,
-    "forks": 21333,
+    "stars": 143720,
+    "forks": 21347,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -362,15 +362,15 @@
       "codex"
     ],
     "created_at": "2026-03-11T21:22:45Z",
-    "pushed_at": "2026-12-11T17:22:41Z",
-    "growth": 249
+    "pushed_at": "2026-12-12T16:18:21Z",
+    "growth": 152
   },
   {
     "full_name": "excalidraw/excalidraw",
     "html_url": "https://github.com/excalidraw/excalidraw",
     "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
-    "stars": 137265,
-    "forks": 16559,
+    "stars": 137309,
+    "forks": 16569,
     "language": "TypeScript",
     "topics": [
       "canvas",
@@ -382,15 +382,15 @@
       "whiteboard"
     ],
     "created_at": "2020-01-02T01:04:43Z",
-    "pushed_at": "2026-12-11T17:05:33Z",
-    "growth": 61
+    "pushed_at": "2026-12-12T14:04:06Z",
+    "growth": 44
   },
   {
     "full_name": "shadcn-ui/ui",
     "html_url": "https://github.com/shadcn-ui/ui",
     "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-    "stars": 130501,
-    "forks": 11577,
+    "stars": 130477,
+    "forks": 11413,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -413,44 +413,45 @@
     ],
     "created_at": "2023-01-04T12:43:27Z",
     "pushed_at": "2026-12-10T16:15:37Z",
-    "growth": 75
+    "growth": -24
   },
   {
     "full_name": "earendil-works/pi",
     "html_url": "https://github.com/earendil-works/pi",
     "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-    "stars": 126760,
-    "forks": 16431,
+    "stars": 126886,
+    "forks": 16450,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2025-08-09T14:03:50Z",
-    "pushed_at": "2026-12-11T17:23:22Z",
-    "growth": 189
+    "pushed_at": "2026-12-12T16:18:08Z",
+    "growth": 126
   },
   {
     "full_name": "TauricResearch/TradingAgents",
     "html_url": "https://github.com/TauricResearch/TradingAgents",
     "description": "TradingAgents: Towards Agentic Finance Research",
-    "stars": 126082,
-    "forks": 24097,
+    "stars": 126157,
+    "forks": 24116,
     "language": "TypeScript",
     "topics": [
       "agent",
       "finance",
+      "investment",
       "llm",
       "multiagent",
       "trading"
     ],
     "created_at": "2024-12-28T03:31:08Z",
-    "pushed_at": "2026-12-08T21:46:59Z",
+    "pushed_at": "2026-12-12T03:38:08Z",
     "growth": 75
   },
   {
     "full_name": "thedotmack/claude-mem",
     "html_url": "https://github.com/thedotmack/claude-mem",
     "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-    "stars": 122589,
-    "forks": 10717,
+    "stars": 122679,
+    "forks": 10729,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -475,44 +476,15 @@
       "supermemory"
     ],
     "created_at": "2025-08-31T20:50:03Z",
-    "pushed_at": "2026-12-11T17:18:05Z",
-    "growth": 118
-  },
-  {
-    "full_name": "immich-app/immich",
-    "html_url": "https://github.com/immich-app/immich",
-    "description": "High performance self-hosted photo and video management solution.",
-    "stars": 121287,
-    "forks": 7833,
-    "language": "TypeScript",
-    "topics": [
-      "backup-tool",
-      "flutter",
-      "google-photos",
-      "google-photos-alternative",
-      "javascript",
-      "mobile-app",
-      "nestjs",
-      "nodejs",
-      "photo-gallery",
-      "photos",
-      "photos-management",
-      "self-hosted",
-      "svelte",
-      "sveltekit",
-      "typescript",
-      "videos"
-    ],
-    "created_at": "2022-02-03T15:56:27Z",
-    "pushed_at": "2026-12-11T17:17:14Z",
-    "growth": 62
+    "pushed_at": "2026-12-12T03:43:10Z",
+    "growth": 90
   },
   {
     "full_name": "paperclipai/paperclip",
     "html_url": "https://github.com/paperclipai/paperclip",
     "description": "The open-source app everyone uses to manage agents at work",
-    "stars": 121103,
-    "forks": 20214,
+    "stars": 121275,
+    "forks": 20258,
     "language": "TypeScript",
     "topics": [
       "acpx",
@@ -537,15 +509,44 @@
       "workflow-automation"
     ],
     "created_at": "2026-03-02T15:01:51Z",
-    "pushed_at": "2026-12-11T17:23:37Z",
-    "growth": 226
+    "pushed_at": "2026-12-12T16:17:44Z",
+    "growth": 172
+  },
+  {
+    "full_name": "immich-app/immich",
+    "html_url": "https://github.com/immich-app/immich",
+    "description": "High performance self-hosted photo and video management solution.",
+    "stars": 121259,
+    "forks": 7844,
+    "language": "TypeScript",
+    "topics": [
+      "backup-tool",
+      "flutter",
+      "google-photos",
+      "google-photos-alternative",
+      "javascript",
+      "mobile-app",
+      "nestjs",
+      "nodejs",
+      "photo-gallery",
+      "photos",
+      "photos-management",
+      "self-hosted",
+      "svelte",
+      "sveltekit",
+      "typescript",
+      "videos"
+    ],
+    "created_at": "2022-02-03T15:56:27Z",
+    "pushed_at": "2026-12-12T15:55:12Z",
+    "growth": -28
   },
   {
     "full_name": "supabase/supabase",
     "html_url": "https://github.com/supabase/supabase",
     "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-    "stars": 115977,
-    "forks": 15178,
+    "stars": 115916,
+    "forks": 15060,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -569,15 +570,15 @@
       "websockets"
     ],
     "created_at": "2019-10-12T05:56:49Z",
-    "pushed_at": "2026-12-11T17:13:50Z",
-    "growth": 23
+    "pushed_at": "2026-12-12T14:30:48Z",
+    "growth": -61
   },
   {
     "full_name": "nexu-io/open-design",
     "html_url": "https://github.com/nexu-io/open-design",
     "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-    "stars": 111950,
-    "forks": 12582,
+    "stars": 112038,
+    "forks": 12591,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -602,15 +603,15 @@
       "vibe-coding"
     ],
     "created_at": "2026-04-28T04:25:20Z",
-    "pushed_at": "2026-12-11T11:20:14Z",
-    "growth": 135
+    "pushed_at": "2026-12-12T01:14:28Z",
+    "growth": 88
   },
   {
     "full_name": "google-gemini/gemini-cli",
     "html_url": "https://github.com/google-gemini/gemini-cli",
     "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-    "stars": 109908,
-    "forks": 15138,
+    "stars": 109918,
+    "forks": 15143,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -622,15 +623,15 @@
       "mcp-server"
     ],
     "created_at": "2025-04-17T17:04:31Z",
-    "pushed_at": "2026-12-11T01:33:36Z",
-    "growth": 41
+    "pushed_at": "2026-12-12T01:16:46Z",
+    "growth": 10
   },
   {
     "full_name": "microsoft/playwright",
     "html_url": "https://github.com/microsoft/playwright",
     "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
-    "stars": 102333,
-    "forks": 7150,
+    "stars": 102383,
+    "forks": 7153,
     "language": "TypeScript",
     "topics": [
       "automation",
@@ -650,15 +651,15 @@
       "webkit"
     ],
     "created_at": "2019-11-15T18:32:42Z",
-    "pushed_at": "2026-12-11T17:09:32Z",
-    "growth": 76
+    "pushed_at": "2026-12-12T03:39:01Z",
+    "growth": 50
   },
   {
     "full_name": "angular/angular",
     "html_url": "https://github.com/angular/angular",
     "description": "Deliver web apps with confidence 🚀",
-    "stars": 101677,
-    "forks": 28047,
+    "stars": 101562,
+    "forks": 27901,
     "language": "TypeScript",
     "topics": [
       "angular",
@@ -671,13 +672,13 @@
     ],
     "created_at": "2014-09-18T16:12:01Z",
     "pushed_at": "2026-12-10T20:41:59Z",
-    "growth": -2
+    "growth": -115
   },
   {
     "full_name": "ant-design/ant-design",
     "html_url": "https://github.com/ant-design/ant-design",
     "description": "An enterprise-class UI design language and React UI library",
-    "stars": 100548,
+    "stars": 100562,
     "forks": 54595,
     "language": "TypeScript",
     "topics": [
@@ -690,15 +691,15 @@
       "ui-library"
     ],
     "created_at": "2015-04-24T15:37:24Z",
-    "pushed_at": "2026-12-11T13:51:17Z",
-    "growth": 8
+    "pushed_at": "2026-12-12T12:56:53Z",
+    "growth": 14
   },
   {
     "full_name": "OpenCut-app/OpenCut",
     "html_url": "https://github.com/OpenCut-app/OpenCut",
     "description": "The open-source CapCut alternative",
-    "stars": 100300,
-    "forks": 10069,
+    "stars": 100345,
+    "forks": 10076,
     "language": "TypeScript",
     "topics": [
       "editor",
@@ -707,6 +708,6 @@
     ],
     "created_at": "2025-06-22T08:02:17Z",
     "pushed_at": "2026-09-24T09:24:44Z",
-    "growth": 61
+    "growth": 45
   }
 ]
