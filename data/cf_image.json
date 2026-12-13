@@ -27,15 +27,15 @@
       "weibo"
     ],
     "created_at": "2017-12-12T08:39:44Z",
-    "pushed_at": "2026-12-12T14:51:33Z",
-    "growth": 1
+    "pushed_at": "2026-12-13T06:37:33Z",
+    "growth": 0
   },
   {
     "full_name": "MarSeventh/CloudFlare-ImgBed",
     "html_url": "https://github.com/MarSeventh/CloudFlare-ImgBed",
     "description": "🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.",
-    "stars": 7053,
-    "forks": 9034,
+    "stars": 7054,
+    "forks": 9042,
     "language": "JavaScript",
     "topics": [
       "asset-management",
@@ -55,14 +55,14 @@
     ],
     "created_at": "2024-07-19T15:24:19Z",
     "pushed_at": "2026-12-11T09:35:25Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "cf-pages/Telegraph-Image",
     "html_url": "https://github.com/cf-pages/Telegraph-Image",
     "description": "Image Hosting solution, Flickr/imgur alternative, make it easy for users to share their images. Using Cloudflare Pages and Telegraph.",
-    "stars": 4711,
-    "forks": 8824,
+    "stars": 4712,
+    "forks": 8822,
     "language": "HTML",
     "topics": [
       "cloudflare",
@@ -79,14 +79,14 @@
     ],
     "created_at": "2022-10-31T18:33:24Z",
     "pushed_at": "2026-07-27T03:57:46Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "elliothux/open-compute",
     "html_url": "https://github.com/elliothux/open-compute",
     "description": "Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Service Bindings、Dynamic Workers、LogTail、Gateway in one Rust binary.",
-    "stars": 4662,
-    "forks": 339,
+    "stars": 4663,
+    "forks": 338,
     "language": "Rust",
     "topics": [
       "cloud",
@@ -112,7 +112,7 @@
     ],
     "created_at": "2026-08-23T04:34:25Z",
     "pushed_at": "2026-12-12T12:53:25Z",
-    "growth": -2
+    "growth": 1
   },
   {
     "full_name": "oznu/docker-cloudflare-ddns",
@@ -136,7 +136,7 @@
     ],
     "created_at": "2017-08-21T09:07:28Z",
     "pushed_at": "2022-08-10T14:57:48Z",
-    "growth": -1
+    "growth": 0
   },
   {
     "full_name": "0-RTT/telegraph",
@@ -281,8 +281,8 @@
     "full_name": "CaddyBuilds/caddy-cloudflare",
     "html_url": "https://github.com/CaddyBuilds/caddy-cloudflare",
     "description": "Caddy Docker image with Cloudflare DNS module",
-    "stars": 342,
-    "forks": 81,
+    "stars": 344,
+    "forks": 82,
     "language": "Dockerfile",
     "topics": [
       "acme",
@@ -300,14 +300,14 @@
     ],
     "created_at": "2024-05-26T10:57:25Z",
     "pushed_at": "2026-11-07T03:48:53Z",
-    "growth": 0
+    "growth": 2
   },
   {
     "full_name": "saurav-z/free-image-generation-api",
     "html_url": "https://github.com/saurav-z/free-image-generation-api",
     "description": "Free AI Image Generation API using Cloudflare Workers",
     "stars": 331,
-    "forks": 137,
+    "forks": 138,
     "language": "HTML",
     "topics": [
       "ai",
@@ -318,7 +318,7 @@
     ],
     "created_at": "2025-07-02T08:08:01Z",
     "pushed_at": "2026-03-13T11:37:19Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "crazy-max/docker-cloudflared",
@@ -378,13 +378,13 @@
     "full_name": "KJGX66F/unikraft-xray-node",
     "html_url": "https://github.com/KJGX66F/unikraft-xray-node",
     "description": "Unikraft Cloud xray VLESS node: WS primary + XHTTP backup, direct + Cloudflare dual links. GitHub Actions builds the image to GHCR; fork and build your own.",
-    "stars": 253,
+    "stars": 255,
     "forks": 478,
     "language": "Shell",
     "topics": [],
     "created_at": "2026-11-19T05:03:25Z",
     "pushed_at": "2026-11-19T09:17:57Z",
-    "growth": 1
+    "growth": 2
   },
   {
     "full_name": "WuMingDao/zenith-image-generator",
@@ -482,7 +482,7 @@
       "laravel"
     ],
     "created_at": "2025-04-13T11:12:32Z",
-    "pushed_at": "2026-12-06T13:34:00Z",
+    "pushed_at": "2026-12-13T10:22:15Z",
     "growth": 0
   },
   {
@@ -526,7 +526,7 @@
     "full_name": "Cherry/placeholders.dev",
     "html_url": "https://github.com/Cherry/placeholders.dev",
     "description": "Generate custom placeholder images, powered by Cloudflare Workers in 330+ edge locations",
-    "stars": 163,
+    "stars": 164,
     "forks": 101,
     "language": "TypeScript",
     "topics": [
@@ -535,7 +535,7 @@
     ],
     "created_at": "2020-02-19T16:11:43Z",
     "pushed_at": "2026-09-17T13:51:30Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "iiop123/workers-image-hosting",

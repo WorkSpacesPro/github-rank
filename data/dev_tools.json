@@ -2,9 +2,9 @@
   {
     "full_name": "HKUDS/DeepTutor",
     "html_url": "https://github.com/HKUDS/DeepTutor",
-    "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.",
-    "stars": 67041,
-    "forks": 8074,
+    "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
+    "stars": 67186,
+    "forks": 8097,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -18,8 +18,8 @@
       "rag"
     ],
     "created_at": "2025-12-28T15:35:54Z",
-    "pushed_at": "2026-12-12T13:59:33Z",
-    "growth": 108
+    "pushed_at": "2026-12-13T12:25:24Z",
+    "growth": 145
   },
   {
     "full_name": "darknessomi/musicbox",
@@ -37,13 +37,13 @@
     ],
     "created_at": "2014-08-05T03:28:24Z",
     "pushed_at": "2026-12-09T08:37:01Z",
-    "growth": 2
+    "growth": 0
   },
   {
     "full_name": "voidcosmos/npkill",
     "html_url": "https://github.com/voidcosmos/npkill",
     "description": "Easily find and remove old and heavy node_modules 📦, artifacts, caches and dev leftovers 🧹",
-    "stars": 9828,
+    "stars": 9830,
     "forks": 276,
     "language": "TypeScript",
     "topics": [
@@ -64,14 +64,14 @@
     ],
     "created_at": "2019-06-30T12:26:26Z",
     "pushed_at": "2026-12-05T18:22:28Z",
-    "growth": 6
+    "growth": 2
   },
   {
     "full_name": "FlorianBruniaux/claude-code-ultimate-guide",
     "html_url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
     "description": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
-    "stars": 7684,
-    "forks": 960,
+    "stars": 7688,
+    "forks": 962,
     "language": "Python",
     "topics": [
       "agentic-coding",
@@ -96,8 +96,8 @@
       "vibe-coding"
     ],
     "created_at": "2026-01-09T13:42:10Z",
-    "pushed_at": "2026-12-12T16:12:53Z",
-    "growth": 6
+    "pushed_at": "2026-12-13T14:25:25Z",
+    "growth": 4
   },
   {
     "full_name": "mixn/carbon-now-cli",
@@ -126,7 +126,7 @@
     "full_name": "unhappychoice/gitlogue",
     "html_url": "https://github.com/unhappychoice/gitlogue",
     "description": "A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animated story.",
-    "stars": 5304,
+    "stars": 5306,
     "forks": 125,
     "language": "Rust",
     "topics": [
@@ -153,6 +153,6 @@
     ],
     "created_at": "2025-11-08T21:22:33Z",
     "pushed_at": "2026-12-11T13:40:17Z",
-    "growth": 0
+    "growth": 2
   }
 ]
