@@ -3,8 +3,8 @@
     "full_name": "miantiao-me/Sink",
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-    "stars": 7337,
-    "forks": 5488,
+    "stars": 7338,
+    "forks": 5492,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -18,15 +18,15 @@
       "web-analytics"
     ],
     "created_at": "2024-05-05T13:53:54Z",
-    "pushed_at": "2026-12-13T11:51:39Z",
-    "growth": 3
+    "pushed_at": "2026-12-14T11:20:08Z",
+    "growth": 1
   },
   {
     "full_name": "benvinegar/counterscale",
     "html_url": "https://github.com/benvinegar/counterscale",
     "description": "Scalable web analytics you run yourself on Cloudflare",
     "stars": 2224,
-    "forks": 152,
+    "forks": 155,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -37,13 +37,13 @@
     ],
     "created_at": "2023-12-22T01:25:05Z",
     "pushed_at": "2026-10-04T20:18:02Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "RavelloH/InsightFlare",
     "html_url": "https://github.com/RavelloH/InsightFlare",
     "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
-    "stars": 793,
+    "stars": 796,
     "forks": 21,
     "language": "TypeScript",
     "topics": [
@@ -62,27 +62,27 @@
       "web-analytics"
     ],
     "created_at": "2026-02-28T17:21:17Z",
-    "pushed_at": "2026-12-13T13:02:54Z",
-    "growth": 0
+    "pushed_at": "2026-12-14T15:40:31Z",
+    "growth": 3
   },
   {
     "full_name": "TangSY/edge-next-starter",
     "html_url": "https://github.com/TangSY/edge-next-starter",
     "description": "An out‑of‑the‑box Next.js + Cloudflare full‑stack starter integrating Edge Runtime, D1 database, R2 storage, KV cache, Analytics Engine hooks, and a complete CI/CD pipeline.一个开箱即用的 Next.js + Cloudflare 全栈项目模板，集成 Edge Runtime、D1 数据库、R2 存储和完整的 CI/CD 流程。",
-    "stars": 477,
+    "stars": 476,
     "forks": 103,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2025-10-26T03:09:36Z",
     "pushed_at": "2026-02-27T05:58:32Z",
-    "growth": 0
+    "growth": -1
   },
   {
     "full_name": "shivamanupadi/traks",
     "html_url": "https://github.com/shivamanupadi/traks",
     "description": "Self-hosted, privacy-friendly web analytics that deploys into your own Cloudflare account in two minutes. Free forever, MIT.",
     "stars": 355,
-    "forks": 31,
+    "forks": 30,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -131,13 +131,13 @@
     "full_name": "qiayue/pvuv.ai",
     "html_url": "https://github.com/qiayue/pvuv.ai",
     "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
-    "stars": 163,
-    "forks": 80,
+    "stars": 172,
+    "forks": 85,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2026-07-07T09:45:28Z",
     "pushed_at": "2026-12-11T14:39:10Z",
-    "growth": 3
+    "growth": 9
   },
   {
     "full_name": "jorgelbg/dashflare",
@@ -272,6 +272,28 @@
     "growth": 0
   },
   {
+    "full_name": "ayushcmd/air-atlas",
+    "html_url": "https://github.com/ayushcmd/air-atlas",
+    "description": "Global climate intelligence platform for real-time air quality, weather monitoring, environmental analytics, and interactive 3D visualization. Copy",
+    "stars": 58,
+    "forks": 0,
+    "language": "TypeScript",
+    "topics": [
+      "air-quality",
+      "climate-change",
+      "climate-data",
+      "cloudflare",
+      "data-visualization",
+      "environment",
+      "maplibre",
+      "threejs",
+      "weather"
+    ],
+    "created_at": "2026-11-04T04:07:10Z",
+    "pushed_at": "2026-11-05T13:13:58Z",
+    "growth": 5
+  },
+  {
     "full_name": "NekroAI/one-tracker",
     "html_url": "https://github.com/NekroAI/one-tracker",
     "description": "One Tracker · AI 模型价格比较/追踪 \\| Aggregates OneHub/NewAPI/OneAPI, token normalization, auto best vendor; filters/sort/analytics · Cloudflare/Hono/React/D1/Drizzle",
@@ -291,27 +313,5 @@
     "created_at": "2025-08-27T05:56:23Z",
     "pushed_at": "2025-08-27T12:14:37Z",
     "growth": 0
-  },
-  {
-    "full_name": "ayushcmd/air-atlas",
-    "html_url": "https://github.com/ayushcmd/air-atlas",
-    "description": "Global climate intelligence platform for real-time air quality, weather monitoring, environmental analytics, and interactive 3D visualization. Copy",
-    "stars": 53,
-    "forks": 0,
-    "language": "TypeScript",
-    "topics": [
-      "air-quality",
-      "climate-change",
-      "climate-data",
-      "cloudflare",
-      "data-visualization",
-      "environment",
-      "maplibre",
-      "threejs",
-      "weather"
-    ],
-    "created_at": "2026-11-04T04:07:10Z",
-    "pushed_at": "2026-11-05T13:13:58Z",
-    "growth": null
   }
 ]

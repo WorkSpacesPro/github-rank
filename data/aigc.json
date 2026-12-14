@@ -4,7 +4,7 @@
     "html_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
     "description": "Stable Diffusion web UI",
     "stars": 165436,
-    "forks": 30790,
+    "forks": 30788,
     "language": "Python",
     "topics": [
       "ai",
@@ -26,14 +26,14 @@
     ],
     "created_at": "2022-08-22T14:05:26Z",
     "pushed_at": "2026-03-02T07:00:53Z",
-    "growth": 6
+    "growth": 0
   },
   {
     "full_name": "Comfy-Org/ComfyUI",
     "html_url": "https://github.com/Comfy-Org/ComfyUI",
     "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-    "stars": 151147,
-    "forks": 18152,
+    "stars": 151308,
+    "forks": 18189,
     "language": "Python",
     "topics": [
       "ai",
@@ -44,15 +44,15 @@
       "stable-diffusion"
     ],
     "created_at": "2023-01-17T03:15:56Z",
-    "pushed_at": "2026-12-13T14:45:51Z",
-    "growth": 133
+    "pushed_at": "2026-12-14T16:33:08Z",
+    "growth": 161
   },
   {
     "full_name": "OpenMontageInc/OpenMontage",
     "html_url": "https://github.com/OpenMontageInc/OpenMontage",
     "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
-    "stars": 87344,
-    "forks": 11977,
+    "stars": 87567,
+    "forks": 12012,
     "language": "Python",
     "topics": [
       "agent",
@@ -77,14 +77,14 @@
     ],
     "created_at": "2026-03-29T15:23:22Z",
     "pushed_at": "2026-12-11T17:44:34Z",
-    "growth": 184
+    "growth": 223
   },
   {
     "full_name": "unslothai/unsloth",
     "html_url": "https://github.com/unslothai/unsloth",
     "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-    "stars": 83788,
-    "forks": 7924,
+    "stars": 83984,
+    "forks": 7939,
     "language": "Python",
     "topics": [
       "agent",
@@ -109,15 +109,15 @@
       "unsloth"
     ],
     "created_at": "2023-11-29T16:50:09Z",
-    "pushed_at": "2026-12-13T15:14:49Z",
-    "growth": 197
+    "pushed_at": "2026-12-14T16:37:18Z",
+    "growth": 196
   },
   {
     "full_name": "mudler/LocalAI",
     "html_url": "https://github.com/mudler/LocalAI",
     "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
-    "stars": 50849,
-    "forks": 4693,
+    "stars": 50874,
+    "forks": 4698,
     "language": "Go",
     "topics": [
       "agents",
@@ -139,15 +139,15 @@
       "tts"
     ],
     "created_at": "2023-03-18T22:58:02Z",
-    "pushed_at": "2026-12-13T14:58:32Z",
-    "growth": 17
+    "pushed_at": "2026-12-14T16:35:15Z",
+    "growth": 25
   },
   {
     "full_name": "huggingface/diffusers",
     "html_url": "https://github.com/huggingface/diffusers",
     "description": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.",
-    "stars": 35097,
-    "forks": 7568,
+    "stars": 35107,
+    "forks": 7572,
     "language": "Python",
     "topics": [
       "deep-learning",
@@ -167,15 +167,15 @@
       "video2video"
     ],
     "created_at": "2022-05-30T16:04:02Z",
-    "pushed_at": "2026-12-11T02:46:39Z",
-    "growth": 4
+    "pushed_at": "2026-12-14T14:16:17Z",
+    "growth": 10
   },
   {
     "full_name": "invoke-ai/InvokeAI",
     "html_url": "https://github.com/invoke-ai/InvokeAI",
     "description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.",
-    "stars": 29344,
-    "forks": 3168,
+    "stars": 29353,
+    "forks": 3169,
     "language": "TypeScript",
     "topics": [
       "ai-art",
@@ -193,14 +193,14 @@
       "windows"
     ],
     "created_at": "2022-08-17T01:04:27Z",
-    "pushed_at": "2026-12-12T23:53:34Z",
-    "growth": 14
+    "pushed_at": "2026-12-14T16:34:53Z",
+    "growth": 9
   },
   {
     "full_name": "Sanster/IOPaint",
     "html_url": "https://github.com/Sanster/IOPaint",
     "description": "Image inpainting tool powered by SOTA AI Model. Remove any unwanted object, defect, people from your pictures or erase and replace(powered by stable diffusion) any thing on your pictures.",
-    "stars": 23281,
+    "stars": 23282,
     "forks": 2590,
     "language": "Python",
     "topics": [
@@ -214,14 +214,14 @@
     ],
     "created_at": "2021-11-15T14:16:40Z",
     "pushed_at": "2025-04-29T02:13:17Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "camenduru/stable-diffusion-webui-colab",
     "html_url": "https://github.com/camenduru/stable-diffusion-webui-colab",
     "description": "stable diffusion webui colab",
     "stars": 15876,
-    "forks": 2596,
+    "forks": 2595,
     "language": "Jupyter Notebook",
     "topics": [
       "ai",
@@ -246,14 +246,14 @@
     ],
     "created_at": "2022-10-05T02:45:59Z",
     "pushed_at": "2025-12-16T05:49:10Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "openvinotoolkit/openvino",
     "html_url": "https://github.com/openvinotoolkit/openvino",
     "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-    "stars": 13855,
-    "forks": 3968,
+    "stars": 13864,
+    "forks": 3971,
     "language": "C++",
     "topics": [
       "ai",
@@ -277,14 +277,14 @@
       "yolo"
     ],
     "created_at": "2018-10-15T10:54:40Z",
-    "pushed_at": "2026-12-13T14:50:49Z",
-    "growth": 6
+    "pushed_at": "2026-12-14T16:24:44Z",
+    "growth": 9
   },
   {
     "full_name": "divamgupta/diffusionbee-stable-diffusion-ui",
     "html_url": "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui",
     "description": "Diffusion Bee is the easiest way to run Stable Diffusion locally on your M1 Mac. Comes with a one-click installer. No dependencies or technical knowledge needed.",
-    "stars": 13594,
+    "stars": 13596,
     "forks": 727,
     "language": "JavaScript",
     "topics": [
@@ -294,14 +294,14 @@
     ],
     "created_at": "2022-09-06T02:11:00Z",
     "pushed_at": "2024-10-30T16:56:14Z",
-    "growth": -1
+    "growth": 2
   },
   {
     "full_name": "hua1995116/awesome-ai-painting",
     "html_url": "https://github.com/hua1995116/awesome-ai-painting",
     "description": "AI绘画资料合集（包含国内外可使用平台、使用教程、参数教程、部署教程、业界新闻等等） Stable diffusion、AnimateDiff、Stable Cascade 、Stable SDXL Turbo",
-    "stars": 11759,
-    "forks": 956,
+    "stars": 11760,
+    "forks": 958,
     "language": "-",
     "topics": [
       "ai-painting",
@@ -316,14 +316,14 @@
     ],
     "created_at": "2022-10-08T07:03:22Z",
     "pushed_at": "2024-08-14T05:47:25Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "Acly/krita-ai-diffusion",
     "html_url": "https://github.com/Acly/krita-ai-diffusion",
     "description": "Streamlined interface for generating images with AI in Krita. Inpaint and outpaint with optional text prompt, no tweaking required.",
-    "stars": 11024,
-    "forks": 678,
+    "stars": 11029,
+    "forks": 679,
     "language": "Python",
     "topics": [
       "generative-ai",
@@ -331,14 +331,14 @@
       "stable-diffusion"
     ],
     "created_at": "2023-09-01T22:52:13Z",
-    "pushed_at": "2026-12-13T09:58:48Z",
-    "growth": 0
+    "pushed_at": "2026-12-14T08:29:40Z",
+    "growth": 5
   },
   {
     "full_name": "Baiyuetribe/paper2gui",
     "html_url": "https://github.com/Baiyuetribe/paper2gui",
     "description": "Convert AI papers to GUI，Make it easy and convenient for everyone to use artificial intelligence technology。让每个人都简单方便的使用前沿人工智能技术",
-    "stars": 10688,
+    "stars": 10689,
     "forks": 865,
     "language": "Jupyter Notebook",
     "topics": [
@@ -361,14 +361,14 @@
     ],
     "created_at": "2021-10-10T04:54:02Z",
     "pushed_at": "2024-09-20T05:57:52Z",
-    "growth": -1
+    "growth": 1
   },
   {
     "full_name": "LykosAI/StabilityMatrix",
     "html_url": "https://github.com/LykosAI/StabilityMatrix",
     "description": "Multi-Platform Package Manager for Stable Diffusion",
-    "stars": 9128,
-    "forks": 636,
+    "stars": 9135,
+    "forks": 637,
     "language": "C#",
     "topics": [
       "ai",
@@ -383,14 +383,14 @@
     ],
     "created_at": "2023-06-13T05:20:38Z",
     "pushed_at": "2026-12-12T02:58:29Z",
-    "growth": 1
+    "growth": 7
   },
   {
     "full_name": "Stability-AI/StableStudio",
     "html_url": "https://github.com/Stability-AI/StableStudio",
     "description": "Community interface for generative AI",
     "stars": 9023,
-    "forks": 913,
+    "forks": 912,
     "language": "TypeScript",
     "topics": [
       "frontend",
@@ -400,33 +400,14 @@
     ],
     "created_at": "2023-04-21T22:09:15Z",
     "pushed_at": "2024-04-30T20:05:06Z",
-    "growth": -2
-  },
-  {
-    "full_name": "ashawkey/stable-dreamfusion",
-    "html_url": "https://github.com/ashawkey/stable-dreamfusion",
-    "description": "Text-to-3D & Image-to-3D & Mesh Exportation with NeRF + Diffusion.",
-    "stars": 8888,
-    "forks": 765,
-    "language": "Python",
-    "topics": [
-      "dreamfusion",
-      "gui",
-      "image-to-3d",
-      "nerf",
-      "stable-diffusion",
-      "text-to-3d"
-    ],
-    "created_at": "2022-10-06T06:18:39Z",
-    "pushed_at": "2023-12-10T23:17:27Z",
     "growth": 0
   },
   {
     "full_name": "PurpleDoubleD/locally-uncensored",
     "html_url": "https://github.com/PurpleDoubleD/locally-uncensored",
     "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-    "stars": 8395,
-    "forks": 1147,
+    "stars": 8963,
+    "forks": 1210,
     "language": "TypeScript",
     "topics": [
       "agent",
@@ -451,15 +432,34 @@
       "windows"
     ],
     "created_at": "2026-03-24T21:52:47Z",
-    "pushed_at": "2026-12-13T13:04:21Z",
-    "growth": 274
+    "pushed_at": "2026-12-14T16:05:36Z",
+    "growth": 568
+  },
+  {
+    "full_name": "ashawkey/stable-dreamfusion",
+    "html_url": "https://github.com/ashawkey/stable-dreamfusion",
+    "description": "Text-to-3D & Image-to-3D & Mesh Exportation with NeRF + Diffusion.",
+    "stars": 8888,
+    "forks": 765,
+    "language": "Python",
+    "topics": [
+      "dreamfusion",
+      "gui",
+      "image-to-3d",
+      "nerf",
+      "stable-diffusion",
+      "text-to-3d"
+    ],
+    "created_at": "2022-10-06T06:18:39Z",
+    "pushed_at": "2023-12-10T23:17:27Z",
+    "growth": 0
   },
   {
     "full_name": "leejet/stable-diffusion.cpp",
     "html_url": "https://github.com/leejet/stable-diffusion.cpp",
     "description": "Diffusion model(SD,Flux,Wan,Qwen Image,Z-Image,Minimax H3,...) inference in pure C/C++",
-    "stars": 8322,
-    "forks": 1052,
+    "stars": 8332,
+    "forks": 1055,
     "language": "C++",
     "topics": [
       "ai",
@@ -483,14 +483,14 @@
       "z-image-turbo"
     ],
     "created_at": "2023-08-13T07:36:51Z",
-    "pushed_at": "2026-12-13T15:16:43Z",
-    "growth": 8
+    "pushed_at": "2026-12-14T16:37:55Z",
+    "growth": 10
   },
   {
     "full_name": "carson-katri/dream-textures",
     "html_url": "https://github.com/carson-katri/dream-textures",
     "description": "Stable Diffusion built-in to Blender",
-    "stars": 8299,
+    "stars": 8300,
     "forks": 440,
     "language": "Python",
     "topics": [
@@ -502,13 +502,13 @@
     ],
     "created_at": "2022-09-08T17:53:16Z",
     "pushed_at": "2026-09-17T11:34:23Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO",
     "html_url": "https://github.com/ZHO-ZHO-ZHO/ComfyUI-Workflows-ZHO",
     "description": "我的 ComfyUI 工作流合集 \\| My ComfyUI workflows collection",
-    "stars": 8028,
+    "stars": 8029,
     "forks": 739,
     "language": "-",
     "topics": [
@@ -523,7 +523,7 @@
     "full_name": "MochiDiffusion/MochiDiffusion",
     "html_url": "https://github.com/MochiDiffusion/MochiDiffusion",
     "description": "Run Stable Diffusion on Mac natively",
-    "stars": 7981,
+    "stars": 7983,
     "forks": 362,
     "language": "Swift",
     "topics": [
@@ -539,7 +539,7 @@
     ],
     "created_at": "2022-12-15T16:30:56Z",
     "pushed_at": "2026-12-06T00:11:34Z",
-    "growth": 0
+    "growth": 2
   },
   {
     "full_name": "TheLastBen/fast-stable-diffusion",
@@ -563,7 +563,7 @@
     ],
     "created_at": "2022-09-21T08:43:40Z",
     "pushed_at": "2025-11-29T05:43:05Z",
-    "growth": -3
+    "growth": 0
   },
   {
     "full_name": "XavierXiao/Dreambooth-Stable-Diffusion",
@@ -598,14 +598,14 @@
     ],
     "created_at": "2022-12-08T00:09:05Z",
     "pushed_at": "2024-03-22T03:48:10Z",
-    "growth": -1
+    "growth": 0
   },
   {
     "full_name": "vladmandic/sdnext",
     "html_url": "https://github.com/vladmandic/sdnext",
     "description": "SD.Next: All-in-one WebUI for AI generative image and video creation, captioning and processing",
     "stars": 7397,
-    "forks": 586,
+    "forks": 587,
     "language": "Python",
     "topics": [
       "ai-art",
@@ -620,8 +620,8 @@
       "webui"
     ],
     "created_at": "2022-12-24T20:59:11Z",
-    "pushed_at": "2026-12-13T12:01:59Z",
-    "growth": 1
+    "pushed_at": "2026-12-14T13:57:48Z",
+    "growth": 0
   },
   {
     "full_name": "civitai/civitai",
@@ -636,8 +636,8 @@
       "stable-diffusion"
     ],
     "created_at": "2022-10-11T20:03:20Z",
-    "pushed_at": "2026-12-13T15:18:41Z",
-    "growth": 1
+    "pushed_at": "2026-12-14T16:17:56Z",
+    "growth": 0
   },
   {
     "full_name": "AbdullahAlfaraj/Auto-Photoshop-StableDiffusion-Plugin",
@@ -660,14 +660,14 @@
     ],
     "created_at": "2022-12-20T20:09:54Z",
     "pushed_at": "2024-04-22T18:44:01Z",
-    "growth": -1
+    "growth": 0
   },
   {
     "full_name": "AbdBarho/stable-diffusion-webui-docker",
     "html_url": "https://github.com/AbdBarho/stable-diffusion-webui-docker",
     "description": "Easy Docker setup for Stable Diffusion with user-friendly UI",
-    "stars": 7291,
-    "forks": 1233,
+    "stars": 7292,
+    "forks": 1232,
     "language": "Shell",
     "topics": [
       "docker",
@@ -678,13 +678,13 @@
     ],
     "created_at": "2022-08-27T11:05:15Z",
     "pushed_at": "2024-08-18T11:05:13Z",
-    "growth": -1
+    "growth": 1
   },
   {
     "full_name": "mylxsw/aidea",
     "html_url": "https://github.com/mylxsw/aidea",
     "description": "An APP that integrates mainstream large language models and image generation models, built with Flutter, with fully open-source code.",
-    "stars": 6930,
+    "stars": 6932,
     "forks": 1035,
     "language": "Dart",
     "topics": [
@@ -698,7 +698,7 @@
       "wenxinyiyan"
     ],
     "created_at": "2023-08-30T03:31:56Z",
-    "pushed_at": "2026-12-13T09:15:26Z",
-    "growth": 1
+    "pushed_at": "2026-12-14T16:03:36Z",
+    "growth": 2
   }
 ]
