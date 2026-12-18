@@ -3,32 +3,32 @@
     "full_name": "anomalyco/opencode",
     "html_url": "https://github.com/anomalyco/opencode",
     "description": "The open source coding agent.",
-    "stars": 233665,
-    "forks": 32099,
+    "stars": 234012,
+    "forks": 32161,
     "language": "Rust",
     "topics": [],
     "created_at": "2025-04-30T20:08:00Z",
-    "pushed_at": "2026-12-17T07:56:32Z",
-    "growth": 185
+    "pushed_at": "2026-12-18T07:35:18Z",
+    "growth": 347
   },
   {
     "full_name": "ultraworkers/claw-code",
     "html_url": "https://github.com/ultraworkers/claw-code",
     "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-    "stars": 194399,
-    "forks": 106674,
+    "stars": 194349,
+    "forks": 106609,
     "language": "Rust",
     "topics": [],
     "created_at": "2026-03-31T08:58:08Z",
-    "pushed_at": "2026-12-17T07:55:54Z",
-    "growth": -41
+    "pushed_at": "2026-12-18T07:29:42Z",
+    "growth": -50
   },
   {
     "full_name": "farion1231/cc-switch",
     "html_url": "https://github.com/farion1231/cc-switch",
     "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-    "stars": 161987,
-    "forks": 10517,
+    "stars": 162264,
+    "forks": 10531,
     "language": "Rust",
     "topics": [
       "ai-tools",
@@ -52,27 +52,27 @@
       "wsl-support"
     ],
     "created_at": "2025-08-04T14:16:16Z",
-    "pushed_at": "2026-12-17T07:55:33Z",
-    "growth": 185
+    "pushed_at": "2026-12-18T07:15:28Z",
+    "growth": 277
   },
   {
     "full_name": "openai/codex",
     "html_url": "https://github.com/openai/codex",
     "description": "Coding agent that runs in your terminal",
-    "stars": 138858,
-    "forks": 21975,
+    "stars": 139000,
+    "forks": 21987,
     "language": "Rust",
     "topics": [],
     "created_at": "2025-04-13T05:37:54Z",
-    "pushed_at": "2026-12-17T07:15:49Z",
-    "growth": 99
+    "pushed_at": "2026-12-18T07:18:31Z",
+    "growth": 142
   },
   {
     "full_name": "rustdesk/rustdesk",
     "html_url": "https://github.com/rustdesk/rustdesk",
     "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-    "stars": 135909,
-    "forks": 22414,
+    "stars": 136128,
+    "forks": 22467,
     "language": "Rust",
     "topics": [
       "android",
@@ -96,15 +96,15 @@
       "windows"
     ],
     "created_at": "2020-09-28T15:36:08Z",
-    "pushed_at": "2026-12-17T07:32:53Z",
-    "growth": 173
+    "pushed_at": "2026-12-18T05:51:17Z",
+    "growth": 219
   },
   {
     "full_name": "pbakaus/impeccable",
     "html_url": "https://github.com/pbakaus/impeccable",
     "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-    "stars": 127471,
-    "forks": 7774,
+    "stars": 127882,
+    "forks": 7804,
     "language": "Rust",
     "topics": [
       "agent-skills",
@@ -114,15 +114,15 @@
       "slop"
     ],
     "created_at": "2025-11-16T01:52:04Z",
-    "pushed_at": "2026-12-17T06:07:20Z",
-    "growth": 313
+    "pushed_at": "2026-12-18T04:50:43Z",
+    "growth": 411
   },
   {
     "full_name": "rust-lang/rust",
     "html_url": "https://github.com/rust-lang/rust",
     "description": "Empowering everyone to build reliable and efficient software.",
-    "stars": 121606,
-    "forks": 16196,
+    "stars": 121673,
+    "forks": 16201,
     "language": "Rust",
     "topics": [
       "compiler",
@@ -130,15 +130,15 @@
       "rust"
     ],
     "created_at": "2010-06-16T20:39:03Z",
-    "pushed_at": "2026-12-17T07:09:41Z",
-    "growth": 44
+    "pushed_at": "2026-12-18T06:16:51Z",
+    "growth": 67
   },
   {
     "full_name": "tauri-apps/tauri",
     "html_url": "https://github.com/tauri-apps/tauri",
     "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
-    "stars": 113742,
-    "forks": 4296,
+    "stars": 113804,
+    "forks": 4300,
     "language": "Rust",
     "topics": [
       "app-framework",
@@ -152,15 +152,15 @@
       "webview"
     ],
     "created_at": "2019-07-13T09:09:37Z",
-    "pushed_at": "2026-12-17T07:10:56Z",
-    "growth": 38
+    "pushed_at": "2026-12-18T00:37:24Z",
+    "growth": 62
   },
   {
     "full_name": "denoland/deno",
     "html_url": "https://github.com/denoland/deno",
     "description": "A modern runtime for JavaScript and TypeScript.",
-    "stars": 109143,
-    "forks": 6633,
+    "stars": 109148,
+    "forks": 6639,
     "language": "Rust",
     "topics": [
       "deno",
@@ -170,14 +170,14 @@
     ],
     "created_at": "2018-05-15T01:34:26Z",
     "pushed_at": "2026-12-15T06:00:59Z",
-    "growth": 0
+    "growth": 5
   },
   {
     "full_name": "ruvnet/RuView",
     "html_url": "https://github.com/ruvnet/RuView",
     "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-    "stars": 107598,
-    "forks": 14016,
+    "stars": 107680,
+    "forks": 14023,
     "language": "Rust",
     "topics": [
       "claude",
@@ -201,15 +201,15 @@
       "wifi-security"
     ],
     "created_at": "2025-06-07T04:32:30Z",
-    "pushed_at": "2026-12-17T06:15:11Z",
-    "growth": 67
+    "pushed_at": "2026-12-18T06:14:24Z",
+    "growth": 82
   },
   {
     "full_name": "oven-sh/bun",
     "html_url": "https://github.com/oven-sh/bun",
     "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
-    "stars": 97327,
-    "forks": 5233,
+    "stars": 97350,
+    "forks": 5238,
     "language": "Rust",
     "topics": [
       "bun",
@@ -226,15 +226,15 @@
       "typescript"
     ],
     "created_at": "2021-04-14T00:48:17Z",
-    "pushed_at": "2026-12-17T07:55:34Z",
-    "growth": 7
+    "pushed_at": "2026-12-18T07:35:18Z",
+    "growth": 23
   },
   {
     "full_name": "zed-industries/zed",
     "html_url": "https://github.com/zed-industries/zed",
     "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-    "stars": 97074,
-    "forks": 12169,
+    "stars": 97154,
+    "forks": 12181,
     "language": "Rust",
     "topics": [
       "gpui",
@@ -243,15 +243,15 @@
       "zed"
     ],
     "created_at": "2021-02-20T03:01:06Z",
-    "pushed_at": "2026-12-17T07:29:59Z",
-    "growth": 60
+    "pushed_at": "2026-12-18T02:50:19Z",
+    "growth": 80
   },
   {
     "full_name": "astral-sh/uv",
     "html_url": "https://github.com/astral-sh/uv",
     "description": "An extremely fast Python package and project manager, written in Rust.",
-    "stars": 93342,
-    "forks": 3994,
+    "stars": 93404,
+    "forks": 4000,
     "language": "Rust",
     "topics": [
       "packaging",
@@ -260,15 +260,15 @@
       "uv"
     ],
     "created_at": "2023-10-02T20:24:11Z",
-    "pushed_at": "2026-12-17T06:00:12Z",
-    "growth": 36
+    "pushed_at": "2026-12-18T03:48:39Z",
+    "growth": 62
   },
   {
     "full_name": "rtk-ai/rtk",
     "html_url": "https://github.com/rtk-ai/rtk",
     "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-    "stars": 90133,
-    "forks": 5853,
+    "stars": 90230,
+    "forks": 5864,
     "language": "Rust",
     "topics": [
       "agentic-coding",
@@ -286,15 +286,15 @@
       "token-optimization"
     ],
     "created_at": "2026-01-22T16:54:16Z",
-    "pushed_at": "2026-12-17T02:22:03Z",
-    "growth": 68
+    "pushed_at": "2026-12-17T18:30:28Z",
+    "growth": 97
   },
   {
     "full_name": "storytold/photocraft",
     "html_url": "https://github.com/storytold/photocraft",
     "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-    "stars": 84855,
-    "forks": 14736,
+    "stars": 84981,
+    "forks": 14751,
     "language": "Rust",
     "topics": [
       "art",
@@ -306,15 +306,15 @@
       "rust"
     ],
     "created_at": "2026-09-30T13:37:48Z",
-    "pushed_at": "2026-12-17T07:47:13Z",
-    "growth": 110
+    "pushed_at": "2026-12-18T07:21:29Z",
+    "growth": 126
   },
   {
     "full_name": "unionlabs/union",
     "html_url": "https://github.com/unionlabs/union",
     "description": "The trust-minimized, zero-knowledge bridging protocol, designed for censorship resistance, extremely high security, and usage in decentralized finance.",
-    "stars": 73685,
-    "forks": 3891,
+    "stars": 73682,
+    "forks": 3892,
     "language": "Rust",
     "topics": [
       "astro",
@@ -339,14 +339,14 @@
     ],
     "created_at": "2023-05-16T22:33:39Z",
     "pushed_at": "2026-07-25T18:20:02Z",
-    "growth": 1
+    "growth": -3
   },
   {
     "full_name": "dani-garcia/vaultwarden",
     "html_url": "https://github.com/dani-garcia/vaultwarden",
     "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
-    "stars": 72772,
-    "forks": 3650,
+    "stars": 72820,
+    "forks": 3658,
     "language": "Rust",
     "topics": [
       "bitwarden",
@@ -358,29 +358,29 @@
     ],
     "created_at": "2018-02-17T22:40:20Z",
     "pushed_at": "2026-12-13T17:19:43Z",
-    "growth": 51
+    "growth": 48
   },
   {
     "full_name": "LadybirdBrowser/ladybird",
     "html_url": "https://github.com/LadybirdBrowser/ladybird",
     "description": "Truly independent web browser",
-    "stars": 72010,
-    "forks": 3483,
+    "stars": 72125,
+    "forks": 3488,
     "language": "Rust",
     "topics": [
       "browser",
       "browser-engine"
     ],
     "created_at": "2024-05-30T09:18:10Z",
-    "pushed_at": "2026-12-17T07:42:39Z",
-    "growth": 69
+    "pushed_at": "2026-12-18T07:35:52Z",
+    "growth": 115
   },
   {
     "full_name": "BurntSushi/ripgrep",
     "html_url": "https://github.com/BurntSushi/ripgrep",
     "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
-    "stars": 71056,
-    "forks": 3145,
+    "stars": 71091,
+    "forks": 3147,
     "language": "Rust",
     "topics": [
       "cli",
@@ -396,14 +396,14 @@
     ],
     "created_at": "2016-03-11T02:02:33Z",
     "pushed_at": "2026-11-24T14:57:01Z",
-    "growth": 17
+    "growth": 35
   },
   {
     "full_name": "openinterpreter/openinterpreter",
     "html_url": "https://github.com/openinterpreter/openinterpreter",
     "description": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
-    "stars": 69085,
-    "forks": 5952,
+    "stars": 69091,
+    "forks": 5953,
     "language": "Rust",
     "topics": [
       "acp",
@@ -416,14 +416,14 @@
     ],
     "created_at": "2023-07-14T07:10:44Z",
     "pushed_at": "2026-12-14T07:46:15Z",
-    "growth": -2
+    "growth": 6
   },
   {
     "full_name": "alacritty/alacritty",
     "html_url": "https://github.com/alacritty/alacritty",
     "description": "A cross-platform, OpenGL terminal emulator.",
-    "stars": 66488,
-    "forks": 3739,
+    "stars": 66495,
+    "forks": 3741,
     "language": "Rust",
     "topics": [
       "bsd",
@@ -439,14 +439,14 @@
     ],
     "created_at": "2016-02-18T05:02:30Z",
     "pushed_at": "2026-12-10T19:02:47Z",
-    "growth": 3
+    "growth": 7
   },
   {
     "full_name": "warpdotdev/warp",
     "html_url": "https://github.com/warpdotdev/warp",
     "description": "Warp is an agentic development environment, born out of the terminal.",
-    "stars": 66339,
-    "forks": 5832,
+    "stars": 66349,
+    "forks": 5833,
     "language": "Rust",
     "topics": [
       "bash",
@@ -459,15 +459,15 @@
       "zsh"
     ],
     "created_at": "2021-07-08T18:48:08Z",
-    "pushed_at": "2026-12-16T23:43:47Z",
-    "growth": 1
+    "pushed_at": "2026-12-18T03:42:21Z",
+    "growth": 10
   },
   {
     "full_name": "rust-lang/rustlings",
     "html_url": "https://github.com/rust-lang/rustlings",
     "description": ":crab: Small exercises to get you used to reading and writing Rust code!",
-    "stars": 65067,
-    "forks": 11302,
+    "stars": 65078,
+    "forks": 11300,
     "language": "Rust",
     "topics": [
       "beginner-friendly",
@@ -477,14 +477,14 @@
     ],
     "created_at": "2015-09-15T02:25:18Z",
     "pushed_at": "2026-12-07T20:13:26Z",
-    "growth": 3
+    "growth": 11
   },
   {
     "full_name": "tw93/Pake",
     "html_url": "https://github.com/tw93/Pake",
     "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
-    "stars": 64527,
-    "forks": 13159,
+    "stars": 64553,
+    "forks": 13161,
     "language": "Rust",
     "topics": [
       "chatgpt",
@@ -508,14 +508,14 @@
     ],
     "created_at": "2022-10-14T09:32:57Z",
     "pushed_at": "2026-12-17T04:03:05Z",
-    "growth": 30
+    "growth": 26
   },
   {
     "full_name": "sharkdp/bat",
     "html_url": "https://github.com/sharkdp/bat",
     "description": "A cat(1) clone with wings.",
-    "stars": 61816,
-    "forks": 2024,
+    "stars": 61834,
+    "forks": 2026,
     "language": "Rust",
     "topics": [
       "cli",
@@ -529,14 +529,14 @@
     ],
     "created_at": "2018-04-21T10:52:23Z",
     "pushed_at": "2026-12-16T07:14:31Z",
-    "growth": 8
+    "growth": 18
   },
   {
     "full_name": "rust-unofficial/awesome-rust",
     "html_url": "https://github.com/rust-unofficial/awesome-rust",
     "description": "A curated list of Rust code and resources.",
-    "stars": 61547,
-    "forks": 3959,
+    "stars": 61611,
+    "forks": 3968,
     "language": "Rust",
     "topics": [
       "awesome",
@@ -544,14 +544,14 @@
     ],
     "created_at": "2014-07-17T10:45:10Z",
     "pushed_at": "2026-12-15T09:06:23Z",
-    "growth": 39
+    "growth": 64
   },
   {
     "full_name": "FuelLabs/sway",
     "html_url": "https://github.com/FuelLabs/sway",
     "description": "🌴 Empowering everyone to build reliable and efficient smart contracts.",
-    "stars": 61292,
-    "forks": 5418,
+    "stars": 61291,
+    "forks": 5419,
     "language": "Rust",
     "topics": [
       "compiler",
@@ -560,14 +560,14 @@
       "sway"
     ],
     "created_at": "2021-01-19T20:54:33Z",
-    "pushed_at": "2026-12-16T13:26:23Z",
-    "growth": 0
+    "pushed_at": "2026-12-17T14:40:21Z",
+    "growth": -1
   },
   {
     "full_name": "starship/starship",
     "html_url": "https://github.com/starship/starship",
     "description": "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!",
-    "stars": 61189,
+    "stars": 61205,
     "forks": 2874,
     "language": "Rust",
     "topics": [
@@ -585,15 +585,15 @@
       "zsh-theme"
     ],
     "created_at": "2019-04-02T03:23:12Z",
-    "pushed_at": "2026-12-17T00:16:01Z",
-    "growth": 5
+    "pushed_at": "2026-12-18T00:17:52Z",
+    "growth": 16
   },
   {
     "full_name": "meilisearch/meilisearch",
     "html_url": "https://github.com/meilisearch/meilisearch",
     "description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
-    "stars": 60234,
-    "forks": 2825,
+    "stars": 60244,
+    "forks": 2828,
     "language": "Rust",
     "topics": [
       "ai",
@@ -618,15 +618,15 @@
       "vectors"
     ],
     "created_at": "2018-04-23T11:45:28Z",
-    "pushed_at": "2026-12-16T17:03:17Z",
-    "growth": 5
+    "pushed_at": "2026-12-17T23:07:25Z",
+    "growth": 10
   },
   {
     "full_name": "typst/typst",
     "html_url": "https://github.com/typst/typst",
     "description": "A markup-based typesetting system that is powerful and easy to learn.",
-    "stars": 57912,
-    "forks": 1845,
+    "stars": 57932,
+    "forks": 1847,
     "language": "Rust",
     "topics": [
       "compiler",
@@ -636,6 +636,6 @@
     ],
     "created_at": "2019-09-24T21:41:56Z",
     "pushed_at": "2026-12-14T07:08:54Z",
-    "growth": 13
+    "growth": 20
   }
 ]

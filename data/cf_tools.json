@@ -3,8 +3,8 @@
     "full_name": "miantiao-me/Sink",
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-    "stars": 7347,
-    "forks": 5510,
+    "stars": 7349,
+    "forks": 5512,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -25,7 +25,7 @@
     "full_name": "benvinegar/counterscale",
     "html_url": "https://github.com/benvinegar/counterscale",
     "description": "Scalable web analytics you run yourself on Cloudflare",
-    "stars": 2227,
+    "stars": 2228,
     "forks": 154,
     "language": "TypeScript",
     "topics": [
@@ -37,7 +37,7 @@
     ],
     "created_at": "2023-12-22T01:25:05Z",
     "pushed_at": "2026-12-16T19:05:13Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "RavelloH/InsightFlare",
@@ -62,8 +62,8 @@
       "web-analytics"
     ],
     "created_at": "2026-02-28T17:21:17Z",
-    "pushed_at": "2026-12-17T03:40:52Z",
-    "growth": 2
+    "pushed_at": "2026-12-18T03:02:13Z",
+    "growth": 0
   },
   {
     "full_name": "TangSY/edge-next-starter",
@@ -78,11 +78,34 @@
     "growth": 0
   },
   {
+    "full_name": "A7s-AI/a7s-builder",
+    "html_url": "https://github.com/A7s-AI/a7s-builder",
+    "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+    "stars": 423,
+    "forks": 179,
+    "language": "TypeScript",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "cloudflare-d1",
+      "cloudflare-workers",
+      "codex",
+      "mcp",
+      "saas-starter",
+      "tanstack-start",
+      "typescript",
+      "vibe-coding"
+    ],
+    "created_at": "2026-12-14T15:33:41Z",
+    "pushed_at": "2026-12-18T07:28:27Z",
+    "growth": 258
+  },
+  {
     "full_name": "shivamanupadi/traks",
     "html_url": "https://github.com/shivamanupadi/traks",
     "description": "Self-hosted, privacy-friendly web analytics that deploys into your own Cloudflare account in two minutes. Free forever, MIT.",
     "stars": 355,
-    "forks": 30,
+    "forks": 29,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -104,7 +127,7 @@
     "html_url": "https://github.com/uxiaohan/HanAnalytics",
     "description": "一个简单的网络分析跟踪器和仪表板，在 Cloudflare Pages 上即可快速部署的网站分析仪表板,无成本稳定运行",
     "stars": 280,
-    "forks": 171,
+    "forks": 170,
     "language": "Less",
     "topics": [],
     "created_at": "2024-09-22T08:12:50Z",
@@ -131,36 +154,13 @@
     "full_name": "qiayue/pvuv.ai",
     "html_url": "https://github.com/qiayue/pvuv.ai",
     "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
-    "stars": 173,
+    "stars": 174,
     "forks": 87,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2026-07-07T09:45:28Z",
     "pushed_at": "2026-12-11T14:39:10Z",
-    "growth": 0
-  },
-  {
-    "full_name": "A7s-AI/a7s-builder",
-    "html_url": "https://github.com/A7s-AI/a7s-builder",
-    "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
-    "stars": 165,
-    "forks": 72,
-    "language": "TypeScript",
-    "topics": [
-      "ai-agents",
-      "claude-code",
-      "cloudflare-d1",
-      "cloudflare-workers",
-      "codex",
-      "mcp",
-      "saas-starter",
-      "tanstack-start",
-      "typescript",
-      "vibe-coding"
-    ],
-    "created_at": "2026-12-14T15:33:41Z",
-    "pushed_at": "2026-12-17T06:24:14Z",
-    "growth": null
+    "growth": 1
   },
   {
     "full_name": "jorgelbg/dashflare",
@@ -284,7 +284,7 @@
     "full_name": "ayushcmd/air-atlas",
     "html_url": "https://github.com/ayushcmd/air-atlas",
     "description": "Global climate intelligence platform for real-time air quality, weather monitoring, environmental analytics, and interactive 3D visualization. Copy",
-    "stars": 68,
+    "stars": 72,
     "forks": 0,
     "language": "TypeScript",
     "topics": [
@@ -300,7 +300,7 @@
     ],
     "created_at": "2026-11-04T04:07:10Z",
     "pushed_at": "2026-11-05T13:13:58Z",
-    "growth": 2
+    "growth": 4
   },
   {
     "full_name": "cloudflare/cloudflare-grafana-app",
