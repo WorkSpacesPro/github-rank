@@ -3,8 +3,8 @@
     "full_name": "miantiao-me/Sink",
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-    "stars": 7349,
-    "forks": 5512,
+    "stars": 7347,
+    "forks": 5511,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -19,7 +19,7 @@
     ],
     "created_at": "2024-05-05T13:53:54Z",
     "pushed_at": "2026-12-14T11:20:08Z",
-    "growth": 2
+    "growth": -2
   },
   {
     "full_name": "benvinegar/counterscale",
@@ -37,14 +37,14 @@
     ],
     "created_at": "2023-12-22T01:25:05Z",
     "pushed_at": "2026-12-16T19:05:13Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "RavelloH/InsightFlare",
     "html_url": "https://github.com/RavelloH/InsightFlare",
     "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
-    "stars": 789,
-    "forks": 20,
+    "stars": 786,
+    "forks": 28,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -63,26 +63,14 @@
     ],
     "created_at": "2026-02-28T17:21:17Z",
     "pushed_at": "2026-12-18T03:02:13Z",
-    "growth": 0
-  },
-  {
-    "full_name": "TangSY/edge-next-starter",
-    "html_url": "https://github.com/TangSY/edge-next-starter",
-    "description": "An out‑of‑the‑box Next.js + Cloudflare full‑stack starter integrating Edge Runtime, D1 database, R2 storage, KV cache, Analytics Engine hooks, and a complete CI/CD pipeline.一个开箱即用的 Next.js + Cloudflare 全栈项目模板，集成 Edge Runtime、D1 数据库、R2 存储和完整的 CI/CD 流程。",
-    "stars": 476,
-    "forks": 102,
-    "language": "TypeScript",
-    "topics": [],
-    "created_at": "2025-10-26T03:09:36Z",
-    "pushed_at": "2026-02-27T05:58:32Z",
-    "growth": 0
+    "growth": -3
   },
   {
     "full_name": "A7s-AI/a7s-builder",
     "html_url": "https://github.com/A7s-AI/a7s-builder",
     "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
-    "stars": 423,
-    "forks": 179,
+    "stars": 624,
+    "forks": 287,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -97,8 +85,20 @@
       "vibe-coding"
     ],
     "created_at": "2026-12-14T15:33:41Z",
-    "pushed_at": "2026-12-18T07:28:27Z",
-    "growth": 258
+    "pushed_at": "2026-12-19T04:20:22Z",
+    "growth": 201
+  },
+  {
+    "full_name": "TangSY/edge-next-starter",
+    "html_url": "https://github.com/TangSY/edge-next-starter",
+    "description": "An out‑of‑the‑box Next.js + Cloudflare full‑stack starter integrating Edge Runtime, D1 database, R2 storage, KV cache, Analytics Engine hooks, and a complete CI/CD pipeline.一个开箱即用的 Next.js + Cloudflare 全栈项目模板，集成 Edge Runtime、D1 数据库、R2 存储和完整的 CI/CD 流程。",
+    "stars": 476,
+    "forks": 102,
+    "language": "TypeScript",
+    "topics": [],
+    "created_at": "2025-10-26T03:09:36Z",
+    "pushed_at": "2026-02-27T05:58:32Z",
+    "growth": 0
   },
   {
     "full_name": "shivamanupadi/traks",
@@ -154,13 +154,13 @@
     "full_name": "qiayue/pvuv.ai",
     "html_url": "https://github.com/qiayue/pvuv.ai",
     "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
-    "stars": 174,
-    "forks": 87,
+    "stars": 177,
+    "forks": 89,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2026-07-07T09:45:28Z",
     "pushed_at": "2026-12-11T14:39:10Z",
-    "growth": 1
+    "growth": 3
   },
   {
     "full_name": "jorgelbg/dashflare",
@@ -241,6 +241,28 @@
     "growth": 0
   },
   {
+    "full_name": "ayushcmd/air-atlas",
+    "html_url": "https://github.com/ayushcmd/air-atlas",
+    "description": "Global climate intelligence platform for real-time air quality, weather monitoring, environmental analytics, and interactive 3D visualization. Copy",
+    "stars": 76,
+    "forks": 0,
+    "language": "TypeScript",
+    "topics": [
+      "air-quality",
+      "climate-change",
+      "climate-data",
+      "cloudflare",
+      "data-visualization",
+      "environment",
+      "maplibre",
+      "threejs",
+      "weather"
+    ],
+    "created_at": "2026-11-04T04:07:10Z",
+    "pushed_at": "2026-11-05T13:13:58Z",
+    "growth": 4
+  },
+  {
     "full_name": "hayaran/Edgemetry",
     "html_url": "https://github.com/hayaran/Edgemetry",
     "description": "Lightweight, privacy-friendly web analytics built for the Cloudflare edge.",
@@ -279,28 +301,6 @@
     "created_at": "2026-06-09T17:20:06Z",
     "pushed_at": "2026-06-24T07:03:32Z",
     "growth": 0
-  },
-  {
-    "full_name": "ayushcmd/air-atlas",
-    "html_url": "https://github.com/ayushcmd/air-atlas",
-    "description": "Global climate intelligence platform for real-time air quality, weather monitoring, environmental analytics, and interactive 3D visualization. Copy",
-    "stars": 72,
-    "forks": 0,
-    "language": "TypeScript",
-    "topics": [
-      "air-quality",
-      "climate-change",
-      "climate-data",
-      "cloudflare",
-      "data-visualization",
-      "environment",
-      "maplibre",
-      "threejs",
-      "weather"
-    ],
-    "created_at": "2026-11-04T04:07:10Z",
-    "pushed_at": "2026-11-05T13:13:58Z",
-    "growth": 4
   },
   {
     "full_name": "cloudflare/cloudflare-grafana-app",
