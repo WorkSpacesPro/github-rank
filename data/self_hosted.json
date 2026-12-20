@@ -3,8 +3,8 @@
     "full_name": "awesome-selfhosted/awesome-selfhosted",
     "html_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
     "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
-    "stars": 347587,
-    "forks": 16206,
+    "stars": 347919,
+    "forks": 16216,
     "language": "-",
     "topics": [
       "awesome",
@@ -17,15 +17,15 @@
       "selfhosted"
     ],
     "created_at": "2015-06-01T02:33:17Z",
-    "pushed_at": "2026-12-18T11:44:27Z",
-    "growth": 311
+    "pushed_at": "2026-12-19T10:32:48Z",
+    "growth": 332
   },
   {
     "full_name": "n8n-io/n8n",
     "html_url": "https://github.com/n8n-io/n8n",
     "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-    "stars": 214622,
-    "forks": 61899,
+    "stars": 214715,
+    "forks": 61896,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -50,15 +50,15 @@
       "workflow-automation"
     ],
     "created_at": "2019-06-22T09:24:21Z",
-    "pushed_at": "2026-12-19T05:44:11Z",
-    "growth": 107
+    "pushed_at": "2026-12-20T06:58:03Z",
+    "growth": 93
   },
   {
     "full_name": "Significant-Gravitas/AutoGPT",
     "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
     "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-    "stars": 188609,
-    "forks": 45774,
+    "stars": 188628,
+    "forks": 45773,
     "language": "Python",
     "topics": [
       "agentic-ai",
@@ -83,15 +83,15 @@
       "workflow-automation"
     ],
     "created_at": "2023-03-16T09:21:07Z",
-    "pushed_at": "2026-12-19T07:02:03Z",
-    "growth": 16
+    "pushed_at": "2026-12-20T07:13:21Z",
+    "growth": 19
   },
   {
     "full_name": "open-webui/open-webui",
     "html_url": "https://github.com/open-webui/open-webui",
     "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-    "stars": 161469,
-    "forks": 23402,
+    "stars": 161553,
+    "forks": 23422,
     "language": "Svelte",
     "topics": [
       "ai",
@@ -111,15 +111,15 @@
       "webui"
     ],
     "created_at": "2023-10-06T22:08:27Z",
-    "pushed_at": "2026-12-19T01:53:53Z",
-    "growth": 69
+    "pushed_at": "2026-12-19T12:00:52Z",
+    "growth": 84
   },
   {
     "full_name": "immich-app/immich",
     "html_url": "https://github.com/immich-app/immich",
     "description": "High performance self-hosted photo and video management solution.",
-    "stars": 121896,
-    "forks": 7928,
+    "stars": 122481,
+    "forks": 7963,
     "language": "TypeScript",
     "topics": [
       "backup-tool",
@@ -140,48 +140,48 @@
       "videos"
     ],
     "created_at": "2022-02-03T15:56:27Z",
-    "pushed_at": "2026-12-19T06:51:37Z",
-    "growth": 142
+    "pushed_at": "2026-12-20T06:41:34Z",
+    "growth": 585
   },
   {
     "full_name": "Ebony-Vinyl/dsh-our-free-model",
     "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-    "description": "Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and account-backed channels for DeepSeek Harness, standalone service and desktop.",
-    "stars": 99754,
-    "forks": 2898,
+    "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+    "stars": 100080,
+    "forks": 2911,
     "language": "JavaScript",
     "topics": [
-      "account-pool",
       "ai-agents",
       "ai-gateway",
-      "api-gateway",
       "deepseek",
       "deepseek-harness",
       "desktop-app",
-      "developer-tools",
       "dsh",
       "dsh-plugin",
-      "free-model",
+      "extension-marketplace",
       "llm",
       "llm-gateway",
       "local-ai",
+      "local-studio",
+      "macos",
       "model-provider",
       "model-router",
       "openai-compatible",
-      "qoder",
       "self-hosted",
-      "trae"
+      "self-update",
+      "trae",
+      "windows-desktop"
     ],
     "created_at": "2026-09-24T16:17:19Z",
-    "pushed_at": "2026-12-19T07:16:39Z",
-    "growth": 280
+    "pushed_at": "2026-12-20T06:33:16Z",
+    "growth": 326
   },
   {
     "full_name": "Stirling-Tools/Stirling-PDF",
     "html_url": "https://github.com/Stirling-Tools/Stirling-PDF",
     "description": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
-    "stars": 99180,
-    "forks": 8885,
+    "stars": 99263,
+    "forks": 8894,
     "language": "TypeScript",
     "topics": [
       "docker",
@@ -199,15 +199,15 @@
       "self-hosted"
     ],
     "created_at": "2023-01-27T18:22:42Z",
-    "pushed_at": "2026-12-19T01:33:23Z",
-    "growth": 75
+    "pushed_at": "2026-12-19T22:24:24Z",
+    "growth": 83
   },
   {
     "full_name": "louislam/uptime-kuma",
     "html_url": "https://github.com/louislam/uptime-kuma",
     "description": "A fancy self-hosted monitoring tool",
-    "stars": 95709,
-    "forks": 8983,
+    "stars": 95741,
+    "forks": 8992,
     "language": "JavaScript",
     "topics": [
       "docker",
@@ -224,15 +224,15 @@
       "websocket"
     ],
     "created_at": "2021-07-03T01:02:42Z",
-    "pushed_at": "2026-12-19T00:04:15Z",
-    "growth": 29
+    "pushed_at": "2026-12-20T00:04:39Z",
+    "growth": 32
   },
   {
     "full_name": "unslothai/unsloth",
     "html_url": "https://github.com/unslothai/unsloth",
     "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-    "stars": 84655,
-    "forks": 7922,
+    "stars": 84737,
+    "forks": 7936,
     "language": "Python",
     "topics": [
       "agent",
@@ -257,15 +257,15 @@
       "unsloth"
     ],
     "created_at": "2023-11-29T16:50:09Z",
-    "pushed_at": "2026-12-19T07:15:02Z",
-    "growth": 120
+    "pushed_at": "2026-12-20T07:23:27Z",
+    "growth": 82
   },
   {
     "full_name": "netdata/netdata",
     "html_url": "https://github.com/netdata/netdata",
     "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-    "stars": 81945,
-    "forks": 6772,
+    "stars": 81961,
+    "forks": 6773,
     "language": "Go",
     "topics": [
       "ai",
@@ -290,15 +290,15 @@
       "sysadmin"
     ],
     "created_at": "2013-06-17T18:39:10Z",
-    "pushed_at": "2026-12-19T07:03:21Z",
-    "growth": -4
+    "pushed_at": "2026-12-20T00:12:27Z",
+    "growth": 16
   },
   {
     "full_name": "coollabsio/coolify",
     "html_url": "https://github.com/coollabsio/coolify",
     "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
-    "stars": 68451,
-    "forks": 6309,
+    "stars": 68478,
+    "forks": 6315,
     "language": "PHP",
     "topics": [
       "coolify",
@@ -323,15 +323,15 @@
       "svelte5"
     ],
     "created_at": "2021-01-25T20:54:01Z",
-    "pushed_at": "2026-12-18T15:51:09Z",
-    "growth": 23
+    "pushed_at": "2026-12-19T23:05:29Z",
+    "growth": 27
   },
   {
     "full_name": "usememos/memos",
     "html_url": "https://github.com/usememos/memos",
     "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
-    "stars": 65184,
-    "forks": 5082,
+    "stars": 65208,
+    "forks": 5087,
     "language": "Go",
     "topics": [
       "docker",
@@ -351,14 +351,14 @@
     ],
     "created_at": "2021-12-08T15:30:18Z",
     "pushed_at": "2026-12-19T02:30:30Z",
-    "growth": 6
+    "growth": 24
   },
   {
     "full_name": "go-gitea/gitea",
     "html_url": "https://github.com/go-gitea/gitea",
     "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
-    "stars": 59705,
-    "forks": 7530,
+    "stars": 59715,
+    "forks": 7533,
     "language": "Go",
     "topics": [
       "bitbucket",
@@ -383,14 +383,14 @@
       "vue"
     ],
     "created_at": "2016-11-01T02:13:26Z",
-    "pushed_at": "2026-12-19T07:12:33Z",
-    "growth": 13
+    "pushed_at": "2026-12-20T05:03:44Z",
+    "growth": 10
   },
   {
     "full_name": "appwrite/appwrite",
     "html_url": "https://github.com/appwrite/appwrite",
     "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-    "stars": 59068,
+    "stars": 59100,
     "forks": 5938,
     "language": "TypeScript",
     "topics": [
@@ -416,14 +416,14 @@
       "web"
     ],
     "created_at": "2019-04-08T16:36:25Z",
-    "pushed_at": "2026-12-19T07:05:46Z",
-    "growth": 41
+    "pushed_at": "2026-12-20T07:26:14Z",
+    "growth": 32
   },
   {
     "full_name": "pathwaycom/serviette",
     "html_url": "https://github.com/pathwaycom/serviette",
     "description": "A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway.",
-    "stars": 58572,
+    "stars": 58569,
     "forks": 1534,
     "language": "Python",
     "topics": [
@@ -450,14 +450,14 @@
     ],
     "created_at": "2023-07-19T08:43:37Z",
     "pushed_at": "2026-11-10T17:46:00Z",
-    "growth": -6
+    "growth": -3
   },
   {
     "full_name": "QuantumNous/new-api",
     "html_url": "https://github.com/QuantumNous/new-api",
     "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
-    "stars": 53750,
-    "forks": 13192,
+    "stars": 53805,
+    "forks": 13203,
     "language": "Go",
     "topics": [
       "ai-gateway",
@@ -474,14 +474,14 @@
     ],
     "created_at": "2023-11-10T19:33:36Z",
     "pushed_at": "2026-12-19T05:27:52Z",
-    "growth": 40
+    "growth": 55
   },
   {
     "full_name": "ClickHouse/ClickHouse",
     "html_url": "https://github.com/ClickHouse/ClickHouse",
     "description": "ClickHouse® is a real-time analytics database management system",
-    "stars": 51599,
-    "forks": 9483,
+    "stars": 51619,
+    "forks": 9491,
     "language": "C++",
     "topics": [
       "ai",
@@ -503,15 +503,15 @@
       "sql"
     ],
     "created_at": "2016-06-02T08:28:18Z",
-    "pushed_at": "2026-12-19T06:58:36Z",
-    "growth": 12
+    "pushed_at": "2026-12-20T07:17:27Z",
+    "growth": 20
   },
   {
     "full_name": "HKUDS/nanobot",
     "html_url": "https://github.com/HKUDS/nanobot",
     "description": "Your lightweight open-source personal agent.",
-    "stars": 50860,
-    "forks": 8831,
+    "stars": 50878,
+    "forks": 8830,
     "language": "Python",
     "topics": [
       "agent-framework",
@@ -536,15 +536,15 @@
       "workflow-automation"
     ],
     "created_at": "2026-02-01T07:16:15Z",
-    "pushed_at": "2026-12-19T07:11:01Z",
-    "growth": 12
+    "pushed_at": "2026-12-20T07:08:42Z",
+    "growth": 18
   },
   {
     "full_name": "LibreChat-AI/LibreChat",
     "html_url": "https://github.com/LibreChat-AI/LibreChat",
     "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
-    "stars": 48371,
-    "forks": 9978,
+    "stars": 48395,
+    "forks": 9988,
     "language": "TypeScript",
     "topics": [
       "agentic-ai",
@@ -569,15 +569,15 @@
       "skills"
     ],
     "created_at": "2023-02-12T01:06:52Z",
-    "pushed_at": "2026-12-19T04:37:43Z",
-    "growth": 28
+    "pushed_at": "2026-12-20T05:38:22Z",
+    "growth": 24
   },
   {
     "full_name": "gogs/gogs",
     "html_url": "https://github.com/gogs/gogs",
     "description": "The painless way to host your own Git service",
-    "stars": 48053,
-    "forks": 5076,
+    "stars": 48056,
+    "forks": 5077,
     "language": "Go",
     "topics": [
       "agent-orchestration",
@@ -597,14 +597,14 @@
     ],
     "created_at": "2014-02-12T01:57:08Z",
     "pushed_at": "2026-12-17T04:55:09Z",
-    "growth": -1
+    "growth": 3
   },
   {
     "full_name": "siyuan-note/siyuan",
     "html_url": "https://github.com/siyuan-note/siyuan",
     "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
-    "stars": 47745,
-    "forks": 3170,
+    "stars": 47756,
+    "forks": 3172,
     "language": "TypeScript",
     "topics": [
       "ai-agent",
@@ -619,14 +619,14 @@
       "workspace"
     ],
     "created_at": "2020-08-30T09:21:35Z",
-    "pushed_at": "2026-12-19T07:15:43Z",
-    "growth": 7
+    "pushed_at": "2026-12-20T07:11:49Z",
+    "growth": 11
   },
   {
     "full_name": "janhq/jan",
     "html_url": "https://github.com/janhq/jan",
     "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
-    "stars": 46745,
+    "stars": 46762,
     "forks": 3364,
     "language": "Rust",
     "topics": [
@@ -641,14 +641,14 @@
     ],
     "created_at": "2023-08-17T02:17:10Z",
     "pushed_at": "2026-11-23T07:01:13Z",
-    "growth": 25
+    "growth": 17
   },
   {
     "full_name": "reactive-resume/reactive-resume",
     "html_url": "https://github.com/reactive-resume/reactive-resume",
     "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
-    "stars": 46715,
-    "forks": 5048,
+    "stars": 46730,
+    "forks": 5051,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -664,14 +664,14 @@
     ],
     "created_at": "2020-03-25T14:08:22Z",
     "pushed_at": "2026-12-19T03:15:50Z",
-    "growth": 19
+    "growth": 15
   },
   {
     "full_name": "ToolJet/ToolJet",
     "html_url": "https://github.com/ToolJet/ToolJet",
     "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
-    "stars": 41396,
-    "forks": 5532,
+    "stars": 41400,
+    "forks": 5533,
     "language": "HTML",
     "topics": [
       "ai-app-builder",
@@ -695,14 +695,14 @@
     ],
     "created_at": "2021-03-30T08:51:34Z",
     "pushed_at": "2026-12-19T06:32:14Z",
-    "growth": -3
+    "growth": 4
   },
   {
     "full_name": "appsmithorg/appsmith",
     "html_url": "https://github.com/appsmithorg/appsmith",
     "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
     "stars": 41389,
-    "forks": 4865,
+    "forks": 4867,
     "language": "TypeScript",
     "topics": [
       "admin-dashboard",
@@ -727,14 +727,14 @@
       "workflows"
     ],
     "created_at": "2020-06-30T04:07:36Z",
-    "pushed_at": "2026-12-18T15:01:17Z",
-    "growth": -3
+    "pushed_at": "2026-12-20T04:36:55Z",
+    "growth": 0
   },
   {
     "full_name": "photoprism/photoprism",
     "html_url": "https://github.com/photoprism/photoprism",
     "description": "AI-Powered Photos App 🌈💎✨",
-    "stars": 40554,
+    "stars": 40560,
     "forks": 2355,
     "language": "Go",
     "topics": [
@@ -748,15 +748,15 @@
       "tensorflow"
     ],
     "created_at": "2018-01-27T12:00:15Z",
-    "pushed_at": "2026-12-18T13:53:59Z",
-    "growth": 0
+    "pushed_at": "2026-12-20T00:16:59Z",
+    "growth": 6
   },
   {
     "full_name": "TriliumNext/Trilium",
     "html_url": "https://github.com/TriliumNext/Trilium",
     "description": "Build your personal knowledge base with Trilium Notes",
-    "stars": 39546,
-    "forks": 2676,
+    "stars": 39563,
+    "forks": 2678,
     "language": "TypeScript",
     "topics": [
       "electron",
@@ -780,15 +780,15 @@
       "wiki"
     ],
     "created_at": "2017-05-23T00:30:20Z",
-    "pushed_at": "2026-12-19T00:22:45Z",
-    "growth": 8
+    "pushed_at": "2026-12-19T21:38:34Z",
+    "growth": 17
   },
   {
     "full_name": "Dokploy/dokploy",
     "html_url": "https://github.com/Dokploy/dokploy",
     "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
-    "stars": 39126,
-    "forks": 3276,
+    "stars": 39142,
+    "forks": 3280,
     "language": "TypeScript",
     "topics": [
       "agents",
@@ -811,15 +811,15 @@
       "vps"
     ],
     "created_at": "2024-04-19T07:49:30Z",
-    "pushed_at": "2026-12-19T07:10:01Z",
-    "growth": 6
+    "pushed_at": "2026-12-20T06:51:05Z",
+    "growth": 16
   },
   {
     "full_name": "langfuse/langfuse",
     "html_url": "https://github.com/langfuse/langfuse",
     "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
-    "stars": 38813,
-    "forks": 4499,
+    "stars": 38844,
+    "forks": 4504,
     "language": "TypeScript",
     "topics": [
       "ai-gateway",
@@ -844,15 +844,15 @@
       "self-hosted"
     ],
     "created_at": "2023-05-18T17:47:09Z",
-    "pushed_at": "2026-12-19T06:22:24Z",
-    "growth": 27
+    "pushed_at": "2026-12-20T06:50:56Z",
+    "growth": 31
   },
   {
     "full_name": "glanceapp/glance",
     "html_url": "https://github.com/glanceapp/glance",
     "description": "A self-hosted dashboard that puts all your feeds in one place",
-    "stars": 38711,
-    "forks": 1564,
+    "stars": 38725,
+    "forks": 1567,
     "language": "Go",
     "topics": [
       "aggregator",
@@ -872,6 +872,6 @@
     ],
     "created_at": "2024-04-27T18:55:38Z",
     "pushed_at": "2026-12-12T17:04:44Z",
-    "growth": 4
+    "growth": 14
   }
 ]

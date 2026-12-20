@@ -3,8 +3,8 @@
     "full_name": "HKUDS/nanobot",
     "html_url": "https://github.com/HKUDS/nanobot",
     "description": "Your lightweight open-source personal agent.",
-    "stars": 50860,
-    "forks": 8831,
+    "stars": 50878,
+    "forks": 8830,
     "language": "Python",
     "topics": [
       "agent-framework",
@@ -29,15 +29,15 @@
       "workflow-automation"
     ],
     "created_at": "2026-02-01T07:16:15Z",
-    "pushed_at": "2026-12-19T07:11:01Z",
-    "growth": 12
+    "pushed_at": "2026-12-20T07:08:42Z",
+    "growth": 18
   },
   {
     "full_name": "codewhale-hq/Codewhale",
     "html_url": "https://github.com/codewhale-hq/Codewhale",
     "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.",
-    "stars": 41279,
-    "forks": 3595,
+    "stars": 41289,
+    "forks": 3598,
     "language": "Rust",
     "topics": [
       "agent-client-protocol",
@@ -60,15 +60,15 @@
       "tui"
     ],
     "created_at": "2026-01-19T18:21:01Z",
-    "pushed_at": "2026-12-19T06:56:00Z",
+    "pushed_at": "2026-12-20T06:13:02Z",
     "growth": 10
   },
   {
     "full_name": "mozilla-ai/llamafile",
     "html_url": "https://github.com/mozilla-ai/llamafile",
     "description": "Distribute and run LLMs with a single file.",
-    "stars": 26934,
-    "forks": 1677,
+    "stars": 26939,
+    "forks": 1675,
     "language": "C++",
     "topics": [
       "cross-platform",
@@ -83,14 +83,14 @@
     ],
     "created_at": "2023-09-10T21:12:32Z",
     "pushed_at": "2026-12-17T15:54:59Z",
-    "growth": 6
+    "growth": 5
   },
   {
     "full_name": "different-ai/openwork",
     "html_url": "https://github.com/different-ai/openwork",
     "description": "The open-source alternative to Claude Cowork (powered by opencode)",
-    "stars": 24821,
-    "forks": 2552,
+    "stars": 24828,
+    "forks": 2553,
     "language": "TypeScript",
     "topics": [
       "ai-agent",
@@ -109,15 +109,15 @@
       "self-hosted"
     ],
     "created_at": "2026-01-14T01:39:31Z",
-    "pushed_at": "2026-12-19T06:06:06Z",
+    "pushed_at": "2026-12-20T03:00:19Z",
     "growth": 7
   },
   {
     "full_name": "MODSetter/SurfSense",
     "html_url": "https://github.com/MODSetter/SurfSense",
     "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9",
-    "stars": 17521,
-    "forks": 1738,
+    "stars": 17529,
+    "forks": 1742,
     "language": "Python",
     "topics": [
       "air-gapped",
@@ -143,14 +143,14 @@
     ],
     "created_at": "2024-07-30T23:00:09Z",
     "pushed_at": "2026-12-19T00:34:28Z",
-    "growth": 1
+    "growth": 8
   },
   {
     "full_name": "MakazhanAlpamys/Soup",
     "html_url": "https://github.com/MakazhanAlpamys/Soup",
     "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
-    "stars": 11282,
-    "forks": 1869,
+    "stars": 11299,
+    "forks": 1872,
     "language": "Python",
     "topics": [
       "cli",
@@ -176,14 +176,14 @@
     ],
     "created_at": "2026-02-20T11:05:01Z",
     "pushed_at": "2026-12-05T19:00:18Z",
-    "growth": 24
+    "growth": 17
   },
   {
     "full_name": "PurpleDoubleD/locally-uncensored",
     "html_url": "https://github.com/PurpleDoubleD/locally-uncensored",
     "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-    "stars": 9858,
-    "forks": 1269,
+    "stars": 9932,
+    "forks": 1278,
     "language": "TypeScript",
     "topics": [
       "agent",
@@ -208,15 +208,15 @@
       "windows"
     ],
     "created_at": "2026-03-24T21:52:47Z",
-    "pushed_at": "2026-12-18T23:52:59Z",
-    "growth": 55
+    "pushed_at": "2026-12-20T06:16:28Z",
+    "growth": 74
   },
   {
     "full_name": "LearningCircuit/local-deep-research",
     "html_url": "https://github.com/LearningCircuit/local-deep-research",
     "description": "~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.",
-    "stars": 9829,
-    "forks": 1013,
+    "stars": 9836,
+    "forks": 1025,
     "language": "Python",
     "topics": [
       "academia",
@@ -241,15 +241,15 @@
       "self-hosted"
     ],
     "created_at": "2025-02-09T15:41:32Z",
-    "pushed_at": "2026-12-19T01:08:22Z",
-    "growth": 16
+    "pushed_at": "2026-12-20T07:19:50Z",
+    "growth": 7
   },
   {
     "full_name": "jesdga95/basalt",
     "html_url": "https://github.com/jesdga95/basalt",
     "description": "Local inference engine optimized for NVIDIA Blackwell",
-    "stars": 8374,
-    "forks": 1357,
+    "stars": 8691,
+    "forks": 1436,
     "language": "C++",
     "topics": [
       "blackwell",
@@ -260,15 +260,15 @@
       "nvidia"
     ],
     "created_at": "2026-10-06T22:17:02Z",
-    "pushed_at": "2026-12-19T07:06:18Z",
-    "growth": null
+    "pushed_at": "2026-12-20T07:26:16Z",
+    "growth": 317
   },
   {
     "full_name": "51bodila/all-uncensored-ai",
     "html_url": "https://github.com/51bodila/all-uncensored-ai",
     "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "stars": 8002,
-    "forks": 855,
+    "stars": 8167,
+    "forks": 880,
     "language": "Python",
     "topics": [
       "abliterated",
@@ -287,14 +287,14 @@
     ],
     "created_at": "2026-12-10T16:25:28Z",
     "pushed_at": "2026-12-18T20:22:39Z",
-    "growth": 358
+    "growth": 165
   },
   {
     "full_name": "open-multi-agent/open-multi-agent",
     "html_url": "https://github.com/open-multi-agent/open-multi-agent",
     "description": "Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it.",
-    "stars": 7119,
-    "forks": 2445,
+    "stars": 7117,
+    "forks": 2446,
     "language": "TypeScript",
     "topics": [
       "agent-framework",
@@ -319,14 +319,14 @@
     ],
     "created_at": "2026-03-31T19:07:34Z",
     "pushed_at": "2026-12-18T16:26:36Z",
-    "growth": 3
+    "growth": -2
   },
   {
     "full_name": "simplexai-labs/linger",
     "html_url": "https://github.com/simplexai-labs/linger",
     "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
-    "stars": 7008,
-    "forks": 633,
+    "stars": 7029,
+    "forks": 637,
     "language": "TypeScript",
     "topics": [
       "agent-teams",
@@ -345,15 +345,15 @@
       "voice-assistant"
     ],
     "created_at": "2026-11-10T03:50:38Z",
-    "pushed_at": "2026-12-18T21:52:22Z",
-    "growth": 31
+    "pushed_at": "2026-12-20T06:53:26Z",
+    "growth": 21
   },
   {
     "full_name": "dograh-hq/dograh",
     "html_url": "https://github.com/dograh-hq/dograh",
     "description": "Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and telephony support.",
-    "stars": 6428,
-    "forks": 1683,
+    "stars": 6431,
+    "forks": 1685,
     "language": "Python",
     "topics": [
       "ai-calling",
@@ -378,15 +378,15 @@
       "voice-ai-platform"
     ],
     "created_at": "2025-09-09T08:48:29Z",
-    "pushed_at": "2026-12-19T07:15:43Z",
-    "growth": 2
+    "pushed_at": "2026-12-19T13:33:33Z",
+    "growth": 3
   },
   {
     "full_name": "maziyarpanahi/openmed",
     "html_url": "https://github.com/maziyarpanahi/openmed",
     "description": "Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed PII languages, and Python, MLX, Android and browser runtimes. Apache-2.0 SDK.",
-    "stars": 6271,
-    "forks": 840,
+    "stars": 6282,
+    "forks": 841,
     "language": "Python",
     "topics": [
       "android",
@@ -411,15 +411,15 @@
       "swiftui"
     ],
     "created_at": "2025-10-04T15:13:34Z",
-    "pushed_at": "2026-12-16T21:01:50Z",
-    "growth": 10
+    "pushed_at": "2026-12-20T07:25:54Z",
+    "growth": 11
   },
   {
     "full_name": "AienTech/dossier",
     "html_url": "https://github.com/AienTech/dossier",
     "description": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
-    "stars": 6123,
-    "forks": 1216,
+    "stars": 6182,
+    "forks": 1226,
     "language": "TypeScript",
     "topics": [
       "caprover",
@@ -438,7 +438,7 @@
     ],
     "created_at": "2026-10-03T21:26:15Z",
     "pushed_at": "2026-12-13T22:17:12Z",
-    "growth": 112
+    "growth": 59
   },
   {
     "full_name": "vinta/pangu.js",
@@ -466,44 +466,44 @@
     "growth": 0
   },
   {
-    "full_name": "raullenchai/Rapid-MLX",
-    "html_url": "https://github.com/raullenchai/Rapid-MLX",
-    "description": "Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable tool calling for coding agents. Up to 4× faster than Apple's MLX (mlx-lm) on the same weights.",
-    "stars": 4273,
-    "forks": 447,
+    "full_name": "Anil-matcha/open-skydive",
+    "html_url": "https://github.com/Anil-matcha/open-skydive",
+    "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
+    "stars": 4308,
+    "forks": 705,
     "language": "Python",
     "topics": [
-      "anthropic-api",
-      "apple-silicon",
-      "claude-code",
-      "coding-agents",
-      "continuous-batching",
-      "inference-server",
-      "llm-inference",
-      "llm-server",
-      "lm-studio-alternative",
-      "local-ai",
+      "ai-agent",
+      "anthropic",
+      "chatgpt",
+      "claude",
+      "computer-use",
+      "deepseek",
+      "desktop-automation",
+      "gemini",
+      "llm",
       "local-llm",
       "macos",
       "mcp",
-      "mlx",
-      "mlx-lm",
-      "ollama-alternative",
-      "omlx-alternative",
-      "openai-compatible",
-      "speculative-decoding",
-      "tool-calling"
+      "ollama",
+      "open-source",
+      "openai",
+      "openrouter",
+      "skydive",
+      "skydive-alternative",
+      "voice-assistant",
+      "voice-control"
     ],
-    "created_at": "2026-02-25T00:41:44Z",
-    "pushed_at": "2026-12-18T22:13:53Z",
-    "growth": 2
+    "created_at": "2023-11-10T07:55:31Z",
+    "pushed_at": "2026-12-19T06:18:09Z",
+    "growth": 153
   },
   {
     "full_name": "mw00/project-maya",
     "html_url": "https://github.com/mw00/project-maya",
     "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
-    "stars": 4233,
-    "forks": 635,
+    "stars": 4284,
+    "forks": 645,
     "language": "C++",
     "topics": [
       "anthropic-api",
@@ -528,8 +528,41 @@
       "windows"
     ],
     "created_at": "2026-10-06T22:55:13Z",
-    "pushed_at": "2026-12-19T00:21:57Z",
-    "growth": 43
+    "pushed_at": "2026-12-20T03:20:45Z",
+    "growth": 51
+  },
+  {
+    "full_name": "raullenchai/Rapid-MLX",
+    "html_url": "https://github.com/raullenchai/Rapid-MLX",
+    "description": "Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable tool calling for coding agents. Up to 4× faster than Apple's MLX (mlx-lm) on the same weights.",
+    "stars": 4274,
+    "forks": 446,
+    "language": "Python",
+    "topics": [
+      "anthropic-api",
+      "apple-silicon",
+      "claude-code",
+      "coding-agents",
+      "continuous-batching",
+      "inference-server",
+      "llm-inference",
+      "llm-server",
+      "lm-studio-alternative",
+      "local-ai",
+      "local-llm",
+      "macos",
+      "mcp",
+      "mlx",
+      "mlx-lm",
+      "ollama-alternative",
+      "omlx-alternative",
+      "openai-compatible",
+      "speculative-decoding",
+      "tool-calling"
+    ],
+    "created_at": "2026-02-25T00:41:44Z",
+    "pushed_at": "2026-12-20T06:09:35Z",
+    "growth": 1
   },
   {
     "full_name": "langroid/langroid",
@@ -560,47 +593,14 @@
     ],
     "created_at": "2023-04-16T20:47:28Z",
     "pushed_at": "2026-12-17T09:32:14Z",
-    "growth": 1
-  },
-  {
-    "full_name": "Anil-matcha/open-skydive",
-    "html_url": "https://github.com/Anil-matcha/open-skydive",
-    "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
-    "stars": 4155,
-    "forks": 689,
-    "language": "Python",
-    "topics": [
-      "ai-agent",
-      "anthropic",
-      "chatgpt",
-      "claude",
-      "computer-use",
-      "deepseek",
-      "desktop-automation",
-      "gemini",
-      "llm",
-      "local-llm",
-      "macos",
-      "mcp",
-      "ollama",
-      "open-source",
-      "openai",
-      "openrouter",
-      "skydive",
-      "skydive-alternative",
-      "voice-assistant",
-      "voice-control"
-    ],
-    "created_at": "2023-11-10T07:55:31Z",
-    "pushed_at": "2026-12-19T06:18:09Z",
-    "growth": 158
+    "growth": 0
   },
   {
     "full_name": "AtomicBot-ai/Atomic-Chat",
     "html_url": "https://github.com/AtomicBot-ai/Atomic-Chat",
-    "description": "Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. Join our Discord: https://discord.com/invite/8wGSsvmg4V",
-    "stars": 3842,
-    "forks": 414,
+    "description": "Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer.",
+    "stars": 3993,
+    "forks": 418,
     "language": "TypeScript",
     "topics": [
       "ai-chat",
@@ -626,13 +626,13 @@
     ],
     "created_at": "2026-03-31T08:03:09Z",
     "pushed_at": "2026-12-18T17:50:14Z",
-    "growth": 105
+    "growth": 151
   },
   {
     "full_name": "iamajmeena/neonclipping",
     "html_url": "https://github.com/iamajmeena/neonclipping",
     "description": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
-    "stars": 3692,
+    "stars": 3704,
     "forks": 270,
     "language": "Python",
     "topics": [
@@ -655,7 +655,7 @@
     ],
     "created_at": "2026-11-19T10:00:43Z",
     "pushed_at": "2026-12-06T05:57:51Z",
-    "growth": 16
+    "growth": 12
   },
   {
     "full_name": "deta/surf",
@@ -682,14 +682,14 @@
     ],
     "created_at": "2025-10-20T15:09:57Z",
     "pushed_at": "2026-08-24T17:05:49Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "nicedreamzapp/claude-code-local",
     "html_url": "https://github.com/nicedreamzapp/claude-code-local",
     "description": "Hit your Claude Code usage limit? Keep going free and offline on a local model: Qwen4 35B-A3B (our race winner), Qwen 3.8 and Gemma 4. Runs on Apple Silicon Macs (MLX), Linux and Windows (llama.cpp) with no API key. Your code stays home.",
-    "stars": 3669,
-    "forks": 661,
+    "stars": 3671,
+    "forks": 662,
     "language": "Python",
     "topics": [
       "ai-privacy",
@@ -714,15 +714,15 @@
       "qwen4"
     ],
     "created_at": "2026-03-26T06:43:30Z",
-    "pushed_at": "2026-12-18T21:19:51Z",
-    "growth": 1
+    "pushed_at": "2026-12-20T04:02:46Z",
+    "growth": 2
   },
   {
     "full_name": "AtomicBot-ai/atomic-agent",
     "html_url": "https://github.com/AtomicBot-ai/atomic-agent",
     "description": "Atomic Agent is a local-first AI agent. Runs open-weight models on your own machine via llama.cpp.",
-    "stars": 3645,
-    "forks": 313,
+    "stars": 3649,
+    "forks": 314,
     "language": "TypeScript",
     "topics": [
       "agents",
@@ -747,7 +747,7 @@
     ],
     "created_at": "2026-04-21T21:34:51Z",
     "pushed_at": "2026-12-18T12:29:16Z",
-    "growth": 0
+    "growth": 4
   },
   {
     "full_name": "rafska/awesome-local-llm",
@@ -770,14 +770,14 @@
     ],
     "created_at": "2025-06-03T10:01:04Z",
     "pushed_at": "2026-12-17T13:02:04Z",
-    "growth": 2
+    "growth": 0
   },
   {
     "full_name": "youssofal/MTPLX",
     "html_url": "https://github.com/youssofal/MTPLX",
     "description": "The project that brought MTP to the Mac, rebuilt in custom Metal. Run Qwen4-35B-A3B (Qwen 4 35B) at up to 274 tok/s lossless / 300 S-Mode on M5 Ultra and 203 lossless / 226 S-Mode on M5 Max, plus Flash-Next 125B and Inkling 2 Mini. Lossless by default with opt-in S-Mode (--shit-mode).",
-    "stars": 3043,
-    "forks": 239,
+    "stars": 3045,
+    "forks": 240,
     "language": "Python",
     "topics": [
       "anthropic-compatible",
@@ -803,7 +803,33 @@
     ],
     "created_at": "2026-05-02T00:59:09Z",
     "pushed_at": "2026-12-14T21:14:48Z",
-    "growth": 6
+    "growth": 2
+  },
+  {
+    "full_name": "simplexai-labs/PolyStrata",
+    "html_url": "https://github.com/simplexai-labs/PolyStrata",
+    "description": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.",
+    "stars": 2943,
+    "forks": 402,
+    "language": "C++",
+    "topics": [
+      "anthropic-api",
+      "cuda",
+      "gemma",
+      "gguf",
+      "glm",
+      "inference-engine",
+      "llm",
+      "local-llm",
+      "mixture-of-experts",
+      "openai-api",
+      "qwen",
+      "self-hosted",
+      "speculative-decoding"
+    ],
+    "created_at": "2026-10-06T21:09:40Z",
+    "pushed_at": "2026-12-19T20:21:56Z",
+    "growth": 96
   },
   {
     "full_name": "Pinvou/pinvou-agent",
@@ -835,15 +861,15 @@
       "workflow-automation"
     ],
     "created_at": "2026-07-24T07:28:41Z",
-    "pushed_at": "2026-12-18T16:30:12Z",
-    "growth": -43
+    "pushed_at": "2026-12-20T06:37:09Z",
+    "growth": 0
   },
   {
     "full_name": "ddalcu/mlx-serve",
     "html_url": "https://github.com/ddalcu/mlx-serve",
     "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
-    "stars": 2921,
-    "forks": 332,
+    "stars": 2931,
+    "forks": 336,
     "language": "Zig",
     "topics": [
       "agent",
@@ -868,32 +894,7 @@
       "zig"
     ],
     "created_at": "2026-02-17T01:55:20Z",
-    "pushed_at": "2026-12-19T06:34:26Z",
-    "growth": 9
-  },
-  {
-    "full_name": "syv-ai/HyperQwen",
-    "html_url": "https://github.com/syv-ai/HyperQwen",
-    "description": "Serve large Qwen models fast on the GPUs you actually own. Qwen3.8-27B on a single 24 GB card with vLLM: 127 tok/s single-user (381 when the answer quotes the prompt), ~1,035 tok/s at 64 concurrent, 150k-262k context. vLLM patches, requant pipeline, benchmarks.",
-    "stars": 2897,
-    "forks": 368,
-    "language": "Python",
-    "topics": [
-      "consumer-gpu",
-      "cuda",
-      "inference-optimization",
-      "kv-cache",
-      "llm-inference",
-      "local-llm",
-      "quantization",
-      "qwen",
-      "qwen3",
-      "rtx-3090",
-      "speculative-decoding",
-      "vllm"
-    ],
-    "created_at": "2026-08-15T09:10:56Z",
-    "pushed_at": "2026-12-14T08:40:09Z",
-    "growth": 2
+    "pushed_at": "2026-12-20T05:52:33Z",
+    "growth": 10
   }
 ]
