@@ -3,8 +3,8 @@
     "full_name": "HKUDS/DeepTutor",
     "html_url": "https://github.com/HKUDS/DeepTutor",
     "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
-    "stars": 68327,
-    "forks": 8282,
+    "stars": 68491,
+    "forks": 8302,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -18,8 +18,8 @@
       "rag"
     ],
     "created_at": "2025-12-28T15:35:54Z",
-    "pushed_at": "2026-12-19T17:10:32Z",
-    "growth": 135
+    "pushed_at": "2026-12-20T11:23:35Z",
+    "growth": 164
   },
   {
     "full_name": "darknessomi/musicbox",
@@ -43,7 +43,7 @@
     "full_name": "voidcosmos/npkill",
     "html_url": "https://github.com/voidcosmos/npkill",
     "description": "Easily find and remove old and heavy node_modules 📦, artifacts, caches and dev leftovers 🧹",
-    "stars": 9842,
+    "stars": 9844,
     "forks": 277,
     "language": "TypeScript",
     "topics": [
@@ -64,14 +64,14 @@
     ],
     "created_at": "2019-06-30T12:26:26Z",
     "pushed_at": "2026-12-05T18:22:28Z",
-    "growth": 1
+    "growth": 2
   },
   {
     "full_name": "FlorianBruniaux/claude-code-ultimate-guide",
     "html_url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
     "description": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
-    "stars": 7740,
-    "forks": 967,
+    "stars": 7747,
+    "forks": 970,
     "language": "Python",
     "topics": [
       "agentic-coding",
@@ -97,7 +97,7 @@
     ],
     "created_at": "2026-01-09T13:42:10Z",
     "pushed_at": "2026-12-17T19:27:36Z",
-    "growth": 5
+    "growth": 7
   },
   {
     "full_name": "mixn/carbon-now-cli",
@@ -152,7 +152,7 @@
       "visualization"
     ],
     "created_at": "2025-11-08T21:22:33Z",
-    "pushed_at": "2026-12-17T12:44:51Z",
+    "pushed_at": "2026-12-21T02:23:16Z",
     "growth": 0
   }
 ]

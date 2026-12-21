@@ -3,7 +3,7 @@
     "full_name": "Molunerfinn/PicGo",
     "html_url": "https://github.com/Molunerfinn/PicGo",
     "description": ":rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done.",
-    "stars": 27581,
+    "stars": 27580,
     "forks": 2337,
     "language": "TypeScript",
     "topics": [
@@ -28,14 +28,14 @@
     ],
     "created_at": "2017-12-12T08:39:44Z",
     "pushed_at": "2026-12-17T10:15:10Z",
-    "growth": 5
+    "growth": -1
   },
   {
     "full_name": "anhao/ai-pose-gallery-zh",
     "html_url": "https://github.com/anhao/ai-pose-gallery-zh",
     "description": "Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI & ComfyUI support (中文 / EN / ไทย)",
-    "stars": 10776,
-    "forks": 2787,
+    "stars": 10811,
+    "forks": 2797,
     "language": "TypeScript",
     "topics": [
       "ai-art",
@@ -54,14 +54,14 @@
     ],
     "created_at": "2026-10-27T12:24:37Z",
     "pushed_at": "2026-12-19T07:51:30Z",
-    "growth": 26
+    "growth": 35
   },
   {
     "full_name": "MarSeventh/CloudFlare-ImgBed",
     "html_url": "https://github.com/MarSeventh/CloudFlare-ImgBed",
     "description": "🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.",
-    "stars": 7080,
-    "forks": 9080,
+    "stars": 7084,
+    "forks": 9086,
     "language": "JavaScript",
     "topics": [
       "asset-management",
@@ -87,8 +87,8 @@
     "full_name": "cf-pages/Telegraph-Image",
     "html_url": "https://github.com/cf-pages/Telegraph-Image",
     "description": "Image Hosting solution, Flickr/imgur alternative, make it easy for users to share their images. Using Cloudflare Pages and Telegraph.",
-    "stars": 4710,
-    "forks": 8815,
+    "stars": 4709,
+    "forks": 8813,
     "language": "HTML",
     "topics": [
       "cloudflare",
@@ -105,14 +105,14 @@
     ],
     "created_at": "2022-10-31T18:33:24Z",
     "pushed_at": "2026-07-27T03:57:46Z",
-    "growth": 1
+    "growth": -1
   },
   {
     "full_name": "elliothux/open-compute",
     "html_url": "https://github.com/elliothux/open-compute",
     "description": "Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Service Bindings、Dynamic Workers、LogTail、Gateway in one Rust binary.",
-    "stars": 4590,
-    "forks": 334,
+    "stars": 4589,
+    "forks": 331,
     "language": "Rust",
     "topics": [
       "cloud",
@@ -138,7 +138,7 @@
     ],
     "created_at": "2026-08-23T04:34:25Z",
     "pushed_at": "2026-12-12T12:53:25Z",
-    "growth": 0
+    "growth": -1
   },
   {
     "full_name": "oznu/docker-cloudflare-ddns",
@@ -181,7 +181,7 @@
     ],
     "created_at": "2024-03-24T02:21:07Z",
     "pushed_at": "2026-09-12T23:28:25Z",
-    "growth": -1
+    "growth": 0
   },
   {
     "full_name": "vikiboss/r2-web",
@@ -206,7 +206,7 @@
       "webapp"
     ],
     "created_at": "2026-02-11T10:19:07Z",
-    "pushed_at": "2026-12-20T07:20:18Z",
+    "pushed_at": "2026-12-20T08:09:26Z",
     "growth": 0
   },
   {
@@ -269,7 +269,7 @@
     "topics": [],
     "created_at": "2020-06-23T17:51:35Z",
     "pushed_at": "2023-10-05T22:52:42Z",
-    "growth": 2
+    "growth": 0
   },
   {
     "full_name": "miantiao-me/cloudflare-worker-image",
@@ -307,7 +307,7 @@
     "full_name": "CaddyBuilds/caddy-cloudflare",
     "html_url": "https://github.com/CaddyBuilds/caddy-cloudflare",
     "description": "Caddy Docker image with Cloudflare DNS module",
-    "stars": 349,
+    "stars": 348,
     "forks": 82,
     "language": "Dockerfile",
     "topics": [
@@ -326,14 +326,14 @@
     ],
     "created_at": "2024-05-26T10:57:25Z",
     "pushed_at": "2026-11-07T03:48:53Z",
-    "growth": 1
+    "growth": -1
   },
   {
     "full_name": "saurav-z/free-image-generation-api",
     "html_url": "https://github.com/saurav-z/free-image-generation-api",
     "description": "Free AI Image Generation API using Cloudflare Workers",
-    "stars": 337,
-    "forks": 138,
+    "stars": 338,
+    "forks": 140,
     "language": "HTML",
     "topics": [
       "ai",
@@ -405,7 +405,7 @@
     "html_url": "https://github.com/KJGX66F/unikraft-xray-node",
     "description": "Unikraft Cloud xray VLESS node: WS primary + XHTTP backup, direct + Cloudflare dual links. GitHub Actions builds the image to GHCR; fork and build your own.",
     "stars": 257,
-    "forks": 485,
+    "forks": 486,
     "language": "Shell",
     "topics": [],
     "created_at": "2026-11-19T05:03:25Z",
@@ -462,7 +462,7 @@
     ],
     "created_at": "2026-06-28T15:00:39Z",
     "pushed_at": "2026-12-01T02:26:55Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "standardagents/sip",
@@ -508,14 +508,14 @@
       "laravel"
     ],
     "created_at": "2025-04-13T11:12:32Z",
-    "pushed_at": "2026-12-13T10:22:15Z",
+    "pushed_at": "2026-12-20T11:29:43Z",
     "growth": 0
   },
   {
     "full_name": "homeall/caddy-reverse-proxy-cloudflare",
     "html_url": "https://github.com/homeall/caddy-reverse-proxy-cloudflare",
     "description": "Caddy server Docker image with Cloudflare plugin enabled for easy reverse proxying.",
-    "stars": 175,
+    "stars": 174,
     "forks": 16,
     "language": "Dockerfile",
     "topics": [
@@ -529,7 +529,7 @@
     ],
     "created_at": "2021-01-02T15:05:44Z",
     "pushed_at": "2026-12-16T04:14:21Z",
-    "growth": 0
+    "growth": -1
   },
   {
     "full_name": "blazeb2/blazeB2",
