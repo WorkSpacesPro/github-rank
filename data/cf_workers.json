@@ -3,8 +3,8 @@
     "full_name": "honojs/hono",
     "html_url": "https://github.com/honojs/hono",
     "description": "Web framework built on Web Standards",
-    "stars": 33499,
-    "forks": 1630,
+    "stars": 33538,
+    "forks": 1641,
     "language": "TypeScript",
     "topics": [
       "aws-lambda",
@@ -19,14 +19,14 @@
     ],
     "created_at": "2021-12-14T20:05:30Z",
     "pushed_at": "2026-12-21T06:54:48Z",
-    "growth": 27
+    "growth": 39
   },
   {
     "full_name": "supermemoryai/supermemory",
     "html_url": "https://github.com/supermemoryai/supermemory",
     "description": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.",
-    "stars": 32271,
-    "forks": 2842,
+    "stars": 32287,
+    "forks": 2845,
     "language": "TypeScript",
     "topics": [
       "agent-memory",
@@ -43,15 +43,15 @@
       "vite"
     ],
     "created_at": "2024-02-27T20:10:04Z",
-    "pushed_at": "2026-12-21T03:59:23Z",
-    "growth": 13
+    "pushed_at": "2026-12-22T00:24:50Z",
+    "growth": 16
   },
   {
     "full_name": "kriasoft/react-starter-kit",
     "html_url": "https://github.com/kriasoft/react-starter-kit",
     "description": "Modern React starter kit with Bun, TypeScript, Tailwind CSS, tRPC, Stripe, and Cloudflare Workers. Production-ready monorepo for building fast web apps.",
-    "stars": 23747,
-    "forks": 4193,
+    "stars": 23748,
+    "forks": 4188,
     "language": "TypeScript",
     "topics": [
       "better-auth",
@@ -76,15 +76,15 @@
       "vite"
     ],
     "created_at": "2014-04-16T13:08:18Z",
-    "pushed_at": "2026-12-21T07:07:03Z",
-    "growth": 0
+    "pushed_at": "2026-12-21T20:01:47Z",
+    "growth": 1
   },
   {
     "full_name": "maillab/cloud-mail",
     "html_url": "https://github.com/maillab/cloud-mail",
     "description": "An all-in-one email service platform powered by Cloudflare  \\| 基于 Cloudflare 的一站式邮箱服务平台  \\| Cloudflare Email 邮箱 Mail",
-    "stars": 17142,
-    "forks": 25363,
+    "stars": 17169,
+    "forks": 25429,
     "language": "JavaScript",
     "topics": [
       "cloudflare",
@@ -95,14 +95,14 @@
     ],
     "created_at": "2025-04-24T11:36:56Z",
     "pushed_at": "2026-12-10T04:42:06Z",
-    "growth": 38
+    "growth": 27
   },
   {
     "full_name": "yonggekkk/Cloudflare-vless-trojan",
     "html_url": "https://github.com/yonggekkk/Cloudflare-vless-trojan",
     "description": "CF-workers/pages代理脚本：支持Vless-ws(tls)、Trojan-ws(tls)；Socks5/http本地代理脚本：可选ECH-TLS、普通TLS、无TLS三种代理模式",
-    "stars": 16943,
-    "forks": 9916,
+    "stars": 16946,
+    "forks": 9917,
     "language": "JavaScript",
     "topics": [
       "argo",
@@ -124,14 +124,14 @@
     ],
     "created_at": "2023-07-22T05:43:42Z",
     "pushed_at": "2026-12-04T05:40:55Z",
-    "growth": 6
+    "growth": 3
   },
   {
     "full_name": "dreamhunter2333/cloudflare_temp_email",
     "html_url": "https://github.com/dreamhunter2333/cloudflare_temp_email",
     "description": "Self-host temporary email on your own domain with Cloudflare Workers. Send and receive mail with attachments and use SMTP, IMAP, or Telegram. \\| 基于 Cloudflare Workers 自建域名临时邮箱，支持收发邮件、附件、SMTP、IMAP 和 Telegram。",
-    "stars": 12274,
-    "forks": 8180,
+    "stars": 12280,
+    "forks": 8189,
     "language": "TypeScript",
     "topics": [
       "cloudflare-email",
@@ -144,15 +144,15 @@
       "temporary-email"
     ],
     "created_at": "2023-08-15T16:35:52Z",
-    "pushed_at": "2026-12-21T04:06:31Z",
-    "growth": 7
+    "pushed_at": "2026-12-21T16:35:54Z",
+    "growth": 6
   },
   {
     "full_name": "anhao/ai-pose-gallery-zh",
     "html_url": "https://github.com/anhao/ai-pose-gallery-zh",
     "description": "Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI & ComfyUI support (中文 / EN / ไทย)",
-    "stars": 10811,
-    "forks": 2797,
+    "stars": 10858,
+    "forks": 2803,
     "language": "TypeScript",
     "topics": [
       "ai-art",
@@ -171,14 +171,14 @@
     ],
     "created_at": "2026-10-27T12:24:37Z",
     "pushed_at": "2026-12-19T07:51:30Z",
-    "growth": 35
+    "growth": 47
   },
   {
     "full_name": "cloudflare/moltworker",
     "html_url": "https://github.com/cloudflare/moltworker",
     "description": "Run OpenClaw, (formerly Moltbot, formerly Clawdbot) on Cloudflare Workers",
-    "stars": 9938,
-    "forks": 1686,
+    "stars": 9937,
+    "forks": 1685,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -186,14 +186,14 @@
     ],
     "created_at": "2026-01-27T11:09:39Z",
     "pushed_at": "2026-05-09T02:37:13Z",
-    "growth": 2
+    "growth": -1
   },
   {
     "full_name": "zizifn/edgetunnel",
     "html_url": "https://github.com/zizifn/edgetunnel",
     "description": "Running V2ray inside edge/serverless runtime",
-    "stars": 9386,
-    "forks": 53572,
+    "stars": 9392,
+    "forks": 53609,
     "language": "JavaScript",
     "topics": [
       "cloudflare-workers",
@@ -208,14 +208,14 @@
     ],
     "created_at": "2020-12-12T14:32:48Z",
     "pushed_at": "2024-11-27T09:26:03Z",
-    "growth": 9
+    "growth": 6
   },
   {
     "full_name": "coworkinc/mailflare",
     "html_url": "https://github.com/coworkinc/mailflare",
     "description": "Email and Workspace, open-source for Professionals and Teams",
-    "stars": 9334,
-    "forks": 1755,
+    "stars": 9347,
+    "forks": 1757,
     "language": "TypeScript",
     "topics": [
       "cloudflare",
@@ -225,15 +225,15 @@
       "open-source"
     ],
     "created_at": "2026-05-26T01:06:12Z",
-    "pushed_at": "2026-12-21T06:27:32Z",
-    "growth": 25
+    "pushed_at": "2026-12-21T14:31:26Z",
+    "growth": 13
   },
   {
     "full_name": "webstudio-is/webstudio",
     "html_url": "https://github.com/webstudio-is/webstudio",
     "description": "Open source website builder and Webflow alternative. Webstudio is an advanced visual builder that connects to any headless CMS, supports all CSS properties, and can be hosted anywhere, including with us.",
-    "stars": 9254,
-    "forks": 1644,
+    "stars": 9256,
+    "forks": 1645,
     "language": "TypeScript",
     "topics": [
       "accessibility",
@@ -255,15 +255,15 @@
       "webstudio"
     ],
     "created_at": "2022-03-13T04:19:01Z",
-    "pushed_at": "2026-12-21T02:14:56Z",
-    "growth": 1
+    "pushed_at": "2026-12-22T03:58:23Z",
+    "growth": 2
   },
   {
     "full_name": "cmliu/CF-Workers-docker.io",
     "html_url": "https://github.com/cmliu/CF-Workers-docker.io",
     "description": "这个项目是一个基于 Cloudflare Workers 的 Docker 镜像代理工具。它能够中转对 Docker 官方镜像仓库的请求，解决一些访问限制和加速访问的问题。",
     "stars": 9144,
-    "forks": 10401,
+    "forks": 10398,
     "language": "JavaScript",
     "topics": [
       "cloudflare-pages",
@@ -279,7 +279,7 @@
     "full_name": "panva/jose",
     "html_url": "https://github.com/panva/jose",
     "description": "JWA, JWS, JWE, JWT, JWK, JWKS for Node.js, Browser, Cloudflare Workers, Deno, Bun, and other Web-interoperable runtimes",
-    "stars": 7932,
+    "stars": 7933,
     "forks": 392,
     "language": "TypeScript",
     "topics": [
@@ -299,14 +299,14 @@
     ],
     "created_at": "2018-11-06T08:46:01Z",
     "pushed_at": "2026-12-12T08:11:34Z",
-    "growth": 3
+    "growth": 1
   },
   {
     "full_name": "MarSeventh/CloudFlare-ImgBed",
     "html_url": "https://github.com/MarSeventh/CloudFlare-ImgBed",
     "description": "🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.",
-    "stars": 7084,
-    "forks": 9086,
+    "stars": 7090,
+    "forks": 9089,
     "language": "JavaScript",
     "topics": [
       "asset-management",
@@ -325,15 +325,15 @@
       "uploader"
     ],
     "created_at": "2024-07-19T15:24:19Z",
-    "pushed_at": "2026-12-11T09:35:25Z",
-    "growth": 4
+    "pushed_at": "2026-12-22T08:09:17Z",
+    "growth": 6
   },
   {
     "full_name": "oomol-lab/open-connector",
     "html_url": "https://github.com/oomol-lab/open-connector",
     "description": "Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.",
-    "stars": 6426,
-    "forks": 685,
+    "stars": 6432,
+    "forks": 686,
     "language": "TypeScript",
     "topics": [
       "agent-tools",
@@ -356,15 +356,15 @@
       "typescript"
     ],
     "created_at": "2026-06-29T10:49:36Z",
-    "pushed_at": "2026-12-21T03:15:19Z",
-    "growth": 4
+    "pushed_at": "2026-12-22T06:51:41Z",
+    "growth": 6
   },
   {
     "full_name": "vikiboss/60s",
     "html_url": "https://github.com/vikiboss/60s",
     "description": "⏰ 60s API 免费接口。每天 60 秒看世界、奥运奖牌榜、小红书/B站/微博/抖音/知乎热搜、金价、油价、天气、翻译、壁纸、Epic 游戏、二维码、猫眼票房｜一系列 高质量、开源、可靠、全球 CDN 加速 的开放 API 集合，支持 Docker / Deno / Bun / Cloudflare Workers / Node.js 部署",
-    "stars": 6035,
-    "forks": 1172,
+    "stars": 6038,
+    "forks": 1170,
     "language": "TypeScript",
     "topics": [
       "60s",
@@ -384,15 +384,15 @@
       "youdao"
     ],
     "created_at": "2022-11-30T01:19:43Z",
-    "pushed_at": "2026-12-18T10:31:52Z",
+    "pushed_at": "2026-12-21T13:16:34Z",
     "growth": 3
   },
   {
     "full_name": "7Sageer/sublink-worker",
     "html_url": "https://github.com/7Sageer/sublink-worker",
     "description": "One Worker, All Subscriptions",
-    "stars": 5715,
-    "forks": 9851,
+    "stars": 5717,
+    "forks": 9855,
     "language": "JavaScript",
     "topics": [
       "clash",
@@ -406,14 +406,14 @@
     ],
     "created_at": "2024-07-27T08:09:07Z",
     "pushed_at": "2026-12-01T12:42:07Z",
-    "growth": 3
+    "growth": 2
   },
   {
     "full_name": "cloudflare/vibesdk",
     "html_url": "https://github.com/cloudflare/vibesdk",
     "description": "An open-source vibe coding platform that helps you build your own vibe-coding platform, built entirely on Cloudflare stack",
     "stars": 5510,
-    "forks": 1284,
+    "forks": 1283,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -424,15 +424,15 @@
       "vibe-coding"
     ],
     "created_at": "2025-08-25T15:07:31Z",
-    "pushed_at": "2026-12-21T06:40:11Z",
-    "growth": 2
+    "pushed_at": "2026-12-22T03:36:45Z",
+    "growth": 0
   },
   {
     "full_name": "cloudflare/workers-sdk",
     "html_url": "https://github.com/cloudflare/workers-sdk",
     "description": "⛅️ Home to Wrangler, the CLI for Cloudflare Workers®",
-    "stars": 4834,
-    "forks": 1708,
+    "stars": 4837,
+    "forks": 1711,
     "language": "TypeScript",
     "topics": [
       "cli",
@@ -443,15 +443,15 @@
       "wasm"
     ],
     "created_at": "2021-11-10T14:45:40Z",
-    "pushed_at": "2026-12-21T06:17:59Z",
+    "pushed_at": "2026-12-22T05:30:33Z",
     "growth": 3
   },
   {
     "full_name": "shuaiplus/nodewarden",
     "html_url": "https://github.com/shuaiplus/nodewarden",
     "description": "Bitwarden-compatible server running on Cloudflare Workers",
-    "stars": 4645,
-    "forks": 5274,
+    "stars": 4657,
+    "forks": 5301,
     "language": "TypeScript",
     "topics": [
       "bitwarden",
@@ -474,47 +474,14 @@
     ],
     "created_at": "2026-02-01T12:22:11Z",
     "pushed_at": "2026-12-20T21:04:39Z",
-    "growth": 9
-  },
-  {
-    "full_name": "elliothux/open-compute",
-    "html_url": "https://github.com/elliothux/open-compute",
-    "description": "Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Service Bindings、Dynamic Workers、LogTail、Gateway in one Rust binary.",
-    "stars": 4589,
-    "forks": 331,
-    "language": "Rust",
-    "topics": [
-      "cloud",
-      "cloudflare",
-      "cloudflare-workers",
-      "container",
-      "d1",
-      "durable-objects",
-      "edge-computing",
-      "javascript",
-      "r2",
-      "runtime",
-      "rust",
-      "self-hosted",
-      "serverless",
-      "sqlite",
-      "typescript",
-      "v8",
-      "wasm",
-      "worker",
-      "workerd",
-      "wrangler"
-    ],
-    "created_at": "2026-08-23T04:34:25Z",
-    "pushed_at": "2026-12-12T12:53:25Z",
-    "growth": -1
+    "growth": 12
   },
   {
     "full_name": "tianma-if/edgeever",
     "html_url": "https://github.com/tianma-if/edgeever",
     "description": "AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
-    "stars": 4538,
-    "forks": 2412,
+    "stars": 4588,
+    "forks": 2439,
     "language": "TypeScript",
     "topics": [
       "ai-agent",
@@ -539,14 +506,47 @@
       "web-clipper"
     ],
     "created_at": "2026-06-26T06:59:58Z",
-    "pushed_at": "2026-12-21T07:44:18Z",
-    "growth": 39
+    "pushed_at": "2026-12-22T08:08:46Z",
+    "growth": 50
+  },
+  {
+    "full_name": "elliothux/open-compute",
+    "html_url": "https://github.com/elliothux/open-compute",
+    "description": "Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Service Bindings、Dynamic Workers、LogTail、Gateway in one Rust binary.",
+    "stars": 4587,
+    "forks": 332,
+    "language": "Rust",
+    "topics": [
+      "cloud",
+      "cloudflare",
+      "cloudflare-workers",
+      "container",
+      "d1",
+      "durable-objects",
+      "edge-computing",
+      "javascript",
+      "r2",
+      "runtime",
+      "rust",
+      "self-hosted",
+      "serverless",
+      "sqlite",
+      "typescript",
+      "v8",
+      "wasm",
+      "worker",
+      "workerd",
+      "wrangler"
+    ],
+    "created_at": "2026-08-23T04:34:25Z",
+    "pushed_at": "2026-12-21T17:10:51Z",
+    "growth": -2
   },
   {
     "full_name": "denuitt1/mhr-cfw",
     "html_url": "https://github.com/denuitt1/mhr-cfw",
     "description": "A Domain-Fronting Relay that routes traffic though GAS (Google Apps Script) and forwards it to Cloudflare Workers. Designed to bypass DPI.",
-    "stars": 4476,
+    "stars": 4477,
     "forks": 410,
     "language": "Python",
     "topics": [
@@ -562,14 +562,14 @@
     ],
     "created_at": "2026-04-27T22:26:16Z",
     "pushed_at": "2026-05-10T20:40:46Z",
-    "growth": -1
+    "growth": 1
   },
   {
     "full_name": "microfeed/microfeed",
     "html_url": "https://github.com/microfeed/microfeed",
     "description": "an agentic cms self-hosted on cloudflare, for podcasts, blogs, photos, videos, documents, and curated urls.",
-    "stars": 4160,
-    "forks": 1428,
+    "stars": 4161,
+    "forks": 1427,
     "language": "TypeScript",
     "topics": [
       "agentic-cms",
@@ -596,8 +596,8 @@
     "full_name": "AmintaCCCP/GithubStarsManager",
     "html_url": "https://github.com/AmintaCCCP/GithubStarsManager",
     "description": "AI-powered GitHub stars manager with semantic search, auto-categorization, and release tracking",
-    "stars": 4077,
-    "forks": 214,
+    "stars": 4082,
+    "forks": 213,
     "language": "TypeScript",
     "topics": [
       "ai-powered",
@@ -620,8 +620,8 @@
       "trending-repositories"
     ],
     "created_at": "2025-06-29T10:39:59Z",
-    "pushed_at": "2026-12-21T07:52:43Z",
-    "growth": 7
+    "pushed_at": "2026-12-21T19:59:48Z",
+    "growth": 5
   },
   {
     "full_name": "cloudflare/miniflare",
@@ -642,8 +642,8 @@
     "full_name": "serverless-dns/serverless-dns",
     "html_url": "https://github.com/serverless-dns/serverless-dns",
     "description": "The RethinkDNS resolver that deploys to Cloudflare Workers, Deno Deploy, Fastly, and Fly.io",
-    "stars": 3862,
-    "forks": 2271,
+    "stars": 3861,
+    "forks": 2268,
     "language": "JavaScript",
     "topics": [
       "adblock",
@@ -663,36 +663,14 @@
     ],
     "created_at": "2021-03-10T14:35:30Z",
     "pushed_at": "2026-05-06T00:05:26Z",
-    "growth": 1
-  },
-  {
-    "full_name": "tbxark/ChatGPT-Telegram-Workers",
-    "html_url": "https://github.com/tbxark/ChatGPT-Telegram-Workers",
-    "description": "Easily deploy your Telegram ChatGPT bot on Cloudflare Workers (or Vercel, Docker...).",
-    "stars": 3830,
-    "forks": 899,
-    "language": "TypeScript",
-    "topics": [
-      "bot",
-      "chatgpt",
-      "cloudflare",
-      "cloudflare-workers",
-      "gpt",
-      "serverless",
-      "telegram",
-      "telegram-bot",
-      "vercel"
-    ],
-    "created_at": "2023-03-03T07:00:54Z",
-    "pushed_at": "2026-12-03T06:56:07Z",
-    "growth": 0
+    "growth": -1
   },
   {
     "full_name": "Misakago/langcore-live2d-studio",
     "html_url": "https://github.com/Misakago/langcore-live2d-studio",
     "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
-    "stars": 3807,
-    "forks": 436,
+    "stars": 3859,
+    "forks": 442,
     "language": "TypeScript",
     "topics": [
       "2d-animation",
@@ -715,14 +693,36 @@
       "zero-sdk"
     ],
     "created_at": "2026-12-09T12:17:22Z",
-    "pushed_at": "2026-12-21T07:31:59Z",
-    "growth": 75
+    "pushed_at": "2026-12-22T06:51:00Z",
+    "growth": 52
+  },
+  {
+    "full_name": "tbxark/ChatGPT-Telegram-Workers",
+    "html_url": "https://github.com/tbxark/ChatGPT-Telegram-Workers",
+    "description": "Easily deploy your Telegram ChatGPT bot on Cloudflare Workers (or Vercel, Docker...).",
+    "stars": 3831,
+    "forks": 899,
+    "language": "TypeScript",
+    "topics": [
+      "bot",
+      "chatgpt",
+      "cloudflare",
+      "cloudflare-workers",
+      "gpt",
+      "serverless",
+      "telegram",
+      "telegram-bot",
+      "vercel"
+    ],
+    "created_at": "2023-03-03T07:00:54Z",
+    "pushed_at": "2026-12-03T06:56:07Z",
+    "growth": 1
   },
   {
     "full_name": "kane50613/takumi",
     "html_url": "https://github.com/kane50613/takumi",
     "description": "Render JSX, HTML, and CSS to images, SVG, PDFs, or a paint tree without a headless browser.",
-    "stars": 3291,
+    "stars": 3297,
     "forks": 97,
     "language": "Rust",
     "topics": [
@@ -747,7 +747,7 @@
       "wasm"
     ],
     "created_at": "2025-06-01T08:19:38Z",
-    "pushed_at": "2026-12-21T03:57:35Z",
-    "growth": 2
+    "pushed_at": "2026-12-22T08:17:52Z",
+    "growth": 6
   }
 ]
