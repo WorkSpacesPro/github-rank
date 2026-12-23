@@ -3,8 +3,8 @@
     "full_name": "Molunerfinn/PicGo",
     "html_url": "https://github.com/Molunerfinn/PicGo",
     "description": ":rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done.",
-    "stars": 27586,
-    "forks": 2337,
+    "stars": 27600,
+    "forks": 2336,
     "language": "TypeScript",
     "topics": [
       "aliyun-oss",
@@ -28,40 +28,14 @@
     ],
     "created_at": "2017-12-12T08:39:44Z",
     "pushed_at": "2026-12-17T10:15:10Z",
-    "growth": 6
-  },
-  {
-    "full_name": "anhao/ai-pose-gallery-zh",
-    "html_url": "https://github.com/anhao/ai-pose-gallery-zh",
-    "description": "Open-source AI Character Reference Workbench (React/TS/Cloudflare Workers) & ComfyUI Custom Node Plugin — Pose, Costume & Portrait 3-in-1 studio with OpenAI GPT Image, Gemini, PixAI & ComfyUI support (中文 / EN / ไทย)",
-    "stars": 10858,
-    "forks": 2803,
-    "language": "TypeScript",
-    "topics": [
-      "ai-art",
-      "chinese",
-      "cloudflare-pages",
-      "cloudflare-workers",
-      "comfyui",
-      "gallery",
-      "i18n",
-      "openai",
-      "pose",
-      "react",
-      "reference-images",
-      "static-site",
-      "typescript"
-    ],
-    "created_at": "2026-10-27T12:24:37Z",
-    "pushed_at": "2026-12-19T07:51:30Z",
-    "growth": 47
+    "growth": 14
   },
   {
     "full_name": "MarSeventh/CloudFlare-ImgBed",
     "html_url": "https://github.com/MarSeventh/CloudFlare-ImgBed",
     "description": "🏖️ A serverless, open-source file hosting solution built on Cloudflare. Supports image hosting, secure file storage, and personal cloud drive capabilities.",
-    "stars": 7090,
-    "forks": 9089,
+    "stars": 7091,
+    "forks": 9094,
     "language": "JavaScript",
     "topics": [
       "asset-management",
@@ -80,15 +54,15 @@
       "uploader"
     ],
     "created_at": "2024-07-19T15:24:19Z",
-    "pushed_at": "2026-12-22T08:09:17Z",
-    "growth": 6
+    "pushed_at": "2026-12-23T05:21:56Z",
+    "growth": 1
   },
   {
     "full_name": "cf-pages/Telegraph-Image",
     "html_url": "https://github.com/cf-pages/Telegraph-Image",
     "description": "Image Hosting solution, Flickr/imgur alternative, make it easy for users to share their images. Using Cloudflare Pages and Telegraph.",
-    "stars": 4708,
-    "forks": 8810,
+    "stars": 4707,
+    "forks": 8811,
     "language": "HTML",
     "topics": [
       "cloudflare",
@@ -111,8 +85,8 @@
     "full_name": "elliothux/open-compute",
     "html_url": "https://github.com/elliothux/open-compute",
     "description": "Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectorize、AI Search、Artifacts、Static Assets、Service Bindings、Dynamic Workers、LogTail、Gateway in one Rust binary.",
-    "stars": 4587,
-    "forks": 332,
+    "stars": 4585,
+    "forks": 331,
     "language": "Rust",
     "topics": [
       "cloud",
@@ -137,14 +111,14 @@
       "wrangler"
     ],
     "created_at": "2026-08-23T04:34:25Z",
-    "pushed_at": "2026-12-21T17:10:51Z",
+    "pushed_at": "2026-12-23T05:45:09Z",
     "growth": -2
   },
   {
     "full_name": "oznu/docker-cloudflare-ddns",
     "html_url": "https://github.com/oznu/docker-cloudflare-ddns",
     "description": "A small amd64/ARM/ARM64 Docker image that allows you to use CloudFlare as a DDNS / DynDNS Provider.",
-    "stars": 1144,
+    "stars": 1143,
     "forks": 213,
     "language": "Shell",
     "topics": [
@@ -162,7 +136,7 @@
     ],
     "created_at": "2017-08-21T09:07:28Z",
     "pushed_at": "2022-08-10T14:57:48Z",
-    "growth": 0
+    "growth": -1
   },
   {
     "full_name": "0-RTT/telegraph",
@@ -187,7 +161,7 @@
     "full_name": "vikiboss/r2-web",
     "html_url": "https://github.com/vikiboss/r2-web",
     "description": "📁 轻盈优雅的 Web 原生 Cloudflare R2 桶文件管理器，一切皆在浏览器中完成。 \\| 📁 A lightweight, elegant, pure-browser Cloudflare R2 file manager. Everything happens right in your browser.",
-    "stars": 514,
+    "stars": 513,
     "forks": 110,
     "language": "JavaScript",
     "topics": [
@@ -206,8 +180,8 @@
       "webapp"
     ],
     "created_at": "2026-02-11T10:19:07Z",
-    "pushed_at": "2026-12-20T08:09:26Z",
-    "growth": 2
+    "pushed_at": "2026-12-23T01:20:40Z",
+    "growth": -1
   },
   {
     "full_name": "RoseKhlifa/Image-Studio",
@@ -225,7 +199,7 @@
     "full_name": "WisdomSky/Cloudflared-web",
     "html_url": "https://github.com/WisdomSky/Cloudflared-web",
     "description": "Cloudflared-web is a docker image that packages both cloudflared cli and a simple Web UI to easily start or stop remotely-managed Cloudflare tunnel.",
-    "stars": 484,
+    "stars": 483,
     "forks": 53,
     "language": "JavaScript",
     "topics": [
@@ -245,7 +219,7 @@
     ],
     "created_at": "2023-05-27T20:35:45Z",
     "pushed_at": "2026-12-22T05:31:44Z",
-    "growth": 0
+    "growth": -1
   },
   {
     "full_name": "yusukebe/r2-image-worker",
@@ -307,7 +281,7 @@
     "full_name": "CaddyBuilds/caddy-cloudflare",
     "html_url": "https://github.com/CaddyBuilds/caddy-cloudflare",
     "description": "Caddy Docker image with Cloudflare DNS module",
-    "stars": 348,
+    "stars": 350,
     "forks": 82,
     "language": "Dockerfile",
     "topics": [
@@ -326,13 +300,13 @@
     ],
     "created_at": "2024-05-26T10:57:25Z",
     "pushed_at": "2026-11-07T03:48:53Z",
-    "growth": 0
+    "growth": 2
   },
   {
     "full_name": "saurav-z/free-image-generation-api",
     "html_url": "https://github.com/saurav-z/free-image-generation-api",
     "description": "Free AI Image Generation API using Cloudflare Workers",
-    "stars": 339,
+    "stars": 340,
     "forks": 140,
     "language": "HTML",
     "topics": [
@@ -398,7 +372,7 @@
     ],
     "created_at": "2025-09-28T15:37:10Z",
     "pushed_at": "2026-03-14T15:48:30Z",
-    "growth": -1
+    "growth": 0
   },
   {
     "full_name": "KJGX66F/unikraft-xray-node",
@@ -441,7 +415,7 @@
       "z-image-turbo"
     ],
     "created_at": "2025-12-05T06:19:18Z",
-    "pushed_at": "2026-12-17T02:17:21Z",
+    "pushed_at": "2026-12-23T04:57:53Z",
     "growth": 0
   },
   {
@@ -528,8 +502,8 @@
       "reverse-proxy"
     ],
     "created_at": "2021-01-02T15:05:44Z",
-    "pushed_at": "2026-12-21T23:12:30Z",
-    "growth": -1
+    "pushed_at": "2026-12-22T16:34:56Z",
+    "growth": 0
   },
   {
     "full_name": "blazeb2/blazeB2",
@@ -588,7 +562,7 @@
     "html_url": "https://github.com/weijunext/image-url-converter",
     "description": "A simple tool that converts any image URL into a permanent link hosted on Cloudflare R2. Perfect for individuals or small projects needing image hosting services.",
     "stars": 153,
-    "forks": 23,
+    "forks": 22,
     "language": "TypeScript",
     "topics": [
       "cloudflare",
@@ -599,6 +573,31 @@
     ],
     "created_at": "2025-01-25T06:43:49Z",
     "pushed_at": "2025-11-02T13:35:13Z",
+    "growth": 0
+  },
+  {
+    "full_name": "mixmoe/HikariSearch",
+    "html_url": "https://github.com/mixmoe/HikariSearch",
+    "description": "一款动漫图片搜索引擎聚合网站, 基于 Cloudflare 提供的 Pages Function. / A collection of anime image search engines, based on Cloudflare Pages Function.",
+    "stars": 153,
+    "forks": 29,
+    "language": "Vue",
+    "topics": [
+      "ascii2d",
+      "cloudflare",
+      "cloudflare-pages",
+      "ehentai",
+      "image-search-engine",
+      "image-search-website",
+      "iqdb",
+      "quasar",
+      "saucenao",
+      "tracemoe",
+      "typescript",
+      "vue3"
+    ],
+    "created_at": "2022-02-20T15:30:37Z",
+    "pushed_at": "2023-10-08T10:22:14Z",
     "growth": 0
   }
 ]

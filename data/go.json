@@ -3,8 +3,8 @@
     "full_name": "avelino/awesome-go",
     "html_url": "https://github.com/avelino/awesome-go",
     "description": "A curated list of awesome Go frameworks, libraries and software",
-    "stars": 201066,
-    "forks": 13897,
+    "stars": 201262,
+    "forks": 13898,
     "language": "Go",
     "topics": [
       "awesome",
@@ -15,15 +15,15 @@
       "hacktoberfest"
     ],
     "created_at": "2014-07-06T13:42:15Z",
-    "pushed_at": "2026-12-21T23:19:02Z",
-    "growth": 213
+    "pushed_at": "2026-12-22T13:17:35Z",
+    "growth": 196
   },
   {
     "full_name": "ollama/ollama",
     "html_url": "https://github.com/ollama/ollama",
     "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-    "stars": 191017,
-    "forks": 19799,
+    "stars": 191126,
+    "forks": 19835,
     "language": "Go",
     "topics": [
       "deepseek",
@@ -42,15 +42,15 @@
       "qwen"
     ],
     "created_at": "2023-06-26T19:39:32Z",
-    "pushed_at": "2026-12-22T08:00:58Z",
-    "growth": 113
+    "pushed_at": "2026-12-23T06:38:42Z",
+    "growth": 109
   },
   {
     "full_name": "golang/go",
     "html_url": "https://github.com/golang/go",
     "description": "The Go programming language",
-    "stars": 138422,
-    "forks": 19640,
+    "stars": 138449,
+    "forks": 19645,
     "language": "Go",
     "topics": [
       "go",
@@ -59,15 +59,15 @@
       "programming-language"
     ],
     "created_at": "2014-08-19T04:33:40Z",
-    "pushed_at": "2026-12-21T22:07:51Z",
-    "growth": 15
+    "pushed_at": "2026-12-22T21:38:07Z",
+    "growth": 27
   },
   {
     "full_name": "JuliusBrussee/caveman",
     "html_url": "https://github.com/JuliusBrussee/caveman",
     "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-    "stars": 128151,
-    "forks": 7517,
+    "stars": 128327,
+    "forks": 7524,
     "language": "Go",
     "topics": [
       "ai",
@@ -82,15 +82,15 @@
       "tokens"
     ],
     "created_at": "2026-04-04T10:03:00Z",
-    "pushed_at": "2026-12-16T05:14:27Z",
-    "growth": 223
+    "pushed_at": "2026-12-23T03:28:39Z",
+    "growth": 176
   },
   {
     "full_name": "kubernetes/kubernetes",
     "html_url": "https://github.com/kubernetes/kubernetes",
     "description": "Production-Grade Container Scheduling and Management",
-    "stars": 127862,
-    "forks": 44623,
+    "stars": 127894,
+    "forks": 44635,
     "language": "Go",
     "topics": [
       "cncf",
@@ -99,15 +99,15 @@
       "kubernetes"
     ],
     "created_at": "2014-06-06T22:56:04Z",
-    "pushed_at": "2026-12-22T03:53:55Z",
-    "growth": 12
+    "pushed_at": "2026-12-22T16:42:01Z",
+    "growth": 32
   },
   {
     "full_name": "microsoft/TypeScript",
     "html_url": "https://github.com/microsoft/TypeScript",
     "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
-    "stars": 112145,
-    "forks": 13978,
+    "stars": 112180,
+    "forks": 13986,
     "language": "Go",
     "topics": [
       "javascript",
@@ -116,15 +116,15 @@
       "typescript"
     ],
     "created_at": "2014-06-17T15:28:39Z",
-    "pushed_at": "2026-12-21T22:11:32Z",
-    "growth": 27
+    "pushed_at": "2026-12-22T21:56:01Z",
+    "growth": 35
   },
   {
     "full_name": "fatedier/frp",
     "html_url": "https://github.com/fatedier/frp",
     "description": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
-    "stars": 111238,
-    "forks": 15392,
+    "stars": 111260,
+    "forks": 15390,
     "language": "Go",
     "topics": [
       "expose",
@@ -139,15 +139,15 @@
       "tunnel"
     ],
     "created_at": "2015-12-21T15:24:59Z",
-    "pushed_at": "2026-12-21T03:23:57Z",
-    "growth": 15
+    "pushed_at": "2026-12-23T07:38:09Z",
+    "growth": 22
   },
   {
     "full_name": "infiniflow/ragflow",
     "html_url": "https://github.com/infiniflow/ragflow",
     "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-    "stars": 95783,
-    "forks": 11671,
+    "stars": 95813,
+    "forks": 11695,
     "language": "Go",
     "topics": [
       "agent-harness",
@@ -168,15 +168,15 @@
       "search-harness"
     ],
     "created_at": "2023-12-12T06:13:13Z",
-    "pushed_at": "2026-12-22T08:13:45Z",
-    "growth": 38
+    "pushed_at": "2026-12-23T07:51:04Z",
+    "growth": 30
   },
   {
     "full_name": "syncthing/syncthing",
     "html_url": "https://github.com/syncthing/syncthing",
     "description": "Open Source Continuous File Synchronization",
-    "stars": 91986,
-    "forks": 5716,
+    "stars": 92037,
+    "forks": 5719,
     "language": "Go",
     "topics": [
       "go",
@@ -185,15 +185,15 @@
       "synchronization"
     ],
     "created_at": "2013-11-26T09:48:21Z",
-    "pushed_at": "2026-12-22T07:16:23Z",
-    "growth": 55
+    "pushed_at": "2026-12-22T16:21:13Z",
+    "growth": 51
   },
   {
     "full_name": "gohugoio/hugo",
     "html_url": "https://github.com/gohugoio/hugo",
     "description": "The world’s fastest framework for building websites.",
-    "stars": 90826,
-    "forks": 8485,
+    "stars": 90836,
+    "forks": 8491,
     "language": "Go",
     "topics": [
       "blog-engine",
@@ -205,15 +205,15 @@
       "static-site-generator"
     ],
     "created_at": "2013-07-04T15:26:26Z",
-    "pushed_at": "2026-12-21T19:15:22Z",
-    "growth": 29
+    "pushed_at": "2026-12-22T22:29:19Z",
+    "growth": 10
   },
   {
     "full_name": "gin-gonic/gin",
     "html_url": "https://github.com/gin-gonic/gin",
     "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
-    "stars": 89792,
-    "forks": 8882,
+    "stars": 89819,
+    "forks": 8890,
     "language": "Go",
     "topics": [
       "framework",
@@ -226,14 +226,14 @@
     ],
     "created_at": "2014-06-16T23:57:25Z",
     "pushed_at": "2026-12-19T04:18:30Z",
-    "growth": 29
+    "growth": 27
   },
   {
     "full_name": "junegunn/fzf",
     "html_url": "https://github.com/junegunn/fzf",
     "description": ":cherry_blossom: A command-line fuzzy finder",
-    "stars": 85024,
-    "forks": 3132,
+    "stars": 85057,
+    "forks": 3133,
     "language": "Go",
     "topics": [
       "bash",
@@ -249,14 +249,14 @@
     ],
     "created_at": "2013-10-23T16:04:23Z",
     "pushed_at": "2026-12-21T13:41:56Z",
-    "growth": 20
+    "growth": 33
   },
   {
     "full_name": "jesseduffield/lazygit",
     "html_url": "https://github.com/jesseduffield/lazygit",
     "description": "simple terminal UI for git commands",
-    "stars": 84600,
-    "forks": 3269,
+    "stars": 84629,
+    "forks": 3263,
     "language": "Go",
     "topics": [
       "cli",
@@ -264,15 +264,15 @@
       "terminal"
     ],
     "created_at": "2018-05-19T00:53:06Z",
-    "pushed_at": "2026-12-21T18:18:29Z",
-    "growth": 21
+    "pushed_at": "2026-12-23T00:05:09Z",
+    "growth": 29
   },
   {
     "full_name": "netdata/netdata",
     "html_url": "https://github.com/netdata/netdata",
     "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-    "stars": 81995,
-    "forks": 6787,
+    "stars": 82022,
+    "forks": 6793,
     "language": "Go",
     "topics": [
       "ai",
@@ -297,15 +297,15 @@
       "sysadmin"
     ],
     "created_at": "2013-06-17T18:39:10Z",
-    "pushed_at": "2026-12-22T07:02:38Z",
-    "growth": 24
+    "pushed_at": "2026-12-23T07:01:54Z",
+    "growth": 27
   },
   {
     "full_name": "caddyserver/caddy",
     "html_url": "https://github.com/caddyserver/caddy",
     "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
-    "stars": 80347,
-    "forks": 5466,
+    "stars": 80393,
+    "forks": 5465,
     "language": "Go",
     "topics": [
       "acme",
@@ -326,14 +326,14 @@
     ],
     "created_at": "2015-01-13T19:45:03Z",
     "pushed_at": "2026-12-21T23:38:18Z",
-    "growth": 53
+    "growth": 46
   },
   {
     "full_name": "grafana/grafana",
     "html_url": "https://github.com/grafana/grafana",
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
-    "stars": 78661,
-    "forks": 15124,
+    "stars": 78697,
+    "forks": 15133,
     "language": "Go",
     "topics": [
       "alerting",
@@ -353,15 +353,15 @@
       "prometheus"
     ],
     "created_at": "2013-12-11T15:59:56Z",
-    "pushed_at": "2026-12-22T08:15:07Z",
-    "growth": 19
+    "pushed_at": "2026-12-23T07:10:02Z",
+    "growth": 36
   },
   {
     "full_name": "nektos/act",
     "html_url": "https://github.com/nektos/act",
     "description": "Run your GitHub Actions locally 🚀",
-    "stars": 72982,
-    "forks": 2153,
+    "stars": 72994,
+    "forks": 2148,
     "language": "Go",
     "topics": [
       "ci",
@@ -371,14 +371,14 @@
     ],
     "created_at": "2019-01-02T19:53:43Z",
     "pushed_at": "2026-12-21T15:54:51Z",
-    "growth": 4
+    "growth": 12
   },
   {
     "full_name": "moby/moby",
     "html_url": "https://github.com/moby/moby",
     "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
-    "stars": 72452,
-    "forks": 19222,
+    "stars": 72483,
+    "forks": 19225,
     "language": "Go",
     "topics": [
       "containers",
@@ -388,14 +388,14 @@
     ],
     "created_at": "2013-01-18T18:10:57Z",
     "pushed_at": "2026-12-21T21:02:43Z",
-    "growth": 24
+    "growth": 31
   },
   {
     "full_name": "prometheus/prometheus",
     "html_url": "https://github.com/prometheus/prometheus",
     "description": "The Prometheus monitoring system and time series database.",
-    "stars": 68495,
-    "forks": 11177,
+    "stars": 68539,
+    "forks": 11183,
     "language": "Go",
     "topics": [
       "alerting",
@@ -407,15 +407,15 @@
       "time-series"
     ],
     "created_at": "2012-11-24T11:14:12Z",
-    "pushed_at": "2026-12-22T01:08:42Z",
-    "growth": 18
+    "pushed_at": "2026-12-23T08:03:40Z",
+    "growth": 44
   },
   {
     "full_name": "traefik/traefik",
     "html_url": "https://github.com/traefik/traefik",
     "description": "The Cloud Native Application Proxy",
-    "stars": 66104,
-    "forks": 6402,
+    "stars": 66132,
+    "forks": 6405,
     "language": "Go",
     "topics": [
       "consul",
@@ -434,15 +434,15 @@
       "traefik"
     ],
     "created_at": "2015-09-13T19:04:02Z",
-    "pushed_at": "2026-12-22T08:10:26Z",
-    "growth": 45
+    "pushed_at": "2026-12-22T10:58:24Z",
+    "growth": 28
   },
   {
     "full_name": "usememos/memos",
     "html_url": "https://github.com/usememos/memos",
     "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
-    "stars": 65239,
-    "forks": 5094,
+    "stars": 65252,
+    "forks": 5096,
     "language": "Go",
     "topics": [
       "docker",
@@ -461,15 +461,15 @@
       "timeline"
     ],
     "created_at": "2021-12-08T15:30:18Z",
-    "pushed_at": "2026-12-22T01:07:33Z",
+    "pushed_at": "2026-12-23T01:44:09Z",
     "growth": 13
   },
   {
     "full_name": "rclone/rclone",
     "html_url": "https://github.com/rclone/rclone",
     "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-    "stars": 61860,
-    "forks": 5920,
+    "stars": 61892,
+    "forks": 5930,
     "language": "Go",
     "topics": [
       "azure-blob",
@@ -495,14 +495,14 @@
     ],
     "created_at": "2014-03-16T16:19:57Z",
     "pushed_at": "2026-12-21T17:57:56Z",
-    "growth": 35
+    "growth": 32
   },
   {
     "full_name": "pocketbase/pocketbase",
     "html_url": "https://github.com/pocketbase/pocketbase",
     "description": "Open Source realtime backend in 1 file",
-    "stars": 61571,
-    "forks": 3785,
+    "stars": 61584,
+    "forks": 3779,
     "language": "Go",
     "topics": [
       "authentication",
@@ -512,26 +512,26 @@
     ],
     "created_at": "2022-07-05T06:06:21Z",
     "pushed_at": "2026-10-26T18:07:11Z",
-    "growth": 1
+    "growth": 13
   },
   {
     "full_name": "multica-ai/multica",
     "html_url": "https://github.com/multica-ai/multica",
     "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
-    "stars": 61275,
-    "forks": 8053,
+    "stars": 61446,
+    "forks": 8061,
     "language": "Go",
     "topics": [],
     "created_at": "2026-01-13T17:59:46Z",
-    "pushed_at": "2026-12-22T08:15:29Z",
-    "growth": 143
+    "pushed_at": "2026-12-23T08:08:39Z",
+    "growth": 171
   },
   {
     "full_name": "minio/minio",
     "html_url": "https://github.com/minio/minio",
     "description": "MinIO is a high-performance, S3 compatible object store, open sourced under GNU AGPLv3 license.",
-    "stars": 61244,
-    "forks": 8447,
+    "stars": 61260,
+    "forks": 8455,
     "language": "Go",
     "topics": [
       "amazon-s3",
@@ -549,14 +549,14 @@
     ],
     "created_at": "2015-01-14T19:23:58Z",
     "pushed_at": "2026-04-24T17:54:39Z",
-    "growth": 15
+    "growth": 16
   },
   {
     "full_name": "router-for-me/CLIProxyAPI",
     "html_url": "https://github.com/router-for-me/CLIProxyAPI",
     "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
-    "stars": 61114,
-    "forks": 9363,
+    "stars": 61170,
+    "forks": 9368,
     "language": "Go",
     "topics": [
       "antigravity",
@@ -569,15 +569,34 @@
       "openai"
     ],
     "created_at": "2025-07-01T19:43:27Z",
-    "pushed_at": "2026-12-22T01:51:08Z",
-    "growth": 45
+    "pushed_at": "2026-12-23T04:48:05Z",
+    "growth": 56
+  },
+  {
+    "full_name": "alibaba/open-code-review",
+    "html_url": "https://github.com/alibaba/open-code-review",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+    "stars": 60140,
+    "forks": 4658,
+    "language": "Go",
+    "topics": [
+      "agent",
+      "agent-skills",
+      "code-review",
+      "code-review-assistant",
+      "harness",
+      "repository-level-context"
+    ],
+    "created_at": "2026-05-18T02:16:36Z",
+    "pushed_at": "2026-12-23T07:53:30Z",
+    "growth": 366
   },
   {
     "full_name": "FiloSottile/mkcert",
     "html_url": "https://github.com/FiloSottile/mkcert",
     "description": "A simple zero-config tool to make locally trusted development certificates with any names you'd like.",
-    "stars": 60077,
-    "forks": 3204,
+    "stars": 60074,
+    "forks": 3201,
     "language": "Go",
     "topics": [
       "certificates",
@@ -595,33 +614,14 @@
     ],
     "created_at": "2018-06-25T05:33:03Z",
     "pushed_at": "2024-08-13T13:37:46Z",
-    "growth": 3
-  },
-  {
-    "full_name": "alibaba/open-code-review",
-    "html_url": "https://github.com/alibaba/open-code-review",
-    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-    "stars": 59774,
-    "forks": 4634,
-    "language": "Go",
-    "topics": [
-      "agent",
-      "agent-skills",
-      "code-review",
-      "code-review-assistant",
-      "harness",
-      "repository-level-context"
-    ],
-    "created_at": "2026-05-18T02:16:36Z",
-    "pushed_at": "2026-12-22T07:53:04Z",
-    "growth": 46
+    "growth": -3
   },
   {
     "full_name": "go-gitea/gitea",
     "html_url": "https://github.com/go-gitea/gitea",
     "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
-    "stars": 59766,
-    "forks": 7552,
+    "stars": 59793,
+    "forks": 7565,
     "language": "Go",
     "topics": [
       "bitbucket",
@@ -646,14 +646,14 @@
       "vue"
     ],
     "created_at": "2016-11-01T02:13:26Z",
-    "pushed_at": "2026-12-22T04:02:47Z",
-    "growth": 33
+    "pushed_at": "2026-12-23T00:30:23Z",
+    "growth": 27
   },
   {
     "full_name": "wagoodman/dive",
     "html_url": "https://github.com/wagoodman/dive",
     "description": "A tool for exploring each layer in a docker image",
-    "stars": 54828,
+    "stars": 54830,
     "forks": 2017,
     "language": "Go",
     "topics": [
