@@ -3,8 +3,8 @@
     "full_name": "miantiao-me/Sink",
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-    "stars": 7349,
-    "forks": 5533,
+    "stars": 7352,
+    "forks": 5538,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -19,13 +19,13 @@
     ],
     "created_at": "2024-05-05T13:53:54Z",
     "pushed_at": "2026-12-21T07:38:49Z",
-    "growth": -1
+    "growth": 3
   },
   {
     "full_name": "benvinegar/counterscale",
     "html_url": "https://github.com/benvinegar/counterscale",
     "description": "Scalable web analytics you run yourself on Cloudflare",
-    "stars": 2231,
+    "stars": 2230,
     "forks": 154,
     "language": "TypeScript",
     "topics": [
@@ -37,14 +37,14 @@
     ],
     "created_at": "2023-12-22T01:25:05Z",
     "pushed_at": "2026-12-16T19:05:13Z",
-    "growth": 0
+    "growth": -1
   },
   {
     "full_name": "A7s-AI/a7s-builder",
     "html_url": "https://github.com/A7s-AI/a7s-builder",
     "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
-    "stars": 821,
-    "forks": 369,
+    "stars": 854,
+    "forks": 378,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -59,8 +59,8 @@
       "vibe-coding"
     ],
     "created_at": "2026-12-14T15:33:41Z",
-    "pushed_at": "2026-12-23T06:10:16Z",
-    "growth": 27
+    "pushed_at": "2026-12-23T20:02:19Z",
+    "growth": 33
   },
   {
     "full_name": "RavelloH/InsightFlare",
@@ -84,15 +84,15 @@
       "web-analytics"
     ],
     "created_at": "2026-02-28T17:21:17Z",
-    "pushed_at": "2026-12-23T07:39:34Z",
-    "growth": 1
+    "pushed_at": "2026-12-24T07:47:12Z",
+    "growth": 0
   },
   {
     "full_name": "TangSY/edge-next-starter",
     "html_url": "https://github.com/TangSY/edge-next-starter",
     "description": "An out‑of‑the‑box Next.js + Cloudflare full‑stack starter integrating Edge Runtime, D1 database, R2 storage, KV cache, Analytics Engine hooks, and a complete CI/CD pipeline.一个开箱即用的 Next.js + Cloudflare 全栈项目模板，集成 Edge Runtime、D1 数据库、R2 存储和完整的 CI/CD 流程。",
     "stars": 477,
-    "forks": 102,
+    "forks": 101,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2025-10-26T03:09:36Z",
@@ -153,13 +153,13 @@
     "full_name": "qiayue/pvuv.ai",
     "html_url": "https://github.com/qiayue/pvuv.ai",
     "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
-    "stars": 180,
-    "forks": 89,
+    "stars": 181,
+    "forks": 90,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2026-07-07T09:45:28Z",
     "pushed_at": "2026-12-11T14:39:10Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "jorgelbg/dashflare",
@@ -243,7 +243,7 @@
     "full_name": "ayushcmd/air-atlas",
     "html_url": "https://github.com/ayushcmd/air-atlas",
     "description": "Global climate intelligence platform for real-time air quality, weather monitoring, environmental analytics, and interactive 3D visualization. Copy",
-    "stars": 81,
+    "stars": 84,
     "forks": 0,
     "language": "TypeScript",
     "topics": [
@@ -259,7 +259,7 @@
     ],
     "created_at": "2026-11-04T04:07:10Z",
     "pushed_at": "2026-11-05T13:13:58Z",
-    "growth": 4
+    "growth": 3
   },
   {
     "full_name": "hayaran/Edgemetry",
