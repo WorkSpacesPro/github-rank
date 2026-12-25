@@ -3,8 +3,8 @@
     "full_name": "NousResearch/hermes-agent",
     "html_url": "https://github.com/NousResearch/hermes-agent",
     "description": "The agent that grows with you",
-    "stars": 275837,
-    "forks": 63218,
+    "stars": 276070,
+    "forks": 63321,
     "language": "Python",
     "topics": [
       "ai",
@@ -22,15 +22,15 @@
       "openai"
     ],
     "created_at": "2025-07-22T22:22:28Z",
-    "pushed_at": "2026-12-24T07:55:40Z",
-    "growth": 255
+    "pushed_at": "2026-12-25T08:20:27Z",
+    "growth": 233
   },
   {
     "full_name": "Panniantong/Agent-Reach",
     "html_url": "https://github.com/Panniantong/Agent-Reach",
     "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-    "stars": 123297,
-    "forks": 11206,
+    "stars": 123508,
+    "forks": 11244,
     "language": "Python",
     "topics": [
       "agent-infrastructure",
@@ -52,15 +52,15 @@
       "youtube-transcript"
     ],
     "created_at": "2026-02-24T02:10:24Z",
-    "pushed_at": "2026-12-24T07:23:35Z",
-    "growth": 228
+    "pushed_at": "2026-12-24T13:38:02Z",
+    "growth": 211
   },
   {
     "full_name": "career-ops-hq/career-ops",
     "html_url": "https://github.com/career-ops-hq/career-ops",
     "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-    "stars": 90360,
-    "forks": 16344,
+    "stars": 90539,
+    "forks": 16360,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -85,15 +85,48 @@
       "resume"
     ],
     "created_at": "2026-04-04T18:21:18Z",
-    "pushed_at": "2026-12-24T06:06:20Z",
-    "growth": 194
+    "pushed_at": "2026-12-24T19:29:32Z",
+    "growth": 179
+  },
+  {
+    "full_name": "mvanhorn/last30days-skill",
+    "html_url": "https://github.com/mvanhorn/last30days-skill",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "stars": 87449,
+    "forks": 7781,
+    "language": "Python",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "artificial-intelligence",
+      "automation",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "dsh-plugin",
+      "instagram",
+      "llms",
+      "mcp-server",
+      "openclaw",
+      "osint",
+      "python3",
+      "reddit",
+      "tiktok",
+      "twitter",
+      "youtube"
+    ],
+    "created_at": "2026-01-23T20:37:37Z",
+    "pushed_at": "2026-12-25T06:28:21Z",
+    "growth": null
   },
   {
     "full_name": "hugohe3/ppt-master",
     "html_url": "https://github.com/hugohe3/ppt-master",
     "description": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
-    "stars": 86613,
-    "forks": 6659,
+    "stars": 86809,
+    "forks": 6664,
     "language": "Python",
     "topics": [
       "ai-agent",
@@ -108,15 +141,15 @@
       "slides"
     ],
     "created_at": "2025-12-10T06:54:33Z",
-    "pushed_at": "2026-12-24T07:28:20Z",
-    "growth": 208
+    "pushed_at": "2026-12-24T13:44:15Z",
+    "growth": 196
   },
   {
     "full_name": "shareAI-lab/learn-claude-code",
     "html_url": "https://github.com/shareAI-lab/learn-claude-code",
     "description": "Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1",
-    "stars": 81971,
-    "forks": 13004,
+    "stars": 82012,
+    "forks": 13009,
     "language": "Python",
     "topics": [
       "agent",
@@ -132,14 +165,14 @@
     ],
     "created_at": "2025-06-29T15:34:15Z",
     "pushed_at": "2026-11-15T13:41:46Z",
-    "growth": 35
+    "growth": 41
   },
   {
     "full_name": "ZhuLinsen/daily_stock_analysis",
     "html_url": "https://github.com/ZhuLinsen/daily_stock_analysis",
     "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-    "stars": 78671,
-    "forks": 60377,
+    "stars": 78730,
+    "forks": 60400,
     "language": "Python",
     "topics": [
       "a-stock",
@@ -160,13 +193,37 @@
     ],
     "created_at": "2026-01-10T06:43:20Z",
     "pushed_at": "2026-12-23T14:19:52Z",
-    "growth": 87
+    "growth": 59
+  },
+  {
+    "full_name": "ccch1mneyyy/dsh-Go",
+    "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "stars": 76060,
+    "forks": 3143,
+    "language": "Dart",
+    "topics": [
+      "ai-agent",
+      "android",
+      "android-app",
+      "coding-agent",
+      "deepseek",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "dsh-tui",
+      "flutter",
+      "llm"
+    ],
+    "created_at": "2026-10-25T08:09:52Z",
+    "pushed_at": "2026-12-24T19:10:15Z",
+    "growth": 2457
   },
   {
     "full_name": "thedaviddias/Front-End-Checklist",
     "html_url": "https://github.com/thedaviddias/Front-End-Checklist",
     "description": "🗂 The essential checklist for modern web development, for humans and AI agents",
-    "stars": 75073,
+    "stars": 75082,
     "forks": 6771,
     "language": "MDX",
     "topics": [
@@ -188,38 +245,14 @@
     ],
     "created_at": "2017-10-16T10:12:36Z",
     "pushed_at": "2026-12-06T02:09:53Z",
-    "growth": 2
-  },
-  {
-    "full_name": "ccch1mneyyy/dsh-Go",
-    "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
-    "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-    "stars": 73603,
-    "forks": 2965,
-    "language": "Dart",
-    "topics": [
-      "ai-agent",
-      "android",
-      "android-app",
-      "coding-agent",
-      "deepseek",
-      "deepseek-harness",
-      "dsh",
-      "dsh-plugin",
-      "dsh-tui",
-      "flutter",
-      "llm"
-    ],
-    "created_at": "2026-10-25T08:09:52Z",
-    "pushed_at": "2026-12-23T10:25:20Z",
-    "growth": 2649
+    "growth": 9
   },
   {
     "full_name": "bojieli/ai-agent-book",
     "html_url": "https://github.com/bojieli/ai-agent-book",
     "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
-    "stars": 62051,
-    "forks": 7350,
+    "stars": 62148,
+    "forks": 7359,
     "language": "Python",
     "topics": [
       "agent",
@@ -238,14 +271,14 @@
     ],
     "created_at": "2025-09-09T02:41:44Z",
     "pushed_at": "2026-12-16T04:07:42Z",
-    "growth": 71
+    "growth": 97
   },
   {
     "full_name": "HKUDS/nanobot",
     "html_url": "https://github.com/HKUDS/nanobot",
     "description": "Your lightweight open-source personal agent.",
-    "stars": 50967,
-    "forks": 8850,
+    "stars": 50991,
+    "forks": 8852,
     "language": "Python",
     "topics": [
       "agent-framework",
@@ -270,15 +303,15 @@
       "workflow-automation"
     ],
     "created_at": "2026-02-01T07:16:15Z",
-    "pushed_at": "2026-12-24T07:43:10Z",
-    "growth": 26
+    "pushed_at": "2026-12-25T07:15:29Z",
+    "growth": 24
   },
   {
     "full_name": "zhayujie/CowAgent",
     "html_url": "https://github.com/zhayujie/CowAgent",
     "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
-    "stars": 48484,
-    "forks": 10498,
+    "stars": 48494,
+    "forks": 10502,
     "language": "Python",
     "topics": [
       "ai",
@@ -300,15 +333,15 @@
       "skills"
     ],
     "created_at": "2022-08-07T08:33:41Z",
-    "pushed_at": "2026-12-24T03:20:59Z",
-    "growth": 17
+    "pushed_at": "2026-12-25T02:47:33Z",
+    "growth": 10
   },
   {
     "full_name": "siyuan-note/siyuan",
     "html_url": "https://github.com/siyuan-note/siyuan",
     "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
-    "stars": 47817,
-    "forks": 3181,
+    "stars": 47829,
+    "forks": 3182,
     "language": "TypeScript",
     "topics": [
       "ai-agent",
@@ -323,15 +356,15 @@
       "workspace"
     ],
     "created_at": "2020-08-30T09:21:35Z",
-    "pushed_at": "2026-12-24T07:51:14Z",
-    "growth": 18
+    "pushed_at": "2026-12-25T07:44:20Z",
+    "growth": 12
   },
   {
     "full_name": "HKUDS/Vibe-Trading",
     "html_url": "https://github.com/HKUDS/Vibe-Trading",
     "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-    "stars": 43241,
-    "forks": 6809,
+    "stars": 43571,
+    "forks": 6853,
     "language": "Python",
     "topics": [
       "ai-agent",
@@ -346,15 +379,15 @@
       "trading"
     ],
     "created_at": "2026-04-01T09:52:20Z",
-    "pushed_at": "2026-12-23T16:32:58Z",
-    "growth": 537
+    "pushed_at": "2026-12-24T16:55:41Z",
+    "growth": 330
   },
   {
     "full_name": "walidboulanouar/freefall",
     "html_url": "https://github.com/walidboulanouar/freefall",
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "stars": 42013,
-    "forks": 7023,
+    "stars": 43076,
+    "forks": 7184,
     "language": "Python",
     "topics": [
       "ai-agent",
@@ -377,15 +410,15 @@
       "windows"
     ],
     "created_at": "2026-12-15T00:03:35Z",
-    "pushed_at": "2026-12-23T22:29:55Z",
-    "growth": 1257
+    "pushed_at": "2026-12-25T08:11:45Z",
+    "growth": 1063
   },
   {
     "full_name": "can1357/oh-my-pi",
     "html_url": "https://github.com/can1357/oh-my-pi",
     "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
-    "stars": 41894,
-    "forks": 5026,
+    "stars": 41958,
+    "forks": 5046,
     "language": "TypeScript",
     "topics": [
       "ai-agent",
@@ -405,15 +438,15 @@
       "typescript"
     ],
     "created_at": "2025-12-31T14:01:28Z",
-    "pushed_at": "2026-12-24T08:02:24Z",
-    "growth": 59
+    "pushed_at": "2026-12-25T08:03:37Z",
+    "growth": 64
   },
   {
     "full_name": "codewhale-hq/Codewhale",
     "html_url": "https://github.com/codewhale-hq/Codewhale",
     "description": "Open-source agent for terminal, web, and desktop. Contributions always welcome!",
-    "stars": 41313,
-    "forks": 3611,
+    "stars": 41318,
+    "forks": 3612,
     "language": "Rust",
     "topics": [
       "agent-client-protocol",
@@ -436,15 +469,15 @@
       "tui"
     ],
     "created_at": "2026-01-19T18:21:01Z",
-    "pushed_at": "2026-12-24T06:34:03Z",
-    "growth": 3
+    "pushed_at": "2026-12-25T06:32:30Z",
+    "growth": 5
   },
   {
     "full_name": "CopilotKit/CopilotKit",
     "html_url": "https://github.com/CopilotKit/CopilotKit",
     "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
-    "stars": 39395,
-    "forks": 4927,
+    "stars": 39402,
+    "forks": 4929,
     "language": "TypeScript",
     "topics": [
       "agent",
@@ -470,14 +503,14 @@
     ],
     "created_at": "2023-06-19T04:08:31Z",
     "pushed_at": "2026-12-23T19:28:06Z",
-    "growth": 8
+    "growth": 7
   },
   {
     "full_name": "agentscope-ai/QwenPaw",
     "html_url": "https://github.com/agentscope-ai/QwenPaw",
     "description": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
-    "stars": 38706,
-    "forks": 3382,
+    "stars": 38733,
+    "forks": 3386,
     "language": "Python",
     "topics": [
       "agent",
@@ -498,15 +531,15 @@
       "webui"
     ],
     "created_at": "2026-02-24T03:42:56Z",
-    "pushed_at": "2026-12-24T07:58:40Z",
-    "growth": 29
+    "pushed_at": "2026-12-25T05:00:59Z",
+    "growth": 27
   },
   {
     "full_name": "trycua/cua",
     "html_url": "https://github.com/trycua/cua",
     "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
-    "stars": 36959,
-    "forks": 2808,
+    "stars": 37059,
+    "forks": 2819,
     "language": "Rust",
     "topics": [
       "agent",
@@ -529,15 +562,15 @@
       "windows-sandbox"
     ],
     "created_at": "2025-01-31T15:02:49Z",
-    "pushed_at": "2026-12-24T08:01:30Z",
-    "growth": 92
+    "pushed_at": "2026-12-25T08:22:18Z",
+    "growth": 100
   },
   {
     "full_name": "esengine/DeepSeek-Reasonix",
     "html_url": "https://github.com/esengine/DeepSeek-Reasonix",
     "description": "A reliable coding agent for complex software engineering tasks.",
-    "stars": 35872,
-    "forks": 2646,
+    "stars": 35868,
+    "forks": 2643,
     "language": "Go",
     "topics": [
       "agent",
@@ -561,14 +594,14 @@
     ],
     "created_at": "2026-04-21T08:27:02Z",
     "pushed_at": "2026-11-12T08:30:31Z",
-    "growth": -16
+    "growth": -4
   },
   {
     "full_name": "iOfficeAI/AionUi",
     "html_url": "https://github.com/iOfficeAI/AionUi",
     "description": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent \\| Customize your assistants \\| Team them up｜Star if you like it!",
-    "stars": 34999,
-    "forks": 3678,
+    "stars": 35024,
+    "forks": 3680,
     "language": "TypeScript",
     "topics": [
       "acp",
@@ -594,14 +627,14 @@
     ],
     "created_at": "2025-08-07T10:29:51Z",
     "pushed_at": "2026-11-05T05:31:20Z",
-    "growth": 14
+    "growth": 25
   },
   {
     "full_name": "Twigpine/openclaude",
     "html_url": "https://github.com/Twigpine/openclaude",
     "description": "Open terminal for any LLM",
-    "stars": 34881,
-    "forks": 9134,
+    "stars": 34883,
+    "forks": 9131,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -611,15 +644,15 @@
       "coding"
     ],
     "created_at": "2026-04-01T03:15:49Z",
-    "pushed_at": "2026-12-24T02:05:21Z",
-    "growth": -2
+    "pushed_at": "2026-12-24T23:34:12Z",
+    "growth": 2
   },
   {
     "full_name": "jackwener/OpenCLI",
     "html_url": "https://github.com/jackwener/OpenCLI",
     "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-    "stars": 33763,
-    "forks": 3288,
+    "stars": 33801,
+    "forks": 3292,
     "language": "JavaScript",
     "topics": [
       "agent-browser",
@@ -641,13 +674,13 @@
     ],
     "created_at": "2026-03-14T22:10:23Z",
     "pushed_at": "2026-12-23T12:17:29Z",
-    "growth": 29
+    "growth": 38
   },
   {
     "full_name": "feder-cr/Jobs_Applier_AI_Agent",
     "html_url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
     "description": "AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.",
-    "stars": 32944,
+    "stars": 32951,
     "forks": 4808,
     "language": "Python",
     "topics": [
@@ -674,14 +707,14 @@
     ],
     "created_at": "2024-08-04T12:15:06Z",
     "pushed_at": "2026-12-22T12:12:10Z",
-    "growth": 10
+    "growth": 7
   },
   {
     "full_name": "googleworkspace/cli",
     "html_url": "https://github.com/googleworkspace/cli",
     "description": "Community CLI for Google Workspace APIs.",
-    "stars": 32904,
-    "forks": 2061,
+    "stars": 32931,
+    "forks": 2065,
     "language": "Rust",
     "topics": [
       "agent-skills",
@@ -703,13 +736,13 @@
     ],
     "created_at": "2026-03-02T19:46:06Z",
     "pushed_at": "2026-12-15T16:08:39Z",
-    "growth": 11
+    "growth": 27
   },
   {
     "full_name": "op7418/guizang-ppt-skill",
     "html_url": "https://github.com/op7418/guizang-ppt-skill",
     "description": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.",
-    "stars": 31694,
+    "stars": 31727,
     "forks": 2154,
     "language": "HTML",
     "topics": [
@@ -727,14 +760,14 @@
     ],
     "created_at": "2026-04-23T13:23:07Z",
     "pushed_at": "2026-10-30T12:45:28Z",
-    "growth": 39
+    "growth": 33
   },
   {
     "full_name": "TencentCloud/TencentDB-Agent-Memory",
     "html_url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
     "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
-    "stars": 31645,
-    "forks": 3121,
+    "stars": 31664,
+    "forks": 3124,
     "language": "TypeScript",
     "topics": [
       "agent",
@@ -748,15 +781,15 @@
       "vector-search"
     ],
     "created_at": "2026-04-07T06:34:26Z",
-    "pushed_at": "2026-12-24T02:09:54Z",
-    "growth": 14
+    "pushed_at": "2026-12-25T02:10:38Z",
+    "growth": 19
   },
   {
     "full_name": "QwenLM/qwen-code",
     "html_url": "https://github.com/QwenLM/qwen-code",
     "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-    "stars": 31549,
-    "forks": 3657,
+    "stars": 31571,
+    "forks": 3661,
     "language": "TypeScript",
     "topics": [
       "agentic",
@@ -773,15 +806,15 @@
       "typescript"
     ],
     "created_at": "2025-06-26T01:37:46Z",
-    "pushed_at": "2026-12-24T08:06:41Z",
-    "growth": 12
+    "pushed_at": "2026-12-25T08:18:57Z",
+    "growth": 22
   },
   {
     "full_name": "citrolabs/ego-lite",
     "html_url": "https://github.com/citrolabs/ego-lite",
     "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
-    "stars": 29577,
-    "forks": 1677,
+    "stars": 29740,
+    "forks": 1687,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -796,32 +829,7 @@
       "skills-sh"
     ],
     "created_at": "2026-04-16T12:51:09Z",
-    "pushed_at": "2026-12-24T07:20:12Z",
-    "growth": 168
-  },
-  {
-    "full_name": "walkinglabs/learn-harness-engineering",
-    "html_url": "https://github.com/walkinglabs/learn-harness-engineering",
-    "description": "Harness engineering beginner tutorial, from 0 to 1",
-    "stars": 27503,
-    "forks": 3170,
-    "language": "TypeScript",
-    "topics": [
-      "agent",
-      "agentic",
-      "agentic-ai",
-      "ai",
-      "ai-agent",
-      "ai-agents",
-      "dsh",
-      "dsh-plugin",
-      "harness",
-      "harness-engineering",
-      "harness-framework",
-      "llm"
-    ],
-    "created_at": "2026-03-29T12:28:19Z",
-    "pushed_at": "2026-11-24T07:42:47Z",
-    "growth": 19
+    "pushed_at": "2026-12-25T07:18:45Z",
+    "growth": 163
   }
 ]
