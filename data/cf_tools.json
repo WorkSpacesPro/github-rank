@@ -3,8 +3,8 @@
     "full_name": "miantiao-me/Sink",
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-    "stars": 7357,
-    "forks": 5537,
+    "stars": 7359,
+    "forks": 5540,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -18,15 +18,15 @@
       "web-analytics"
     ],
     "created_at": "2024-05-05T13:53:54Z",
-    "pushed_at": "2026-12-25T04:28:46Z",
-    "growth": 5
+    "pushed_at": "2026-12-26T06:49:39Z",
+    "growth": 2
   },
   {
     "full_name": "benvinegar/counterscale",
     "html_url": "https://github.com/benvinegar/counterscale",
     "description": "Scalable web analytics you run yourself on Cloudflare",
-    "stars": 2233,
-    "forks": 154,
+    "stars": 2234,
+    "forks": 155,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -37,14 +37,14 @@
     ],
     "created_at": "2023-12-22T01:25:05Z",
     "pushed_at": "2026-12-16T19:05:13Z",
-    "growth": 3
+    "growth": 1
   },
   {
     "full_name": "A7s-AI/a7s-builder",
     "html_url": "https://github.com/A7s-AI/a7s-builder",
     "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
-    "stars": 875,
-    "forks": 385,
+    "stars": 884,
+    "forks": 390,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -60,14 +60,14 @@
     ],
     "created_at": "2026-12-14T15:33:41Z",
     "pushed_at": "2026-12-24T13:35:35Z",
-    "growth": 21
+    "growth": 9
   },
   {
     "full_name": "RavelloH/InsightFlare",
     "html_url": "https://github.com/RavelloH/InsightFlare",
     "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
     "stars": 799,
-    "forks": 34,
+    "forks": 35,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -84,8 +84,8 @@
       "web-analytics"
     ],
     "created_at": "2026-02-28T17:21:17Z",
-    "pushed_at": "2026-12-25T08:24:10Z",
-    "growth": 1
+    "pushed_at": "2026-12-26T07:02:48Z",
+    "growth": 0
   },
   {
     "full_name": "TangSY/edge-next-starter",
@@ -104,7 +104,7 @@
     "html_url": "https://github.com/shivamanupadi/traks",
     "description": "Self-hosted, privacy-friendly web analytics that deploys into your own Cloudflare account in two minutes. Free forever, MIT.",
     "stars": 356,
-    "forks": 29,
+    "forks": 30,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -153,13 +153,13 @@
     "full_name": "qiayue/pvuv.ai",
     "html_url": "https://github.com/qiayue/pvuv.ai",
     "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
-    "stars": 183,
-    "forks": 92,
+    "stars": 186,
+    "forks": 94,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2026-07-07T09:45:28Z",
     "pushed_at": "2026-12-11T14:39:10Z",
-    "growth": 2
+    "growth": 3
   },
   {
     "full_name": "jorgelbg/dashflare",
@@ -243,7 +243,7 @@
     "full_name": "ayushcmd/air-atlas",
     "html_url": "https://github.com/ayushcmd/air-atlas",
     "description": "Global climate intelligence platform for real-time air quality, weather monitoring, environmental analytics, and interactive 3D visualization. Copy",
-    "stars": 85,
+    "stars": 87,
     "forks": 0,
     "language": "TypeScript",
     "topics": [
@@ -259,7 +259,7 @@
     ],
     "created_at": "2026-11-04T04:07:10Z",
     "pushed_at": "2026-11-05T13:13:58Z",
-    "growth": 1
+    "growth": 2
   },
   {
     "full_name": "hayaran/Edgemetry",

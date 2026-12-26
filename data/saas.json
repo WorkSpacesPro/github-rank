@@ -3,8 +3,8 @@
     "full_name": "kriasoft/react-starter-kit",
     "html_url": "https://github.com/kriasoft/react-starter-kit",
     "description": "Full-stack React starter kit for multi-tenant SaaS. TypeScript, Bun, tRPC, PostgreSQL, Stripe, and Cloudflare Workers. Run AI coding agents in parallel with a separate database and ports per Git worktree.",
-    "stars": 23750,
-    "forks": 4187,
+    "stars": 23749,
+    "forks": 4186,
     "language": "TypeScript",
     "topics": [
       "better-auth",
@@ -29,15 +29,15 @@
       "vite"
     ],
     "created_at": "2014-04-16T13:08:18Z",
-    "pushed_at": "2026-12-25T08:19:51Z",
-    "growth": -2
+    "pushed_at": "2026-12-26T00:19:40Z",
+    "growth": -1
   },
   {
     "full_name": "wasp-lang/open-saas",
     "html_url": "https://github.com/wasp-lang/open-saas",
     "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
-    "stars": 16647,
-    "forks": 1999,
+    "stars": 16648,
+    "forks": 2001,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -63,7 +63,7 @@
     ],
     "created_at": "2023-12-01T13:54:36Z",
     "pushed_at": "2026-12-23T16:04:24Z",
-    "growth": 3
+    "growth": 1
   },
   {
     "full_name": "ixartz/SaaS-Boilerplate",
@@ -96,7 +96,7 @@
     ],
     "created_at": "2024-03-29T19:25:52Z",
     "pushed_at": "2026-12-01T14:10:16Z",
-    "growth": 6
+    "growth": 0
   },
   {
     "full_name": "thedevdojo/wave",
@@ -186,8 +186,8 @@
     "full_name": "nextify-limited/saasfly",
     "html_url": "https://github.com/nextify-limited/saasfly",
     "description": "Your Next SaaS Template or Boilerplate ! A magic trip start with `bun create saasfly` . The more stars, the more surprises",
-    "stars": 2973,
-    "forks": 434,
+    "stars": 2974,
+    "forks": 435,
     "language": "TypeScript",
     "topics": [
       "bun",
@@ -212,7 +212,7 @@
     ],
     "created_at": "2024-02-06T04:56:17Z",
     "pushed_at": "2025-08-04T15:02:01Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "scosman/CMSaasStarter",
@@ -251,7 +251,7 @@
     "html_url": "https://github.com/EinGuterWaran/awesome-opensource-boilerplates",
     "description": "A curated list of production-ready and free SaaS boilerplates and starter templates. Build your next software-as-a-service project with battle-tested open source foundations.",
     "stars": 2030,
-    "forks": 168,
+    "forks": 169,
     "language": "-",
     "topics": [
       "awesome",
