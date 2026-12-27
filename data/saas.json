@@ -29,15 +29,15 @@
       "vite"
     ],
     "created_at": "2014-04-16T13:08:18Z",
-    "pushed_at": "2026-12-26T00:19:40Z",
-    "growth": -1
+    "pushed_at": "2026-12-27T02:39:29Z",
+    "growth": 0
   },
   {
     "full_name": "wasp-lang/open-saas",
     "html_url": "https://github.com/wasp-lang/open-saas",
     "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
-    "stars": 16648,
-    "forks": 2001,
+    "stars": 16655,
+    "forks": 2003,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -62,15 +62,15 @@
       "typescript"
     ],
     "created_at": "2023-12-01T13:54:36Z",
-    "pushed_at": "2026-12-23T16:04:24Z",
-    "growth": 1
+    "pushed_at": "2026-12-26T19:06:58Z",
+    "growth": 7
   },
   {
     "full_name": "ixartz/SaaS-Boilerplate",
     "html_url": "https://github.com/ixartz/SaaS-Boilerplate",
     "description": "🚀🎉📚 SaaS Boilerplate built with Next.js + Tailwind CSS + Shadcn UI + TypeScript. ⚡️ Full-stack React application with Auth, Multi-tenancy, Roles & Permissions, i18n, Landing Page, DB, Logging, Testing",
     "stars": 7518,
-    "forks": 1332,
+    "forks": 1334,
     "language": "TypeScript",
     "topics": [
       "authentication",
@@ -102,8 +102,8 @@
     "full_name": "thedevdojo/wave",
     "html_url": "https://github.com/thedevdojo/wave",
     "description": "Wave - The Software as a Service Starter Kit, designed to help you build the SAAS of your dreams 🚀 💰",
-    "stars": 6543,
-    "forks": 906,
+    "stars": 6544,
+    "forks": 905,
     "language": "PHP",
     "topics": [
       "devdojo",
@@ -119,7 +119,7 @@
     ],
     "created_at": "2021-03-25T03:34:48Z",
     "pushed_at": "2026-12-21T01:45:46Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "boxyhq/saas-starter-kit",
@@ -186,7 +186,7 @@
     "full_name": "nextify-limited/saasfly",
     "html_url": "https://github.com/nextify-limited/saasfly",
     "description": "Your Next SaaS Template or Boilerplate ! A magic trip start with `bun create saasfly` . The more stars, the more surprises",
-    "stars": 2974,
+    "stars": 2975,
     "forks": 435,
     "language": "TypeScript",
     "topics": [
@@ -218,7 +218,7 @@
     "full_name": "scosman/CMSaasStarter",
     "html_url": "https://github.com/scosman/CMSaasStarter",
     "description": "A modern SaaS template/boilerplate built with SvelteKit, Tailwind, and Supabase. Includes marketing page, blog, subscriptions, auth, user dashboard, user settings, pricing page, and more.",
-    "stars": 2374,
+    "stars": 2375,
     "forks": 467,
     "language": "Svelte",
     "topics": [
@@ -244,7 +244,7 @@
     ],
     "created_at": "2023-08-22T02:10:38Z",
     "pushed_at": "2026-03-21T20:53:07Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "EinGuterWaran/awesome-opensource-boilerplates",
