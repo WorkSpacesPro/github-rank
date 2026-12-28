@@ -3,8 +3,8 @@
     "full_name": "kriasoft/react-starter-kit",
     "html_url": "https://github.com/kriasoft/react-starter-kit",
     "description": "Full-stack React starter kit for multi-tenant SaaS. TypeScript, Bun, tRPC, PostgreSQL, Stripe, and Cloudflare Workers. Run AI coding agents in parallel with a separate database and ports per Git worktree.",
-    "stars": 23749,
-    "forks": 4186,
+    "stars": 23751,
+    "forks": 4191,
     "language": "TypeScript",
     "topics": [
       "better-auth",
@@ -29,15 +29,15 @@
       "vite"
     ],
     "created_at": "2014-04-16T13:08:18Z",
-    "pushed_at": "2026-12-27T02:39:29Z",
-    "growth": 0
+    "pushed_at": "2026-12-28T09:04:41Z",
+    "growth": 2
   },
   {
     "full_name": "wasp-lang/open-saas",
     "html_url": "https://github.com/wasp-lang/open-saas",
     "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
-    "stars": 16655,
-    "forks": 2003,
+    "stars": 16662,
+    "forks": 2005,
     "language": "TypeScript",
     "topics": [
       "ai",
@@ -102,7 +102,7 @@
     "full_name": "thedevdojo/wave",
     "html_url": "https://github.com/thedevdojo/wave",
     "description": "Wave - The Software as a Service Starter Kit, designed to help you build the SAAS of your dreams 🚀 💰",
-    "stars": 6544,
+    "stars": 6545,
     "forks": 905,
     "language": "PHP",
     "topics": [
@@ -118,15 +118,15 @@
       "wave"
     ],
     "created_at": "2021-03-25T03:34:48Z",
-    "pushed_at": "2026-12-21T01:45:46Z",
+    "pushed_at": "2026-12-28T01:45:21Z",
     "growth": 1
   },
   {
     "full_name": "boxyhq/saas-starter-kit",
     "html_url": "https://github.com/boxyhq/saas-starter-kit",
     "description": "🔥 Enterprise SaaS Starter Kit - Kickstart your enterprise app development with the Next.js SaaS boilerplate 🚀",
-    "stars": 4974,
-    "forks": 1248,
+    "stars": 4973,
+    "forks": 1247,
     "language": "TypeScript",
     "topics": [
       "boilerplate",
@@ -149,13 +149,13 @@
     ],
     "created_at": "2022-07-13T12:41:52Z",
     "pushed_at": "2026-07-20T08:15:05Z",
-    "growth": 0
+    "growth": -1
   },
   {
     "full_name": "async-labs/saas",
     "html_url": "https://github.com/async-labs/saas",
     "description": "Build your own SaaS business with SaaS boilerplate. Productive stack: React, Material-UI, Next, MobX, WebSockets, Express, Node, Mongoose, MongoDB. Written with TypeScript.",
-    "stars": 4535,
+    "stars": 4536,
     "forks": 748,
     "language": "TypeScript",
     "topics": [
@@ -180,7 +180,7 @@
     ],
     "created_at": "2018-04-06T03:39:25Z",
     "pushed_at": "2025-03-21T18:07:06Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "nextify-limited/saasfly",
@@ -212,7 +212,7 @@
     ],
     "created_at": "2024-02-06T04:56:17Z",
     "pushed_at": "2025-08-04T15:02:01Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "scosman/CMSaasStarter",
@@ -244,7 +244,7 @@
     ],
     "created_at": "2023-08-22T02:10:38Z",
     "pushed_at": "2026-03-21T20:53:07Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "EinGuterWaran/awesome-opensource-boilerplates",

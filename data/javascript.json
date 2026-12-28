@@ -3,8 +3,8 @@
     "full_name": "affaan-m/ECC",
     "html_url": "https://github.com/affaan-m/ECC",
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-    "stars": 329928,
-    "forks": 48076,
+    "stars": 330646,
+    "forks": 48146,
     "language": "JavaScript",
     "topics": [
       "ai-agents",
@@ -17,15 +17,15 @@
       "productivity"
     ],
     "created_at": "2026-01-18T00:51:51Z",
-    "pushed_at": "2026-12-23T12:51:01Z",
-    "growth": 769
+    "pushed_at": "2026-12-28T08:36:41Z",
+    "growth": 718
   },
   {
     "full_name": "react/react",
     "html_url": "https://github.com/react/react",
     "description": "The library for web and native user interfaces.",
-    "stars": 251663,
-    "forks": 51929,
+    "stars": 251678,
+    "forks": 51928,
     "language": "JavaScript",
     "topics": [
       "declarative",
@@ -37,14 +37,14 @@
     ],
     "created_at": "2013-05-24T16:15:54Z",
     "pushed_at": "2026-12-25T19:30:18Z",
-    "growth": 46
+    "growth": 15
   },
   {
     "full_name": "DietrichGebert/ponytail",
     "html_url": "https://github.com/DietrichGebert/ponytail",
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "stars": 220201,
-    "forks": 13069,
+    "stars": 220768,
+    "forks": 13136,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -60,14 +60,14 @@
     ],
     "created_at": "2026-06-12T00:52:37Z",
     "pushed_at": "2026-12-14T17:44:57Z",
-    "growth": 372
+    "growth": 567
   },
   {
     "full_name": "trekhleb/javascript-algorithms",
     "html_url": "https://github.com/trekhleb/javascript-algorithms",
     "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-    "stars": 196800,
-    "forks": 30938,
+    "stars": 196806,
+    "forks": 30935,
     "language": "JavaScript",
     "topics": [
       "algorithm",
@@ -81,14 +81,14 @@
     ],
     "created_at": "2018-03-24T07:47:04Z",
     "pushed_at": "2026-07-26T02:43:08Z",
-    "growth": 3
+    "growth": 6
   },
   {
     "full_name": "CyC2018/CS-Notes",
     "html_url": "https://github.com/CyC2018/CS-Notes",
     "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
-    "stars": 186750,
-    "forks": 50473,
+    "stars": 186747,
+    "forks": 50471,
     "language": "JavaScript",
     "topics": [
       "algorithm",
@@ -102,14 +102,14 @@
     ],
     "created_at": "2018-02-13T14:56:24Z",
     "pushed_at": "2026-11-27T19:44:25Z",
-    "growth": 0
+    "growth": -3
   },
   {
     "full_name": "twbs/bootstrap",
     "html_url": "https://github.com/twbs/bootstrap",
     "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-    "stars": 175689,
-    "forks": 78572,
+    "stars": 175690,
+    "forks": 78569,
     "language": "JavaScript",
     "topics": [
       "bootstrap",
@@ -121,15 +121,15 @@
       "scss"
     ],
     "created_at": "2011-07-29T21:19:00Z",
-    "pushed_at": "2026-12-24T08:30:28Z",
-    "growth": 13
+    "pushed_at": "2026-12-28T04:18:16Z",
+    "growth": 1
   },
   {
     "full_name": "Snailclimb/JavaGuide",
     "html_url": "https://github.com/Snailclimb/JavaGuide",
     "description": "从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。",
-    "stars": 159992,
-    "forks": 46034,
+    "stars": 160003,
+    "forks": 46029,
     "language": "JavaScript",
     "topics": [
       "agent",
@@ -147,14 +147,14 @@
       "system-design"
     ],
     "created_at": "2018-05-07T13:27:00Z",
-    "pushed_at": "2026-12-26T11:04:00Z",
-    "growth": -4
+    "pushed_at": "2026-12-28T03:09:06Z",
+    "growth": 11
   },
   {
     "full_name": "airbnb/javascript",
     "html_url": "https://github.com/airbnb/javascript",
     "description": "JavaScript Style Guide",
-    "stars": 148035,
+    "stars": 148031,
     "forks": 26434,
     "language": "JavaScript",
     "topics": [
@@ -175,14 +175,14 @@
     ],
     "created_at": "2012-11-01T23:13:50Z",
     "pushed_at": "2026-04-16T19:24:09Z",
-    "growth": 6
+    "growth": -4
   },
   {
     "full_name": "vercel/next.js",
     "html_url": "https://github.com/vercel/next.js",
     "description": "The React Framework",
-    "stars": 144107,
-    "forks": 32176,
+    "stars": 144137,
+    "forks": 32187,
     "language": "JavaScript",
     "topics": [
       "blog",
@@ -201,15 +201,15 @@
       "vercel"
     ],
     "created_at": "2016-10-05T23:32:51Z",
-    "pushed_at": "2026-12-27T01:04:24Z",
-    "growth": 46
+    "pushed_at": "2026-12-28T09:03:54Z",
+    "growth": 30
   },
   {
     "full_name": "Leonxlnx/taste-skill",
     "html_url": "https://github.com/Leonxlnx/taste-skill",
     "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-    "stars": 133986,
-    "forks": 9113,
+    "stars": 134377,
+    "forks": 9139,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -225,15 +225,15 @@
       "web-design"
     ],
     "created_at": "2026-02-19T21:44:05Z",
-    "pushed_at": "2026-12-27T07:52:15Z",
-    "growth": 305
+    "pushed_at": "2026-12-28T07:33:57Z",
+    "growth": 391
   },
   {
     "full_name": "Chalarangelo/30-seconds-of-code",
     "html_url": "https://github.com/Chalarangelo/30-seconds-of-code",
     "description": "Coding articles to level up your development skills",
-    "stars": 129875,
-    "forks": 12506,
+    "stars": 129892,
+    "forks": 12503,
     "language": "JavaScript",
     "topics": [
       "astro",
@@ -252,14 +252,14 @@
     ],
     "created_at": "2017-11-29T17:35:03Z",
     "pushed_at": "2026-12-23T20:32:13Z",
-    "growth": 8
+    "growth": 17
   },
   {
     "full_name": "addyosmani/agent-skills",
     "html_url": "https://github.com/addyosmani/agent-skills",
     "description": "Production-grade engineering skills for AI coding agents.",
-    "stars": 126918,
-    "forks": 13200,
+    "stars": 127078,
+    "forks": 13226,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -271,14 +271,14 @@
     ],
     "created_at": "2026-02-15T20:20:26Z",
     "pushed_at": "2026-12-23T22:32:00Z",
-    "growth": 132
+    "growth": 160
   },
   {
     "full_name": "mrdoob/three.js",
     "html_url": "https://github.com/mrdoob/three.js",
     "description": "JavaScript 3D Library.",
-    "stars": 122876,
-    "forks": 37547,
+    "stars": 123132,
+    "forks": 37573,
     "language": "JavaScript",
     "topics": [
       "3d",
@@ -295,15 +295,15 @@
       "webxr"
     ],
     "created_at": "2010-03-23T18:58:01Z",
-    "pushed_at": "2026-12-26T17:45:29Z",
-    "growth": 155
+    "pushed_at": "2026-12-28T08:37:49Z",
+    "growth": 256
   },
   {
     "full_name": "nodejs/node",
     "html_url": "https://github.com/nodejs/node",
     "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-    "stars": 122708,
-    "forks": 37571,
+    "stars": 122759,
+    "forks": 37575,
     "language": "JavaScript",
     "topics": [
       "javascript",
@@ -317,15 +317,15 @@
       "windows"
     ],
     "created_at": "2014-11-26T19:57:11Z",
-    "pushed_at": "2026-12-27T00:39:17Z",
-    "growth": 59
+    "pushed_at": "2026-12-28T01:22:01Z",
+    "growth": 51
   },
   {
     "full_name": "tt-a1i/archify",
     "html_url": "https://github.com/tt-a1i/archify",
     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "stars": 114472,
-    "forks": 7877,
+    "stars": 114806,
+    "forks": 7903,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -350,15 +350,15 @@
       "visualization"
     ],
     "created_at": "2026-04-15T05:27:37Z",
-    "pushed_at": "2026-12-27T07:55:43Z",
-    "growth": 295
+    "pushed_at": "2026-12-28T05:21:03Z",
+    "growth": 334
   },
   {
     "full_name": "axios/axios",
     "html_url": "https://github.com/axios/axios",
     "description": "Promise based HTTP client for the browser and node.js",
-    "stars": 109617,
-    "forks": 12150,
+    "stars": 109619,
+    "forks": 12156,
     "language": "JavaScript",
     "topics": [
       "hacktoberfest",
@@ -368,15 +368,15 @@
       "promise"
     ],
     "created_at": "2014-08-18T22:30:27Z",
-    "pushed_at": "2026-12-26T13:01:44Z",
-    "growth": 31
+    "pushed_at": "2026-12-28T05:22:03Z",
+    "growth": 2
   },
   {
     "full_name": "react/create-react-app",
     "html_url": "https://github.com/react/create-react-app",
     "description": "Set up a modern web app by running one command.",
     "stars": 103172,
-    "forks": 26746,
+    "forks": 26745,
     "language": "JavaScript",
     "topics": [
       "build-tools",
@@ -385,14 +385,14 @@
     ],
     "created_at": "2016-07-17T14:55:11Z",
     "pushed_at": "2025-02-15T01:32:11Z",
-    "growth": -5
+    "growth": 0
   },
   {
     "full_name": "Ebony-Vinyl/dsh-our-free-model",
     "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-    "stars": 102259,
-    "forks": 3007,
+    "stars": 102552,
+    "forks": 3015,
     "language": "JavaScript",
     "topics": [
       "ai-agents",
@@ -417,15 +417,15 @@
       "windows-desktop"
     ],
     "created_at": "2026-09-24T16:17:19Z",
-    "pushed_at": "2026-12-27T07:40:04Z",
-    "growth": 299
+    "pushed_at": "2026-12-28T08:28:48Z",
+    "growth": 293
   },
   {
     "full_name": "mui/material-ui",
     "html_url": "https://github.com/mui/material-ui",
     "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
-    "stars": 99592,
-    "forks": 32458,
+    "stars": 99602,
+    "forks": 32463,
     "language": "JavaScript",
     "topics": [
       "design-system",
@@ -435,15 +435,15 @@
       "react-components"
     ],
     "created_at": "2014-08-18T19:11:54Z",
-    "pushed_at": "2026-12-27T06:18:37Z",
-    "growth": 12
+    "pushed_at": "2026-12-28T07:34:59Z",
+    "growth": 10
   },
   {
     "full_name": "microsoft/Web-Dev-For-Beginners",
     "html_url": "https://github.com/microsoft/Web-Dev-For-Beginners",
     "description": "24 Lessons, 12 Weeks, Get Started as a Web Developer",
-    "stars": 97365,
-    "forks": 16286,
+    "stars": 97370,
+    "forks": 16287,
     "language": "JavaScript",
     "topics": [
       "css",
@@ -457,14 +457,14 @@
     ],
     "created_at": "2020-11-10T02:44:00Z",
     "pushed_at": "2026-12-23T11:09:53Z",
-    "growth": 3
+    "growth": 5
   },
   {
     "full_name": "louislam/uptime-kuma",
     "html_url": "https://github.com/louislam/uptime-kuma",
     "description": "A fancy self-hosted monitoring tool",
-    "stars": 95962,
-    "forks": 9000,
+    "stars": 96005,
+    "forks": 9008,
     "language": "JavaScript",
     "topics": [
       "docker",
@@ -481,14 +481,14 @@
       "websocket"
     ],
     "created_at": "2021-07-03T01:02:42Z",
-    "pushed_at": "2026-12-27T00:04:56Z",
-    "growth": 30
+    "pushed_at": "2026-12-28T00:04:33Z",
+    "growth": 43
   },
   {
     "full_name": "ryanmcdermott/clean-code-javascript",
     "html_url": "https://github.com/ryanmcdermott/clean-code-javascript",
     "description": "Clean Code concepts adapted for JavaScript",
-    "stars": 94644,
+    "stars": 94645,
     "forks": 12379,
     "language": "JavaScript",
     "topics": [
@@ -502,14 +502,14 @@
     ],
     "created_at": "2016-11-25T22:25:41Z",
     "pushed_at": "2024-07-29T07:24:37Z",
-    "growth": -8
+    "growth": 1
   },
   {
     "full_name": "career-ops-hq/career-ops",
     "html_url": "https://github.com/career-ops-hq/career-ops",
     "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-    "stars": 90885,
-    "forks": 16411,
+    "stars": 91194,
+    "forks": 16432,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -534,15 +534,27 @@
       "resume"
     ],
     "created_at": "2026-04-04T18:21:18Z",
-    "pushed_at": "2026-12-27T06:07:49Z",
-    "growth": 188
+    "pushed_at": "2026-12-28T09:02:25Z",
+    "growth": 309
+  },
+  {
+    "full_name": "cloudflare/security-audit-skill",
+    "html_url": "https://github.com/cloudflare/security-audit-skill",
+    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "stars": 90669,
+    "forks": 6260,
+    "language": "JavaScript",
+    "topics": [],
+    "created_at": "2026-06-18T14:08:44Z",
+    "pushed_at": "2026-12-17T12:50:39Z",
+    "growth": 221
   },
   {
     "full_name": "sveltejs/svelte",
     "html_url": "https://github.com/sveltejs/svelte",
     "description": "web development for the rest of us",
-    "stars": 90458,
-    "forks": 5463,
+    "stars": 90492,
+    "forks": 5467,
     "language": "JavaScript",
     "topics": [
       "compiler",
@@ -550,27 +562,15 @@
       "ui"
     ],
     "created_at": "2016-11-20T18:13:05Z",
-    "pushed_at": "2026-12-27T01:04:07Z",
-    "growth": 54
-  },
-  {
-    "full_name": "cloudflare/security-audit-skill",
-    "html_url": "https://github.com/cloudflare/security-audit-skill",
-    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-    "stars": 90448,
-    "forks": 6231,
-    "language": "JavaScript",
-    "topics": [],
-    "created_at": "2026-06-18T14:08:44Z",
-    "pushed_at": "2026-12-17T12:50:39Z",
-    "growth": 154
+    "pushed_at": "2026-12-27T21:11:00Z",
+    "growth": 34
   },
   {
     "full_name": "anuraghazra/github-readme-stats",
     "html_url": "https://github.com/anuraghazra/github-readme-stats",
     "description": ":zap: Dynamically generated stats for your github readmes",
-    "stars": 79843,
-    "forks": 38323,
+    "stars": 79844,
+    "forks": 38329,
     "language": "JavaScript",
     "topics": [
       "dynamic",
@@ -581,14 +581,14 @@
     ],
     "created_at": "2020-07-09T10:34:22Z",
     "pushed_at": "2026-12-11T22:12:29Z",
-    "growth": 2
+    "growth": 1
   },
   {
     "full_name": "FortAwesome/Font-Awesome",
     "html_url": "https://github.com/FortAwesome/Font-Awesome",
     "description": "The iconic SVG, font, and CSS toolkit",
-    "stars": 77104,
-    "forks": 12108,
+    "stars": 77105,
+    "forks": 12109,
     "language": "JavaScript",
     "topics": [
       "css",
@@ -607,8 +607,8 @@
     "full_name": "juliangarnier/anime",
     "html_url": "https://github.com/juliangarnier/anime",
     "description": "JavaScript animation engine",
-    "stars": 76555,
-    "forks": 5226,
+    "stars": 76627,
+    "forks": 5231,
     "language": "JavaScript",
     "topics": [
       "animation",
@@ -621,14 +621,14 @@
     ],
     "created_at": "2016-03-13T21:37:45Z",
     "pushed_at": "2026-12-16T11:14:29Z",
-    "growth": 43
+    "growth": 72
   },
   {
     "full_name": "typicode/json-server",
     "html_url": "https://github.com/typicode/json-server",
     "description": "Get a full fake REST API with zero coding in less than 30 seconds (seriously)",
-    "stars": 75745,
-    "forks": 7243,
+    "stars": 75748,
+    "forks": 7246,
     "language": "JavaScript",
     "topics": [
       "api",
@@ -641,14 +641,14 @@
     ],
     "created_at": "2013-11-27T13:21:13Z",
     "pushed_at": "2026-12-26T10:21:34Z",
-    "growth": -5
+    "growth": 3
   },
   {
     "full_name": "asgeirtj/system_prompts_leaks",
     "html_url": "https://github.com/asgeirtj/system_prompts_leaks",
     "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
-    "stars": 75400,
-    "forks": 12231,
+    "stars": 75487,
+    "forks": 12237,
     "language": "JavaScript",
     "topics": [
       "ai",
@@ -674,6 +674,6 @@
     ],
     "created_at": "2025-05-03T02:43:56Z",
     "pushed_at": "2026-12-27T07:16:09Z",
-    "growth": 70
+    "growth": 87
   }
 ]

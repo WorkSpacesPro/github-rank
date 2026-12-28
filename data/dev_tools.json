@@ -3,8 +3,8 @@
     "full_name": "HKUDS/DeepTutor",
     "html_url": "https://github.com/HKUDS/DeepTutor",
     "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
-    "stars": 69373,
-    "forks": 8422,
+    "stars": 69575,
+    "forks": 8443,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -18,8 +18,8 @@
       "rag"
     ],
     "created_at": "2025-12-28T15:35:54Z",
-    "pushed_at": "2026-12-26T12:26:48Z",
-    "growth": 127
+    "pushed_at": "2026-12-28T03:31:53Z",
+    "growth": 202
   },
   {
     "full_name": "darknessomi/musicbox",
@@ -37,14 +37,14 @@
     ],
     "created_at": "2014-08-05T03:28:24Z",
     "pushed_at": "2026-12-09T08:37:01Z",
-    "growth": -2
+    "growth": 0
   },
   {
     "full_name": "voidcosmos/npkill",
     "html_url": "https://github.com/voidcosmos/npkill",
     "description": "Easily find and remove old and heavy node_modules 📦, artifacts, caches and dev leftovers 🧹",
     "stars": 9859,
-    "forks": 278,
+    "forks": 279,
     "language": "TypeScript",
     "topics": [
       "build-artifacts",
@@ -64,14 +64,14 @@
     ],
     "created_at": "2019-06-30T12:26:26Z",
     "pushed_at": "2026-12-05T18:22:28Z",
-    "growth": 5
+    "growth": 0
   },
   {
     "full_name": "FlorianBruniaux/claude-code-ultimate-guide",
     "html_url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
     "description": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
-    "stars": 7788,
-    "forks": 974,
+    "stars": 7792,
+    "forks": 976,
     "language": "Python",
     "topics": [
       "agentic-coding",
@@ -96,15 +96,15 @@
       "vibe-coding"
     ],
     "created_at": "2026-01-09T13:42:10Z",
-    "pushed_at": "2026-12-25T10:46:47Z",
-    "growth": 6
+    "pushed_at": "2026-12-27T17:37:28Z",
+    "growth": 4
   },
   {
     "full_name": "open-free-llm-api/awesome-freellm-apis",
     "html_url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
-    "description": "296+ free LLM APIs & free API keys from 21 providers — synced daily, probed every 3 days, manually reviewed. Real rate limits, credit-card status & OpenAI-compatible endpoints for Gemini, NVIDIA NIM, Groq, OpenRouter. One-click setup for Claude Code, Cursor, Codex & OpenCode.",
-    "stars": 7068,
-    "forks": 1123,
+    "description": "250+ free LLM APIs & free API keys from 21 providers — synced daily, probed every 3 days, manually reviewed. Real rate limits, credit-card status & OpenAI-compatible endpoints for Gemini, NVIDIA NIM, Groq, OpenRouter. One-click setup for Claude Code, Cursor, Codex & OpenCode.",
+    "stars": 7092,
+    "forks": 1129,
     "language": "-",
     "topics": [
       "ai-api",
@@ -129,8 +129,8 @@
       "openrouter"
     ],
     "created_at": "2026-05-10T15:03:43Z",
-    "pushed_at": "2026-12-26T10:29:32Z",
-    "growth": 31
+    "pushed_at": "2026-12-27T10:37:59Z",
+    "growth": 24
   },
   {
     "full_name": "mixn/carbon-now-cli",
@@ -159,7 +159,7 @@
     "full_name": "unhappychoice/gitlogue",
     "html_url": "https://github.com/unhappychoice/gitlogue",
     "description": "A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animated story.",
-    "stars": 5323,
+    "stars": 5326,
     "forks": 127,
     "language": "Rust",
     "topics": [
@@ -185,7 +185,7 @@
       "visualization"
     ],
     "created_at": "2025-11-08T21:22:33Z",
-    "pushed_at": "2026-12-24T02:22:45Z",
+    "pushed_at": "2026-12-28T08:57:53Z",
     "growth": 3
   }
 ]
