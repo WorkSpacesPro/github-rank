@@ -3,8 +3,8 @@
     "full_name": "miantiao-me/Sink",
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-    "stars": 7364,
-    "forks": 5553,
+    "stars": 7365,
+    "forks": 5548,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -18,15 +18,15 @@
       "web-analytics"
     ],
     "created_at": "2024-05-05T13:53:54Z",
-    "pushed_at": "2026-12-29T04:50:51Z",
+    "pushed_at": "2026-12-29T12:23:37Z",
     "growth": 1
   },
   {
     "full_name": "benvinegar/counterscale",
     "html_url": "https://github.com/benvinegar/counterscale",
     "description": "Scalable web analytics you run yourself on Cloudflare",
-    "stars": 2237,
-    "forks": 156,
+    "stars": 2238,
+    "forks": 157,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -37,14 +37,14 @@
     ],
     "created_at": "2023-12-22T01:25:05Z",
     "pushed_at": "2026-12-16T19:05:13Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "A7s-AI/a7s-builder",
     "html_url": "https://github.com/A7s-AI/a7s-builder",
     "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
-    "stars": 913,
-    "forks": 403,
+    "stars": 925,
+    "forks": 406,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -60,13 +60,13 @@
     ],
     "created_at": "2026-12-14T15:33:41Z",
     "pushed_at": "2026-12-24T13:35:35Z",
-    "growth": 7
+    "growth": 12
   },
   {
     "full_name": "RavelloH/InsightFlare",
     "html_url": "https://github.com/RavelloH/InsightFlare",
     "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
-    "stars": 801,
+    "stars": 802,
     "forks": 38,
     "language": "TypeScript",
     "topics": [
@@ -84,8 +84,8 @@
       "web-analytics"
     ],
     "created_at": "2026-02-28T17:21:17Z",
-    "pushed_at": "2026-12-29T08:37:07Z",
-    "growth": 2
+    "pushed_at": "2026-12-30T03:57:11Z",
+    "growth": 1
   },
   {
     "full_name": "TangSY/edge-next-starter",
@@ -153,13 +153,13 @@
     "full_name": "qiayue/pvuv.ai",
     "html_url": "https://github.com/qiayue/pvuv.ai",
     "description": "PVUV.ai : Privacy-friendly, self-hosted web analytics with built-in invalid-traffic detection and AdSense protection. Runs on Cloudflare Workers + D1.",
-    "stars": 188,
-    "forks": 96,
+    "stars": 189,
+    "forks": 97,
     "language": "TypeScript",
     "topics": [],
     "created_at": "2026-07-07T09:45:28Z",
     "pushed_at": "2026-12-11T14:39:10Z",
-    "growth": 2
+    "growth": 1
   },
   {
     "full_name": "jorgelbg/dashflare",
@@ -259,7 +259,7 @@
     ],
     "created_at": "2026-11-04T04:07:10Z",
     "pushed_at": "2026-11-05T13:13:58Z",
-    "growth": 2
+    "growth": 0
   },
   {
     "full_name": "hayaran/Edgemetry",
@@ -300,6 +300,39 @@
     "created_at": "2026-06-09T17:20:06Z",
     "pushed_at": "2026-06-24T07:03:32Z",
     "growth": 0
+  },
+  {
+    "full_name": "noobnooc/searchkeep",
+    "html_url": "https://github.com/noobnooc/searchkeep",
+    "description": "Your search data, kept. Self-hosted SEO, GEO and ASO analytics in your own Cloudflare account: Search Console, Bing, AI crawlers, plus App Store Connect and Google Play store funnels, search terms, ratings and reviews. Ask through MCP or use the built-in dashboard.",
+    "stars": 63,
+    "forks": 38,
+    "language": "TypeScript",
+    "topics": [
+      "ai-crawlers",
+      "ai-search",
+      "analytics",
+      "app-store-connect",
+      "app-store-optimization",
+      "aso",
+      "bing-webmaster-tools",
+      "cloudflare",
+      "cloudflare-access",
+      "cloudflare-d1",
+      "cloudflare-workers",
+      "generative-engine-optimization",
+      "geo",
+      "google-play-console",
+      "google-search-console",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "self-hosted",
+      "seo"
+    ],
+    "created_at": "2026-11-03T16:49:17Z",
+    "pushed_at": "2026-12-29T20:13:46Z",
+    "growth": null
   },
   {
     "full_name": "cloudflare/cloudflare-grafana-app",
