@@ -3,8 +3,8 @@
     "full_name": "miantiao-me/Sink",
     "html_url": "https://github.com/miantiao-me/Sink",
     "description": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-    "stars": 7365,
-    "forks": 5548,
+    "stars": 7368,
+    "forks": 5557,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -19,7 +19,7 @@
     ],
     "created_at": "2024-05-05T13:53:54Z",
     "pushed_at": "2026-12-29T12:23:37Z",
-    "growth": 1
+    "growth": 3
   },
   {
     "full_name": "benvinegar/counterscale",
@@ -37,14 +37,14 @@
     ],
     "created_at": "2023-12-22T01:25:05Z",
     "pushed_at": "2026-12-16T19:05:13Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "A7s-AI/a7s-builder",
     "html_url": "https://github.com/A7s-AI/a7s-builder",
     "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
-    "stars": 925,
-    "forks": 406,
+    "stars": 933,
+    "forks": 414,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -60,13 +60,13 @@
     ],
     "created_at": "2026-12-14T15:33:41Z",
     "pushed_at": "2026-12-24T13:35:35Z",
-    "growth": 12
+    "growth": 8
   },
   {
     "full_name": "RavelloH/InsightFlare",
     "html_url": "https://github.com/RavelloH/InsightFlare",
     "description": "A powerful, privacy-friendly open source web analytics tool that runs entirely on Cloudflare.",
-    "stars": 802,
+    "stars": 804,
     "forks": 38,
     "language": "TypeScript",
     "topics": [
@@ -84,8 +84,8 @@
       "web-analytics"
     ],
     "created_at": "2026-02-28T17:21:17Z",
-    "pushed_at": "2026-12-30T03:57:11Z",
-    "growth": 1
+    "pushed_at": "2026-12-31T08:42:27Z",
+    "growth": 2
   },
   {
     "full_name": "TangSY/edge-next-starter",
@@ -125,13 +125,13 @@
     "full_name": "uxiaohan/HanAnalytics",
     "html_url": "https://github.com/uxiaohan/HanAnalytics",
     "description": "一个简单的网络分析跟踪器和仪表板，在 Cloudflare Pages 上即可快速部署的网站分析仪表板,无成本稳定运行",
-    "stars": 280,
-    "forks": 170,
+    "stars": 281,
+    "forks": 171,
     "language": "Less",
     "topics": [],
     "created_at": "2024-09-22T08:12:50Z",
     "pushed_at": "2026-12-25T08:05:47Z",
-    "growth": 0
+    "growth": 1
   },
   {
     "full_name": "SukkaW/cloudflare-workers-async-google-analytics",
@@ -159,7 +159,7 @@
     "topics": [],
     "created_at": "2026-07-07T09:45:28Z",
     "pushed_at": "2026-12-11T14:39:10Z",
-    "growth": 1
+    "growth": 0
   },
   {
     "full_name": "jorgelbg/dashflare",
@@ -305,8 +305,8 @@
     "full_name": "noobnooc/searchkeep",
     "html_url": "https://github.com/noobnooc/searchkeep",
     "description": "Your search data, kept. Self-hosted SEO, GEO and ASO analytics in your own Cloudflare account: Search Console, Bing, AI crawlers, plus App Store Connect and Google Play store funnels, search terms, ratings and reviews. Ask through MCP or use the built-in dashboard.",
-    "stars": 63,
-    "forks": 38,
+    "stars": 64,
+    "forks": 40,
     "language": "TypeScript",
     "topics": [
       "ai-crawlers",
@@ -332,7 +332,7 @@
     ],
     "created_at": "2026-11-03T16:49:17Z",
     "pushed_at": "2026-12-29T20:13:46Z",
-    "growth": null
+    "growth": 1
   },
   {
     "full_name": "cloudflare/cloudflare-grafana-app",
