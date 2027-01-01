@@ -3,8 +3,8 @@
     "full_name": "HKUDS/DeepTutor",
     "html_url": "https://github.com/HKUDS/DeepTutor",
     "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
-    "stars": 70113,
-    "forks": 8512,
+    "stars": 70201,
+    "forks": 8527,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -18,14 +18,14 @@
       "rag"
     ],
     "created_at": "2025-12-28T15:35:54Z",
-    "pushed_at": "2026-12-31T07:45:29Z",
-    "growth": 157
+    "pushed_at": "2027-01-01T09:03:40Z",
+    "growth": 88
   },
   {
     "full_name": "darknessomi/musicbox",
     "html_url": "https://github.com/darknessomi/musicbox",
     "description": "网易云音乐命令行版本",
-    "stars": 9875,
+    "stars": 9876,
     "forks": 1558,
     "language": "Python",
     "topics": [
@@ -37,14 +37,14 @@
     ],
     "created_at": "2014-08-05T03:28:24Z",
     "pushed_at": "2026-12-09T08:37:01Z",
-    "growth": -1
+    "growth": 1
   },
   {
     "full_name": "voidcosmos/npkill",
     "html_url": "https://github.com/voidcosmos/npkill",
     "description": "Easily find and remove old and heavy node_modules 📦, artifacts, caches and dev leftovers 🧹",
-    "stars": 9867,
-    "forks": 280,
+    "stars": 9869,
+    "forks": 279,
     "language": "TypeScript",
     "topics": [
       "build-artifacts",
@@ -64,14 +64,14 @@
     ],
     "created_at": "2019-06-30T12:26:26Z",
     "pushed_at": "2026-12-05T18:22:28Z",
-    "growth": 1
+    "growth": 2
   },
   {
     "full_name": "FlorianBruniaux/claude-code-ultimate-guide",
     "html_url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
     "description": "The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.",
-    "stars": 7818,
-    "forks": 977,
+    "stars": 7823,
+    "forks": 978,
     "language": "Python",
     "topics": [
       "agentic-coding",
@@ -96,15 +96,15 @@
       "vibe-coding"
     ],
     "created_at": "2026-01-09T13:42:10Z",
-    "pushed_at": "2026-12-31T08:49:18Z",
-    "growth": 7
+    "pushed_at": "2026-12-31T10:19:15Z",
+    "growth": 5
   },
   {
     "full_name": "open-free-llm-api/awesome-freellm-apis",
     "html_url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
     "description": "250+ free LLM APIs & free API keys from 21 providers — synced daily, probed every 3 days, manually reviewed. Real rate limits, credit-card status & OpenAI-compatible endpoints for Gemini, NVIDIA NIM, Groq, OpenRouter. One-click setup for Claude Code, Cursor, Codex & OpenCode.",
-    "stars": 7152,
-    "forks": 1139,
+    "stars": 7172,
+    "forks": 1140,
     "language": "-",
     "topics": [
       "ai-api",
@@ -129,8 +129,8 @@
       "openrouter"
     ],
     "created_at": "2026-05-10T15:03:43Z",
-    "pushed_at": "2026-12-30T11:06:05Z",
-    "growth": 18
+    "pushed_at": "2026-12-31T11:26:08Z",
+    "growth": 20
   },
   {
     "full_name": "mixn/carbon-now-cli",
