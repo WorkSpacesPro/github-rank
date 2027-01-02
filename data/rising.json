@@ -3,8 +3,8 @@
     "full_name": "morluto/rea",
     "html_url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-    "stars": 518672,
-    "forks": 122454,
+    "stars": 519935,
+    "forks": 122608,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -30,26 +30,26 @@
     ],
     "created_at": "2026-04-14T00:51:32Z",
     "pushed_at": "2026-12-30T17:27:47Z",
-    "growth": 959
+    "growth": 1263
   },
   {
     "full_name": "mattpocock/skills",
     "html_url": "https://github.com/mattpocock/skills",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "stars": 363926,
-    "forks": 30784,
+    "stars": 365322,
+    "forks": 30879,
     "language": "Shell",
     "topics": [],
     "created_at": "2026-02-03T11:15:53Z",
     "pushed_at": "2026-12-28T16:13:44Z",
-    "growth": 1035
+    "growth": 1396
   },
   {
     "full_name": "affaan-m/ECC",
     "html_url": "https://github.com/affaan-m/ECC",
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-    "stars": 332836,
-    "forks": 48415,
+    "stars": 333318,
+    "forks": 48495,
     "language": "JavaScript",
     "topics": [
       "ai-agents",
@@ -62,15 +62,15 @@
       "productivity"
     ],
     "created_at": "2026-01-18T00:51:51Z",
-    "pushed_at": "2027-01-01T08:48:57Z",
-    "growth": 426
+    "pushed_at": "2027-01-02T08:26:35Z",
+    "growth": 482
   },
   {
     "full_name": "deepseek-ai/deepseek-harness",
     "html_url": "https://github.com/deepseek-ai/deepseek-harness",
     "description": "DeepSeek Harness: Everything is a Plugin.",
-    "stars": 303523,
-    "forks": 38261,
+    "stars": 303918,
+    "forks": 38312,
     "language": "TypeScript",
     "topics": [
       "ai-agents",
@@ -79,27 +79,27 @@
       "dsh-plugin"
     ],
     "created_at": "2026-08-13T11:56:32Z",
-    "pushed_at": "2026-12-29T13:05:22Z",
-    "growth": 347
+    "pushed_at": "2027-01-01T09:58:27Z",
+    "growth": 395
   },
   {
     "full_name": "multica-ai/andrej-karpathy-skills",
     "html_url": "https://github.com/multica-ai/andrej-karpathy-skills",
     "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-    "stars": 244367,
-    "forks": 24301,
+    "stars": 244616,
+    "forks": 24321,
     "language": "-",
     "topics": [],
     "created_at": "2026-01-27T03:53:13Z",
     "pushed_at": "2026-04-20T10:05:04Z",
-    "growth": 152
+    "growth": 249
   },
   {
     "full_name": "stablyai/orca",
     "html_url": "https://github.com/stablyai/orca",
     "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-    "stars": 228847,
-    "forks": 14990,
+    "stars": 230542,
+    "forks": 15116,
     "language": "TypeScript",
     "topics": [
       "ade",
@@ -124,15 +124,15 @@
       "yc-backed"
     ],
     "created_at": "2026-03-17T03:28:57Z",
-    "pushed_at": "2027-01-01T09:05:22Z",
-    "growth": 1644
+    "pushed_at": "2027-01-02T08:42:11Z",
+    "growth": 1694
   },
   {
     "full_name": "DietrichGebert/ponytail",
     "html_url": "https://github.com/DietrichGebert/ponytail",
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "stars": 223409,
-    "forks": 13353,
+    "stars": 224083,
+    "forks": 13413,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -148,26 +148,26 @@
     ],
     "created_at": "2026-06-12T00:52:37Z",
     "pushed_at": "2026-12-14T17:44:57Z",
-    "growth": 503
+    "growth": 674
   },
   {
     "full_name": "ultraworkers/claw-code",
     "html_url": "https://github.com/ultraworkers/claw-code",
     "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-    "stars": 194021,
-    "forks": 106250,
+    "stars": 194010,
+    "forks": 106223,
     "language": "Rust",
     "topics": [],
     "created_at": "2026-03-31T08:58:08Z",
-    "pushed_at": "2027-01-01T08:58:19Z",
-    "growth": -9
+    "pushed_at": "2027-01-02T07:58:30Z",
+    "growth": -11
   },
   {
     "full_name": "Graphify-Labs/graphify",
     "html_url": "https://github.com/Graphify-Labs/graphify",
     "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-    "stars": 167704,
-    "forks": 16184,
+    "stars": 168292,
+    "forks": 16234,
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -192,15 +192,15 @@
       "tree-sitter"
     ],
     "created_at": "2026-04-03T15:49:07Z",
-    "pushed_at": "2026-12-30T18:31:34Z",
-    "growth": 387
+    "pushed_at": "2027-01-01T14:54:31Z",
+    "growth": 588
   },
   {
     "full_name": "VoltAgent/awesome-design-md",
     "html_url": "https://github.com/VoltAgent/awesome-design-md",
     "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-    "stars": 150048,
-    "forks": 15850,
+    "stars": 150513,
+    "forks": 15883,
     "language": "-",
     "topics": [
       "awesome-list",
@@ -215,14 +215,14 @@
     ],
     "created_at": "2026-03-31T16:37:01Z",
     "pushed_at": "2026-12-21T15:13:32Z",
-    "growth": 489
+    "growth": 465
   },
   {
     "full_name": "garrytan/gstack",
     "html_url": "https://github.com/garrytan/gstack",
     "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-    "stars": 146731,
-    "forks": 21592,
+    "stars": 146942,
+    "forks": 21612,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -232,15 +232,15 @@
       "codex"
     ],
     "created_at": "2026-03-11T21:22:45Z",
-    "pushed_at": "2027-01-01T08:27:49Z",
-    "growth": 100
+    "pushed_at": "2027-01-02T08:31:47Z",
+    "growth": 211
   },
   {
     "full_name": "debpalash/VoiceStudio",
     "html_url": "https://github.com/debpalash/VoiceStudio",
     "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-    "stars": 139026,
-    "forks": 15600,
+    "stars": 139493,
+    "forks": 15649,
     "language": "Python",
     "topics": [
       "ai",
@@ -264,15 +264,15 @@
       "workflow"
     ],
     "created_at": "2026-04-09T21:40:26Z",
-    "pushed_at": "2027-01-01T09:00:04Z",
-    "growth": 491
+    "pushed_at": "2027-01-02T06:47:31Z",
+    "growth": 467
   },
   {
     "full_name": "Leonxlnx/taste-skill",
     "html_url": "https://github.com/Leonxlnx/taste-skill",
     "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-    "stars": 136047,
-    "forks": 9262,
+    "stars": 136395,
+    "forks": 9307,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -288,15 +288,15 @@
       "web-design"
     ],
     "created_at": "2026-02-19T21:44:05Z",
-    "pushed_at": "2026-12-28T16:57:34Z",
-    "growth": 371
+    "pushed_at": "2027-01-02T03:47:37Z",
+    "growth": 348
   },
   {
     "full_name": "Panniantong/Agent-Reach",
     "html_url": "https://github.com/Panniantong/Agent-Reach",
     "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-    "stars": 131905,
-    "forks": 11841,
+    "stars": 132376,
+    "forks": 11887,
     "language": "Python",
     "topics": [
       "agent-infrastructure",
@@ -319,14 +319,14 @@
     ],
     "created_at": "2026-02-24T02:10:24Z",
     "pushed_at": "2026-12-28T09:25:09Z",
-    "growth": 406
+    "growth": 471
   },
   {
     "full_name": "JuliusBrussee/caveman",
     "html_url": "https://github.com/JuliusBrussee/caveman",
     "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-    "stars": 129797,
-    "forks": 7626,
+    "stars": 129951,
+    "forks": 7639,
     "language": "Go",
     "topics": [
       "ai",
@@ -342,14 +342,14 @@
     ],
     "created_at": "2026-04-04T10:03:00Z",
     "pushed_at": "2026-12-29T21:35:16Z",
-    "growth": 123
+    "growth": 154
   },
   {
     "full_name": "addyosmani/agent-skills",
     "html_url": "https://github.com/addyosmani/agent-skills",
     "description": "Production-grade engineering skills for AI coding agents.",
-    "stars": 127749,
-    "forks": 13312,
+    "stars": 127963,
+    "forks": 13340,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -361,14 +361,14 @@
     ],
     "created_at": "2026-02-15T20:20:26Z",
     "pushed_at": "2026-12-30T03:30:23Z",
-    "growth": 109
+    "growth": 214
   },
   {
     "full_name": "paperclipai/paperclip",
     "html_url": "https://github.com/paperclipai/paperclip",
     "description": "The open-source app everyone uses to manage agents at work",
-    "stars": 126023,
-    "forks": 20958,
+    "stars": 126316,
+    "forks": 21000,
     "language": "TypeScript",
     "topics": [
       "acpx",
@@ -393,15 +393,15 @@
       "workflow-automation"
     ],
     "created_at": "2026-03-02T15:01:51Z",
-    "pushed_at": "2027-01-01T09:04:17Z",
-    "growth": 206
+    "pushed_at": "2027-01-02T08:34:04Z",
+    "growth": 293
   },
   {
     "full_name": "pingdotgg/t3code",
     "html_url": "https://github.com/pingdotgg/t3code",
     "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-    "stars": 119813,
-    "forks": 19451,
+    "stars": 120829,
+    "forks": 19572,
     "language": "TypeScript",
     "topics": [
       "agent-orchestration",
@@ -414,15 +414,15 @@
       "vibe-coding"
     ],
     "created_at": "2026-02-08T23:46:22Z",
-    "pushed_at": "2027-01-01T09:06:27Z",
-    "growth": 979
+    "pushed_at": "2027-01-02T08:40:37Z",
+    "growth": 1016
   },
   {
     "full_name": "heygen-com/hyperframes",
     "html_url": "https://github.com/heygen-com/hyperframes",
     "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-    "stars": 117804,
-    "forks": 11548,
+    "stars": 118434,
+    "forks": 11676,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -447,15 +447,15 @@
       "video-generation"
     ],
     "created_at": "2026-03-10T01:51:06Z",
-    "pushed_at": "2027-01-01T08:54:03Z",
-    "growth": 515
+    "pushed_at": "2027-01-02T08:41:16Z",
+    "growth": 630
   },
   {
     "full_name": "tt-a1i/archify",
     "html_url": "https://github.com/tt-a1i/archify",
-    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "stars": 116439,
-    "forks": 7996,
+    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
+    "stars": 116970,
+    "forks": 8032,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -466,29 +466,29 @@
       "code-analysis",
       "codex",
       "coding-agents",
+      "cursor",
       "deepseek-harness",
       "developer-tools",
       "diagrams",
       "diagrams-as-code",
-      "dsh-plugin",
+      "excalidraw",
       "flowchart",
-      "llm",
+      "mcp-server",
       "mermaid",
       "opencode",
       "software-architecture",
-      "system-design",
-      "visualization"
+      "system-design"
     ],
     "created_at": "2026-04-15T05:27:37Z",
-    "pushed_at": "2027-01-01T02:04:17Z",
-    "growth": 352
+    "pushed_at": "2027-01-01T20:50:53Z",
+    "growth": 531
   },
   {
     "full_name": "nexu-io/open-design",
     "html_url": "https://github.com/nexu-io/open-design",
     "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-    "stars": 114287,
-    "forks": 12749,
+    "stars": 114379,
+    "forks": 12757,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -513,15 +513,15 @@
       "vibe-coding"
     ],
     "created_at": "2026-04-28T04:25:20Z",
-    "pushed_at": "2027-01-01T08:50:58Z",
+    "pushed_at": "2027-01-02T08:25:09Z",
     "growth": 92
   },
   {
     "full_name": "Ebony-Vinyl/dsh-our-free-model",
     "html_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-    "stars": 103964,
-    "forks": 3055,
+    "stars": 104319,
+    "forks": 3064,
     "language": "JavaScript",
     "topics": [
       "ai-agents",
@@ -546,57 +546,39 @@
       "windows-desktop"
     ],
     "created_at": "2026-09-24T16:17:19Z",
-    "pushed_at": "2026-12-31T19:59:30Z",
-    "growth": 342
+    "pushed_at": "2027-01-02T04:35:55Z",
+    "growth": 355
   },
   {
     "full_name": "karpathy/autoresearch",
     "html_url": "https://github.com/karpathy/autoresearch",
     "description": "AI agents running research on single-GPU nanochat training automatically",
-    "stars": 103725,
-    "forks": 14108,
+    "stars": 103845,
+    "forks": 14114,
     "language": "Python",
     "topics": [],
     "created_at": "2026-03-06T22:00:43Z",
     "pushed_at": "2026-03-26T00:07:37Z",
-    "growth": null
+    "growth": 120
   },
   {
-    "full_name": "KnowifyLab/Understand-Anything",
-    "html_url": "https://github.com/KnowifyLab/Understand-Anything",
-    "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-    "stars": 98593,
-    "forks": 8361,
-    "language": "TypeScript",
-    "topics": [
-      "antigravity-skills",
-      "business-knowledge",
-      "claude-code",
-      "claude-skills",
-      "codebase-analysis",
-      "codex",
-      "codex-skills",
-      "developer-tools-ai-agent",
-      "gemini-cli-skills",
-      "karpathy-llm-wiki",
-      "knowledge-base",
-      "knowledge-graph",
-      "memory",
-      "opencode-skills",
-      "pi-agent",
-      "understandcode",
-      "vibe-coding"
-    ],
-    "created_at": "2026-03-15T02:30:51Z",
-    "pushed_at": "2026-12-27T10:13:40Z",
-    "growth": null
+    "full_name": "odysseus-dev/odysseus",
+    "html_url": "https://github.com/odysseus-dev/odysseus",
+    "description": "Self-hosted AI workspace.",
+    "stars": 99068,
+    "forks": 2380,
+    "language": "Python",
+    "topics": [],
+    "created_at": "2026-05-31T14:05:51Z",
+    "pushed_at": "2027-01-02T07:54:02Z",
+    "growth": 1745
   },
   {
     "full_name": "cheaper-inference/OmniRoute",
     "html_url": "https://github.com/cheaper-inference/OmniRoute",
     "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
-    "stars": 98532,
-    "forks": 15826,
+    "stars": 98977,
+    "forks": 15899,
     "language": "TypeScript",
     "topics": [
       "a2a",
@@ -621,27 +603,45 @@
       "token-saver"
     ],
     "created_at": "2026-02-13T12:38:31Z",
-    "pushed_at": "2027-01-01T08:56:45Z",
-    "growth": null
+    "pushed_at": "2027-01-02T08:36:07Z",
+    "growth": 445
   },
   {
-    "full_name": "odysseus-dev/odysseus",
-    "html_url": "https://github.com/odysseus-dev/odysseus",
-    "description": "Self-hosted AI workspace.",
-    "stars": 97323,
-    "forks": 2241,
-    "language": "Python",
-    "topics": [],
-    "created_at": "2026-05-31T14:05:51Z",
-    "pushed_at": "2027-01-01T08:20:05Z",
-    "growth": null
+    "full_name": "KnowifyLab/Understand-Anything",
+    "html_url": "https://github.com/KnowifyLab/Understand-Anything",
+    "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+    "stars": 98717,
+    "forks": 8369,
+    "language": "TypeScript",
+    "topics": [
+      "antigravity-skills",
+      "business-knowledge",
+      "claude-code",
+      "claude-skills",
+      "codebase-analysis",
+      "codex",
+      "codex-skills",
+      "developer-tools-ai-agent",
+      "gemini-cli-skills",
+      "karpathy-llm-wiki",
+      "knowledge-base",
+      "knowledge-graph",
+      "memory",
+      "opencode-skills",
+      "pi-agent",
+      "understandcode",
+      "vibe-coding"
+    ],
+    "created_at": "2026-03-15T02:30:51Z",
+    "pushed_at": "2026-12-27T10:13:40Z",
+    "growth": 124
   },
   {
     "full_name": "koala73/worldmonitor",
     "html_url": "https://github.com/koala73/worldmonitor",
     "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-    "stars": 96695,
-    "forks": 14820,
+    "stars": 96768,
+    "forks": 14831,
     "language": "TypeScript",
     "topics": [
       "agent",
@@ -659,15 +659,15 @@
       "situation"
     ],
     "created_at": "2026-01-08T17:26:06Z",
-    "pushed_at": "2027-01-01T08:49:46Z",
-    "growth": null
+    "pushed_at": "2027-01-02T08:40:30Z",
+    "growth": 73
   },
   {
     "full_name": "OpenMontageInc/OpenMontage",
     "html_url": "https://github.com/OpenMontageInc/OpenMontage",
     "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
-    "stars": 92347,
-    "forks": 12653,
+    "stars": 92594,
+    "forks": 12696,
     "language": "Python",
     "topics": [
       "agent",
@@ -692,14 +692,14 @@
     ],
     "created_at": "2026-03-29T15:23:22Z",
     "pushed_at": "2026-12-28T19:48:41Z",
-    "growth": 192
+    "growth": 247
   },
   {
     "full_name": "career-ops-hq/career-ops",
     "html_url": "https://github.com/career-ops-hq/career-ops",
     "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-    "stars": 92084,
-    "forks": 16585,
+    "stars": 92340,
+    "forks": 16616,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -724,15 +724,15 @@
       "resume"
     ],
     "created_at": "2026-04-04T18:21:18Z",
-    "pushed_at": "2027-01-01T09:00:48Z",
-    "growth": 216
+    "pushed_at": "2027-01-02T08:07:13Z",
+    "growth": 256
   },
   {
     "full_name": "rtk-ai/rtk",
     "html_url": "https://github.com/rtk-ai/rtk",
     "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-    "stars": 92032,
-    "forks": 5986,
+    "stars": 92215,
+    "forks": 6003,
     "language": "Rust",
     "topics": [
       "agentic-coding",
@@ -750,7 +750,7 @@
       "token-optimization"
     ],
     "created_at": "2026-01-22T16:54:16Z",
-    "pushed_at": "2026-12-31T17:41:59Z",
-    "growth": 91
+    "pushed_at": "2027-01-01T20:11:26Z",
+    "growth": 183
   }
 ]
